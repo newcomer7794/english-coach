@@ -1,0 +1,2467 @@
+{
+  "updatedAt": "2026-12-30 18:55",
+  "totalLessons": 13,
+  "totalWords": 130,
+  "lessons": [
+    {
+      "id": "lesson_013_pharmacy_cold_symptoms",
+      "num": 13,
+      "date": "2026-12-30 18:00",
+      "badge": "Lesson 013 • B1–B2 Healthcare & Pharmacy",
+      "title": "Describing Cold Symptoms & Getting Advice at a Pharmacy",
+      "subtitle": "Mô tả triệu chứng cảm cúm & Hỏi tư vấn tại hiệu thuốc",
+      "audio": "audio/lesson_013_pharmacy_cold_symptoms.mp3",
+      "dialogue": [
+        {
+          "speaker": "Pharmacist",
+          "en": "Hi there, how can I help you today?",
+          "vi": "Chào anh, hôm nay tôi có thể giúp gì cho anh ạ?",
+          "tip": "xuống giọng cuối câu hỏi Wh-"
+        },
+        {
+          "speaker": "Quang",
+          "en": "Hi! I think I'm coming down with a bad cold. I woke up with a sore throat and my nose feels completely congested.",
+          "vi": "Chào cô! Tôi nghĩ mình sắp bị cảm nặng rồi. Sáng nay tôi thức dậy thấy đau rát cổ họng và mũi bị nghẹt cứng luôn.",
+          "tip": "sore throat (/θr/) • congested: kuhn-JES-tid"
+        },
+        {
+          "speaker": "Pharmacist",
+          "en": "Any other symptoms, like a fever or body aches?",
+          "vi": "Anh có triệu chứng nào khác như sốt hay đau mỏi người không ạ?",
+          "tip": "symptoms: SIMP-tuhmz • aches: /eɪks/"
+        },
+        {
+          "speaker": "Quang",
+          "en": "Just a mild cough, no fever. Do I need a doctor's prescription, or can you recommend something over-the-counter?",
+          "vi": "Chỉ ho nhẹ thôi, không sốt. Tôi có cần đơn bác sĩ không, hay cô có thể gợi ý loại thuốc nào không cần kê đơn không?",
+          "tip": "prescription • over-the-counter"
+        },
+        {
+          "speaker": "Pharmacist",
+          "en": "This daytime cold formula works well and doesn't require a prescription. Just follow the dosage on the label—two tablets every six hours.",
+          "vi": "Loại thuốc cảm ban ngày này rất hiệu quả và không cần đơn bác sĩ đâu ạ. Anh cứ uống đúng liều lượng trên nhãn — hai viên mỗi sáu tiếng.",
+          "tip": "dosage: DOH-sij (đuôi /ɪdʒ/)"
+        },
+        {
+          "speaker": "Quang",
+          "en": "Thanks! Are there any common side effects? I have to drive later, so I don't want to feel drowsy.",
+          "vi": "Cảm ơn cô! Thuốc có tác dụng phụ thường gặp nào không? Chút nữa tôi phải lái xe nên không muốn bị buồn ngủ lơ mơ.",
+          "tip": "side effects → 'sy-di-fekts' • drowsy: DROW-zee"
+        },
+        {
+          "speaker": "Pharmacist",
+          "en": "This version is non-drowsy, so you're safe to drive. Still, try to wear a mask around coworkers since colds are quite contagious in the first few days!",
+          "vi": "Loại này không gây buồn ngủ nên anh lái xe yên tâm ạ. Dù vậy, anh nhớ đeo khẩu trang khi ở gần đồng nghiệp vì cảm lạnh khá dễ lây trong vài ngày đầu nhé!",
+          "tip": "contagious: kuhn-TAY-juhs"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "symptom",
+          "pos": "n",
+          "ipaUS": "/ˈsɪmp.təm/",
+          "ipaUK": "/ˈsɪmp.təm/",
+          "stress": "SIMP-tuhm",
+          "meaning": "Triệu chứng",
+          "tip": "Nhấn âm 1, chuyển gọn /p/ sang /t/.",
+          "exEn": "If your symptoms don't improve after three days, you should see a doctor.",
+          "exVi": "Nếu triệu chứng không thuyên giảm sau ba ngày, bạn nên đi khám bác sĩ."
+        },
+        {
+          "word": "congested",
+          "pos": "adj",
+          "ipaUS": "/kənˈdʒes.tɪd/",
+          "ipaUK": "/kənˈdʒes.tɪd/",
+          "stress": "kuhn-JES-tid",
+          "meaning": "Bị nghẹt mũi / sung huyết",
+          "tip": "Nhấn âm 2, đuôi -ed sau /t/ đọc là /ɪd/.",
+          "exEn": "A hot shower helps clear my congested sinuses before bed.",
+          "exVi": "Tắm nước nóng giúp thông mũi đang nghẹt trước khi ngủ."
+        },
+        {
+          "word": "sore throat",
+          "pos": "n",
+          "ipaUS": "/ˌsɔːr ˈθroʊt/",
+          "ipaUK": "/ˌsɔː ˈθrəʊt/",
+          "stress": "sor THROHT",
+          "meaning": "Đau rát cổ họng",
+          "tip": "Đầu lưỡi giữa hai răng thổi hơi /θ/ rồi cuộn sang /r/.",
+          "exEn": "Drinking warm honey lemon tea always soothes my sore throat.",
+          "exVi": "Uống trà chanh mật ong ấm luôn giúp dịu cơn đau họng của tôi."
+        },
+        {
+          "word": "prescription",
+          "pos": "n",
+          "ipaUS": "/prɪˈskrɪp.ʃən/",
+          "ipaUK": "/prɪˈskrɪp.ʃən/",
+          "stress": "pri-SKRIP-shuhn",
+          "meaning": "Đơn thuốc (bác sĩ kê)",
+          "tip": "Nhấn âm 2, đọc liền cụm /skr/ và đuôi /ʃən/.",
+          "exEn": "Antibiotics require a valid prescription from a licensed doctor.",
+          "exVi": "Thuốc kháng sinh bắt buộc phải có đơn hợp lệ từ bác sĩ có chứng chỉ."
+        },
+        {
+          "word": "over-the-counter",
+          "pos": "adj",
+          "ipaUS": "/ˌoʊ.vɚ.ðəˈkaʊn.tɚ/",
+          "ipaUK": "/ˌəʊ.və.ðəˈkaʊn.tər/",
+          "stress": "oh-ver-thuh-KOWN-ter",
+          "meaning": "Không cần kê đơn",
+          "tip": "Nhấn chính ở COUN-ter, lướt nhẹ the (/ðə/).",
+          "exEn": "You can buy over-the-counter pain relievers at almost any drugstore.",
+          "exVi": "Bạn có thể mua thuốc giảm đau không kê đơn ở hầu hết mọi hiệu thuốc."
+        },
+        {
+          "word": "dosage",
+          "pos": "n",
+          "ipaUS": "/ˈdoʊ.sɪdʒ/",
+          "ipaUK": "/ˈdəʊ.sɪdʒ/",
+          "stress": "DOH-sij",
+          "meaning": "Liều lượng thuốc",
+          "tip": "Chữ s đọc /s/ vô thanh, đuôi -age đọc /ɪdʒ/.",
+          "exEn": "Never exceed the recommended daily dosage listed on the bottle.",
+          "exVi": "Đừng bao giờ uống vượt quá liều lượng khuyến nghị mỗi ngày trên vỏ chai."
+        },
+        {
+          "word": "drowsy",
+          "pos": "adj",
+          "ipaUS": "/ˈdraʊ.zi/",
+          "ipaUK": "/ˈdraʊ.zi/",
+          "stress": "DROW-zee",
+          "meaning": "Buồn ngủ, lơ mơ",
+          "tip": "Nhấn âm 1, chữ s đọc hữu thanh /z/.",
+          "exEn": "Some allergy medications can make you feel drowsy during the day.",
+          "exVi": "Một số loại thuốc dị ứng có thể khiến bạn thấy buồn ngủ vào ban ngày."
+        },
+        {
+          "word": "side effect",
+          "pos": "n",
+          "ipaUS": "/ˈsaɪd ɪˌfekt/",
+          "ipaUK": "/ˈsaɪd ɪˌfekt/",
+          "stress": "SY-di-fekt",
+          "meaning": "Tác dụng phụ",
+          "tip": "Nối /d/ sang /ɪ/ và bật nhẹ cụm cuối /kt/.",
+          "exEn": "The pharmacist explained the possible side effects before handing me the medicine.",
+          "exVi": "Dược sĩ đã giải thích các tác dụng phụ có thể gặp trước khi đưa thuốc cho tôi."
+        },
+        {
+          "word": "contagious",
+          "pos": "adj",
+          "ipaUS": "/kənˈteɪ.dʒəs/",
+          "ipaUK": "/kənˈteɪ.dʒəs/",
+          "stress": "kuhn-TAY-juhs",
+          "meaning": "Dễ lây lan (bệnh truyền nhiễm)",
+          "tip": "Nhấn âm 2, âm đầu schwa nhẹ /kən/.",
+          "exEn": "Please stay home while you're still contagious so the team doesn't catch it.",
+          "exVi": "Xin hãy ở nhà khi bạn vẫn còn khả năng lây bệnh để cả nhóm không bị lây."
+        },
+        {
+          "word": "come down with",
+          "pos": "phr. v",
+          "ipaUS": "/kʌm ˈdaʊn wɪð/",
+          "ipaUK": "/kʌm ˈdaʊn wɪð/",
+          "stress": "kum DOWN with",
+          "meaning": "Bắt đầu bị ốm / nhiễm bệnh",
+          "tip": "Nhấn chính ở DOWN, đọc liền mạch thành cụm.",
+          "exEn": "Half the office came down with the flu last winter.",
+          "exVi": "Nửa văn phòng đã bị nhiễm cúm hồi mùa đông năm ngoái."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Đối lập `/s/` vô thanh vs `/z/` hữu thanh (`dosage` vs `drowsy`)",
+          "points": [
+            "**dosage** (`/ˈdoʊ.sɪdʒ/`): chữ `s` là **`/s/`** (xì nhẹ, không rung cổ), và đuôi `-age` đọc là **`/ɪdʒ/`** (giống *message, package, luggage* — không đọc thành *-ây-gờ*!).",
+            "**drowsy** (`/ˈdraʊ.zi/`): chữ `s` là **`/z/`** (rung dây thanh quản)."
+          ]
+        },
+        {
+          "title": "Chuyển âm khó `/r/ → /θr/` trong `sore throat` (`/ˌsɔːr ˈθroʊt/`)",
+          "points": [
+            "Nhiều người Việt hay đọc `throat` thành *tờ-rốt* (`/tr/`). Hãy luyện chậm: kết thúc `sore`, đẩy đầu lưỡi chạm nhẹ giữa hai răng để thổi hơi **`/θ/`**, rồi mới cuộn lưỡi vào `/r/` → **`/θroʊt/`**."
+          ]
+        },
+        {
+          "title": "Nối âm mượt mà trong `side effect` (`/saɪ.dɪˌfekt/`)",
+          "points": [
+            "Nối phụ âm `/d/` cuối `side` sang nguyên âm `/ɪ/` của `effect` thành *sy-di-fekt*, và đừng quên bật nhẹ cụm **`/kt/`** ở cuối (không bỏ âm cuối thành *i-phéc*)."
+          ]
+        },
+        {
+          "title": "Âm đầu schwa `/kən/` ở `congested` & `contagious`",
+          "points": [
+            "Cả hai từ đều bắt đầu bằng `con-` không nhấn trọng âm, nên lướt cực nhẹ là **`/kən/`** (*kuhn-**JES**-tid*, *kuhn-**TAY**-juhs*), tránh đọc nặng thành *con-*."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_012_traffic_weather",
+      "num": 12,
+      "date": "2026-12-30 16:00",
+      "badge": "Lesson 012 • B1–B2 Weather, Commuting & City Life",
+      "title": "Handling Rush-Hour Traffic & Sudden Rain",
+      "subtitle": "Xử lý kẹt xe giờ cao điểm & Cơn mưa bất chợt",
+      "audio": "audio/lesson_012_traffic_weather.mp3",
+      "dialogue": [
+        {
+          "speaker": "An",
+          "en": "Look at the sky—this sudden downpour came out of nowhere! The morning forecast said it would stay dry all day.",
+          "vi": "Nhìn trời kìa — cơn mưa như trút nước này tự dưng ập tới! Dự báo sáng nay bảo cả ngày tạnh ráo mà.",
+          "tip": "downpour • forecast: US FOR-kast / UK FOR-kaast"
+        },
+        {
+          "speaker": "Marcus",
+          "en": "Classic city weather! Worse yet, we're hitting rush hour, and Main Street looks like complete gridlock up ahead.",
+          "vi": "Đúng kiểu thời tiết thành phố! Tệ hơn nữa là mình đang vào đúng giờ cao điểm, đường Chính phía trước nhìn kẹt cứng luôn rồi.",
+          "tip": "rush hour → 'ru-shower' • gridlock"
+        },
+        {
+          "speaker": "An",
+          "en": "Slow down a bit—the road gets really slippery right after it starts raining, and watch out for pedestrians crossing near the corner.",
+          "vi": "Chạy chậm chút nhé — mặt đường trơn lắm lúc mới bắt đầu mưa, với lại để ý người đi bộ băng qua đường gần góc phố nữa.",
+          "tip": "slippery (/ɪ/ ngắn) • pedestrians"
+        },
+        {
+          "speaker": "Marcus",
+          "en": "Good eye. Look at those poor people waiting for the bus—they're completely soaked!",
+          "vi": "Tinh mắt đấy. Nhìn mấy người đứng chờ xe buýt tội nghiệp kìa — ướt sũng hết cả rồi!",
+          "tip": "soaked: /soʊkt/ (1 âm tiết, đuôi /t/)"
+        },
+        {
+          "speaker": "An",
+          "en": "Let's check the GPS. If we take a quick detour through Oak Avenue, we might avoid the worst traffic.",
+          "vi": "Để mình xem GPS nào. Nếu mình đi đường vòng qua đại lộ Oak, có thể tránh được đoạn kẹt nặng nhất.",
+          "tip": "detour: DEE-toor"
+        },
+        {
+          "speaker": "Marcus",
+          "en": "Smart idea! If the rain gets too heavy to see clearly, I'll pull over for five minutes so we don't run into any trouble.",
+          "vi": "Ý hay đấy! Nếu mưa to quá khó nhìn đường, mình sẽ tấp xe vào lề 5 phút để không gặp rắc rối gì.",
+          "tip": "pull over → 'pu-loh-ver' • run into → 'ru-nin-too'"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rush hour",
+          "pos": "n",
+          "ipaUS": "/ˌrʌʃ ˈaʊ.ɚ/",
+          "ipaUK": "/ˌrʌʃ ˈaʊ.ər/",
+          "stress": "ru-SHOWER",
+          "meaning": "Giờ cao điểm",
+          "tip": "Chữ h câm trong hour, nối liền /rʌ.ʃaʊ.ɚ/.",
+          "exEn": "I try to leave the office before rush hour starts at 5 p.m.",
+          "exVi": "Tôi cố rời văn phòng trước khi giờ cao điểm bắt đầu lúc 5 giờ chiều."
+        },
+        {
+          "word": "gridlock",
+          "pos": "n",
+          "ipaUS": "/ˈɡrɪd.lɑːk/",
+          "ipaUK": "/ˈɡrɪd.lɒk/",
+          "stress": "GRID-laak",
+          "meaning": "Tắc nghẽn giao thông cứng ngắc",
+          "tip": "Nhấn âm 1, bật rõ âm /k/ ở cuối.",
+          "exEn": "An accident on the bridge caused total gridlock across downtown.",
+          "exVi": "Một vụ tai nạn trên cầu đã gây tắc nghẽn cứng ngắc khắp trung tâm thành phố."
+        },
+        {
+          "word": "detour",
+          "pos": "n/v",
+          "ipaUS": "/ˈdiː.tʊr/",
+          "ipaUK": "/ˈdiː.tɔːr/",
+          "stress": "DEE-toor",
+          "meaning": "Đường vòng / đi đường vòng",
+          "tip": "Nhấn âm 1, nguyên âm dài /iː/ ở đầu.",
+          "exEn": "Because of road construction, we had to take a ten-minute detour.",
+          "exVi": "Vì đường đang thi công nên chúng tôi phải đi vòng mất 10 phút."
+        },
+        {
+          "word": "downpour",
+          "pos": "n",
+          "ipaUS": "/ˈdaʊn.pɔːr/",
+          "ipaUK": "/ˈdaʊn.pɔːr/",
+          "stress": "DOWN-por",
+          "meaning": "Cơn mưa như trút nước",
+          "tip": "Nhấn âm 1, mở rõ /aʊ/ rồi tròn môi /ɔː/.",
+          "exEn": "We got caught in a sudden downpour without an umbrella.",
+          "exVi": "Chúng tôi bị dính cơn mưa như trút nước mà không mang theo ô."
+        },
+        {
+          "word": "forecast",
+          "pos": "n/v",
+          "ipaUS": "/ˈfɔːr.kæst/",
+          "ipaUK": "/ˈfɔː.kɑːst/",
+          "stress": "FOR-kast",
+          "meaning": "Dự báo (thời tiết / tài chính)",
+          "tip": "Mỹ đọc /kæst/, Anh đọc /kɑːst/; giữ cụm /st/ cuối.",
+          "exEn": "Check the weekend forecast before planning the hike.",
+          "exVi": "Hãy xem dự báo thời tiết cuối tuần trước khi lên kế hoạch leo núi."
+        },
+        {
+          "word": "soaked",
+          "pos": "adj",
+          "ipaUS": "/soʊkt/",
+          "ipaUK": "/səʊkt/",
+          "stress": "SOHKT",
+          "meaning": "Ướt sũng",
+          "tip": "1 âm tiết gọn, đuôi -ed sau /k/ đọc là /t/.",
+          "exEn": "My shoes were completely soaked after walking through the puddles.",
+          "exVi": "Đôi giày của tôi ướt sũng sau khi đi qua mấy vũng nước."
+        },
+        {
+          "word": "slippery",
+          "pos": "adj",
+          "ipaUS": "/ˈslɪp.ɚ.i/",
+          "ipaUK": "/ˈslɪp.ə.ri/",
+          "stress": "SLIP-er-ee",
+          "meaning": "Trơn trượt",
+          "tip": "Nguyên âm ngắn /ɪ/ thả lỏng miệng (khác sleep).",
+          "exEn": "Be careful on the stairs—the tiles are slippery when wet.",
+          "exVi": "Cẩn thận cầu thang nhé — gạch lát bị ướt rất trơn."
+        },
+        {
+          "word": "pedestrian",
+          "pos": "n",
+          "ipaUS": "/pəˈdes.tri.ən/",
+          "ipaUK": "/pɪˈdes.tri.ən/",
+          "stress": "puh-DES-tree-uhn",
+          "meaning": "Người đi bộ",
+          "tip": "Nhấn âm 2, âm đầu lướt nhẹ.",
+          "exEn": "Drivers must always yield to pedestrians at crosswalks.",
+          "exVi": "Tài xế luôn phải nhường đường cho người đi bộ tại vạch qua đường."
+        },
+        {
+          "word": "pull over",
+          "pos": "phr. v",
+          "ipaUS": "/pʊl ˈoʊ.vɚ/",
+          "ipaUK": "/pʊl ˈəʊ.vər/",
+          "stress": "pu-LOH-ver",
+          "meaning": "Tấp xe vào lề đường",
+          "tip": "Nối /l/ sang /oʊ/ thành /pʊ.loʊ.vɚ/, nhấn OVER.",
+          "exEn": "Can you pull over at the next gas station so I can grab a bottle of water?",
+          "exVi": "Cậu tấp xe vào trạm xăng tiếp theo để mình mua chai nước được không?"
+        },
+        {
+          "word": "run into",
+          "pos": "phr. v",
+          "ipaUS": "/rʌn ˈɪn.tuː/",
+          "ipaUK": "/rʌn ˈɪn.tuː/",
+          "stress": "ru-NIN-too",
+          "meaning": "Tình cờ gặp / đụng phải (sự cố)",
+          "tip": "Nối /n/ sang /ɪ/ thành /rʌ.nɪn.tuː/.",
+          "exEn": "Guess who I ran into at the airport yesterday!",
+          "exVi": "Đoán xem hôm qua mình tình cờ gặp ai ở sân bay nào!"
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Âm `h` câm & Nối âm cực mượt trong `rush hour` (`/rʌ.ʃaʊ.ɚ/`)",
+          "points": [
+            "Chữ **`h`** trong `hour` **câm hoàn toàn** (đọc giống *our*). Do đó, người bản xứ nối liền `/ʃ/` của `rush` sang `hour` thành **`/rʌ.ʃaʊ.ɚ/`** (*ru-shower*)."
+          ]
+        },
+        {
+          "title": "Phân biệt nguyên âm ngắn `/ɪ/` vs dài `/iː/` (`slippery` vs `sleep`)",
+          "points": [
+            "**slippery** (`/ˈslɪp.ɚ.i/`) dùng nguyên âm ngắn, thả lỏng miệng **`/ɪ/`** (giống *sit, ship*), tránh kéo dài thành *sờ-líp-pơ-ri* nghe giống *sleep*."
+          ]
+        },
+        {
+          "title": "Đuôi `-ed` gọn 1 âm tiết trong `soaked` (`/soʊkt/`)",
+          "points": [
+            "Cùng quy tắc với `hooked` và `overbooked`: sau âm vô thanh `/k/`, `-ed` đọc là **`/t/`** ngay trong 1 âm tiết (*sohk-t*), tuyệt đối không thêm âm tiết thành *sốc-kịt*."
+          ]
+        },
+        {
+          "title": "Khác biệt Mỹ – Anh ở `forecast` & Nối âm cụm động từ",
+          "points": [
+            "**forecast**: US **`/ˈfɔːr.kæst/`** (`/æ/`) vs UK **`/ˈfɔː.kɑːst/`** (`/ɑː/`).",
+            "**pull over** → `/pʊ.loʊ.vɚ/` (*pu-loh-ver*) • **run into** → `/rʌ.nɪn.tuː/` (*ru-nin-too*)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_011_renting_apartment",
+      "num": 11,
+      "date": "2026-12-30 14:00",
+      "badge": "Lesson 011 • B1–B2 Home & Housing",
+      "title": "Viewing an Apartment & Negotiating a Lease",
+      "subtitle": "Đi xem căn hộ cho thuê & Thương lượng hợp đồng thuê nhà",
+      "audio": "audio/lesson_011_renting_apartment.mp3",
+      "dialogue": [
+        {
+          "speaker": "Agent",
+          "en": "Welcome! As you can see, the living room is quite spacious and gets plenty of natural light.",
+          "vi": "Chào mừng anh! Như anh thấy đấy, phòng khách khá rộng rãi và đón nhiều ánh sáng tự nhiên.",
+          "tip": "spacious: SPAY-shuhs"
+        },
+        {
+          "speaker": "Dung",
+          "en": "I love the layout, and it's in a really quiet neighborhood. Plus, my daily commute to the office would only be fifteen minutes!",
+          "vi": "Tôi rất thích cách bố trí này, lại nằm trong khu phố yên tĩnh nữa. Thêm nữa, quãng đường đi làm hằng ngày tới văn phòng chỉ mất 15 phút!",
+          "tip": "neighborhood: NAY-ber-hood • commute: kuh-MYOOT"
+        },
+        {
+          "speaker": "Agent",
+          "en": "That's a big plus. The unit comes fully furnished, and residents get free access to building amenities like the gym and rooftop lounge.",
+          "vi": "Đó là điểm cộng lớn đấy ạ. Căn hộ có đầy đủ nội thất sẵn, và cư dân được dùng miễn phí các tiện ích tòa nhà như phòng gym và khu thư giãn sân thượng.",
+          "tip": "furnished: FUR-nisht • amenities: US /əˈmen.ə.t̬iz/ | UK /əˈmiː.nə.tiz/"
+        },
+        {
+          "speaker": "Dung",
+          "en": "Sounds great. Are utilities like water and high-speed internet included in the rent, or billed separately?",
+          "vi": "Nghe tuyệt đấy. Các chi phí điện nước và internet tốc độ cao đã bao gồm trong tiền thuê nhà hay tính riêng vậy?",
+          "tip": "utilities: yoo-TIL-uh-deez"
+        },
+        {
+          "speaker": "Agent",
+          "en": "Water is included, while electricity and internet are separate. We require a one-month security deposit and a twelve-month lease.",
+          "vi": "Nước đã bao gồm, còn điện và internet tính riêng ạ. Bên em yêu cầu đặt cọc một tháng và hợp đồng thuê 12 tháng.",
+          "tip": "deposit: di-PAA-zit • lease: /liːs/"
+        },
+        {
+          "speaker": "Dung",
+          "en": "If I sign a two-year lease instead, is the owner open to negotiating the monthly rent? I'm ready to move in on the first of next month.",
+          "vi": "Nếu tôi ký hợp đồng hai năm thì chủ nhà có sẵn lòng thương lượng giá thuê hằng tháng không? Tôi sẵn sàng dọn vào ở ngay mùng 1 tháng sau.",
+          "tip": "negotiating: ni-GOH-shee-ay-ting • move in → 'moo-vin'"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "spacious",
+          "pos": "adj",
+          "ipaUS": "/ˈspeɪ.ʃəs/",
+          "ipaUK": "/ˈspeɪ.ʃəs/",
+          "stress": "SPAY-shuhs",
+          "meaning": "Rộng rãi, thoáng đãng",
+          "tip": "Nhấn âm 1, đuôi -cious đọc cong môi /ʃəs/.",
+          "exEn": "We booked a spacious suite with a balcony overlooking the ocean.",
+          "exVi": "Chúng tôi đặt một phòng suite rộng rãi có ban công hướng biển."
+        },
+        {
+          "word": "furnished",
+          "pos": "adj",
+          "ipaUS": "/ˈfɝː.nɪʃt/",
+          "ipaUK": "/ˈfɜː.nɪʃt/",
+          "stress": "FUR-nisht",
+          "meaning": "Có sẵn nội thất",
+          "tip": "Nhấn âm 1, đuôi -ed sau /ʃ/ đọc gọn là /t/.",
+          "exEn": "Expats often prefer furnished apartments so they don't have to buy furniture.",
+          "exVi": "Người nước ngoài thường thích căn hộ có sẵn nội thất để khỏi phải mua sắm."
+        },
+        {
+          "word": "utilities",
+          "pos": "n (pl.)",
+          "ipaUS": "/juːˈtɪl.ə.t̬iz/",
+          "ipaUK": "/juːˈtɪl.ə.tiz/",
+          "stress": "yoo-TIL-uh-deez",
+          "meaning": "Chi phí điện, nước, gas, internet",
+          "tip": "Nhấn âm 2, giọng Mỹ dùng Flap T, đuôi /z/.",
+          "exEn": "Remember to factor in utilities when calculating your total housing cost.",
+          "exVi": "Nhớ tính thêm tiền điện nước khi ước lượng tổng chi phí nhà ở."
+        },
+        {
+          "word": "deposit",
+          "pos": "n",
+          "ipaUS": "/dɪˈpɑː.zɪt/",
+          "ipaUK": "/dɪˈpɒz.ɪt/",
+          "stress": "di-PAA-zit",
+          "meaning": "Tiền đặt cọc",
+          "tip": "Nhấn âm 2, chữ s đọc hữu thanh /z/.",
+          "exEn": "You'll get your security deposit back when you leave the apartment in good condition.",
+          "exVi": "Bạn sẽ nhận lại tiền cọc khi trả căn hộ trong tình trạng tốt."
+        },
+        {
+          "word": "lease",
+          "pos": "n",
+          "ipaUS": "/liːs/",
+          "ipaUK": "/liːs/",
+          "stress": "LEES",
+          "meaning": "Hợp đồng thuê nhà/tài sản",
+          "tip": "Nguyên âm dài /iː/, kết thúc âm gió /s/ (khác least).",
+          "exEn": "Our office lease expires in June, so we're looking for a bigger space.",
+          "exVi": "Hợp đồng thuê văn phòng của chúng tôi hết hạn vào tháng Sáu nên đang tìm chỗ rộng hơn."
+        },
+        {
+          "word": "commute",
+          "pos": "n/v",
+          "ipaUS": "/kəˈmjuːt/",
+          "ipaUK": "/kəˈmjuːt/",
+          "stress": "kuh-MYOOT",
+          "meaning": "Quãng đường / việc đi làm hằng ngày",
+          "tip": "Nhấn âm 2, âm đầu schwa nhẹ + âm trượt /j/.",
+          "exEn": "Working remotely twice a week really cuts down my stressful commute.",
+          "exVi": "Làm việc từ xa hai buổi một tuần giúp giảm đáng kể quãng đường đi làm căng thẳng."
+        },
+        {
+          "word": "amenities",
+          "pos": "n (pl.)",
+          "ipaUS": "/əˈmen.ə.t̬iz/",
+          "ipaUK": "/əˈmiː.nə.tiz/",
+          "stress": "uh-MEN-uh-deez (US) / uh-MEE-nuh-teez (UK)",
+          "meaning": "Tiện ích (hồ bơi, gym, sân thượng)",
+          "tip": "Mỹ đọc /e/, Anh đọc /iː/; nhấn âm 2.",
+          "exEn": "The condo has great amenities, including a pool and coworking lounge.",
+          "exVi": "Khu chung cư có tiện ích rất tốt, gồm cả hồ bơi và không gian làm việc chung."
+        },
+        {
+          "word": "neighborhood",
+          "pos": "n",
+          "ipaUS": "/ˈneɪ.bɚ.hʊd/",
+          "ipaUK": "/ˈneɪ.bə.hʊd/",
+          "stress": "NAY-ber-hood",
+          "meaning": "Khu dân cư, khu phố lân cận",
+          "tip": "Nhấn âm 1, cụm gh câm hoàn toàn!",
+          "exEn": "It's a family-friendly neighborhood with parks and great schools nearby.",
+          "exVi": "Đó là một khu phố thân thiện với gia đình, gần công viên và các trường học tốt."
+        },
+        {
+          "word": "negotiate",
+          "pos": "v",
+          "ipaUS": "/nɪˈɡoʊ.ʃi.eɪt/",
+          "ipaUK": "/nɪˈɡəʊ.ʃi.eɪt/",
+          "stress": "ni-GOH-shee-ayt",
+          "meaning": "Thương lượng, đàm phán",
+          "tip": "Nhấn âm 2, cụm -ti- đọc cong môi là /ʃi/.",
+          "exEn": "Don't hesitate to negotiate your salary offer if you have strong experience.",
+          "exVi": "Đừng ngại thương lượng mức lương đề xuất nếu bạn có kinh nghiệm vững."
+        },
+        {
+          "word": "move in",
+          "pos": "phr. v",
+          "ipaUS": "/ˌmuːv ˈɪn/",
+          "ipaUK": "/ˌmuːv ˈɪn/",
+          "stress": "moo-VIN",
+          "meaning": "Dọn vào ở",
+          "tip": "Nối /v/ sang nguyên âm in thành /muː.vɪn/.",
+          "exEn": "When are you planning to move in to your new house?",
+          "exVi": "Bạn dự định khi nào dọn vào ngôi nhà mới?"
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Khác biệt Mỹ – Anh rõ rệt ở `amenities`",
+          "points": [
+            "**US English:** **`/əˈmen.ə.t̬iz/`** (*uh-**MEN**-uh-deez* — nguyên âm ngắn `/e/` + Flap T).",
+            "**UK English:** **`/əˈmiː.nə.tiz/`** (*uh-**MEE**-nuh-teez* — nguyên âm dài `/iː/`)."
+          ]
+        },
+        {
+          "title": "Âm `/ʃ/` ẩn dưới chữ `c` và `t` (`spacious`, `negotiate`)",
+          "points": [
+            "Trong **spacious** (`/ˈspeɪ.ʃəs/`), `-cious` đọc là `/ʃəs/` (giống *delicious, precious*).",
+            "Trong **negotiate** (`/nɪˈɡoʊ.ʃi.eɪt/`), `-ti-` đọc cong môi là **`/ʃi/`** (tránh đọc thành *nê-gô-ti-ết*)."
+          ]
+        },
+        {
+          "title": "Âm trượt `/j/` và âm đầu schwa trong `commute` (`/kəˈmjuːt/`)",
+          "points": [
+            "Đừng đọc thành *côm-mút*! Lướt âm 1 thật nhẹ là `/kə/`, sau đó thêm âm trượt `/j/` vào giữa `/m/` và `/uː/` → *kuh-**MYOOT*** (giống *music*, *mute*)."
+          ]
+        },
+        {
+          "title": "Đuôi `-ed` đọc `/t/` & Nối âm `/v/`",
+          "points": [
+            "**furnished** (`/ˈfɝː.nɪʃt/`): sau âm vô thanh `/ʃ/` đọc ngay `/t/` gọn trong 2 âm tiết (*FUR-nisht*), không đọc *phơ-nít-sịt*.",
+            "**move in**: nối mượt `/v/` sang `/ɪ/` thành **`/muː.vɪn/`** (*moo-vin*)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_010_ai_automation_privacy",
+      "num": 10,
+      "date": "2026-12-30 12:00",
+      "badge": "Lesson 010 • B2–C1 Tech & AI News • Milestone: 100 Words!",
+      "title": "Discussing AI Automation & Data Privacy at Work",
+      "subtitle": "Thảo luận về tự động hóa AI & Bảo mật dữ liệu tại công sở",
+      "audio": "audio/lesson_010_ai_automation_privacy.mp3",
+      "dialogue": [
+        {
+          "speaker": "Liam",
+          "en": "Did you read about the latest AI breakthrough in chip design? Honestly, it's getting hard to keep up with all these updates!",
+          "vi": "Cậu có đọc về bước đột phá AI mới nhất trong thiết kế chip chưa? Thật tình giờ khó mà theo kịp hết mấy cập nhật này luôn!",
+          "tip": "breakthrough: BRAYK-throo • keep up with → 'kee-pup with'"
+        },
+        {
+          "speaker": "Minh",
+          "en": "I know, right? Our team is already using AI scripts to automate repetitive tests and streamline our daily reports.",
+          "vi": "Đúng thế thật! Nhóm mình đang dùng script AI để tự động hóa các bài kiểm thử lặp lại và tinh gọn báo cáo hằng ngày rồi.",
+          "tip": "automate: AW-t̬uh-mayt • streamline: STREEM-lyn"
+        },
+        {
+          "speaker": "Liam",
+          "en": "That sounds super helpful. Have you run any benchmarks to compare the new algorithm against the old one?",
+          "vi": "Nghe hữu ích quá. Nhóm cậu đã chạy bài đo chuẩn đối chiếu nào để so sánh thuật toán mới với cái cũ chưa?",
+          "tip": "benchmarks • algorithm: AL-guh-ri-thuhm (/ðəm/)"
+        },
+        {
+          "speaker": "Minh",
+          "en": "Yes, it's twice as fast—but we still verify every output carefully because language models can occasionally hallucinate numbers.",
+          "vi": "Rồi, nhanh gấp đôi luôn — nhưng bọn mình vẫn xác minh kỹ từng kết quả đầu ra vì các mô hình ngôn ngữ thỉnh thoảng có thể bịa số liệu ảo giác.",
+          "tip": "verify: VER-uh-fy • hallucinate: huh-LOO-suh-nayt"
+        },
+        {
+          "speaker": "Liam",
+          "en": "Good point. What about data privacy? Does IT allow uploading internal schematics?",
+          "vi": "Nói đúng đấy. Thế còn quyền riêng tư dữ liệu thì sao? Bộ phận IT có cho tải sơ đồ nội bộ lên không?",
+          "tip": "privacy: US PRY-vuh-see / UK PRIV-uh-see"
+        },
+        {
+          "speaker": "Minh",
+          "en": "Definitely not! Anything confidential stays strictly on our local servers.",
+          "vi": "Chắc chắn là không rồi! Mọi thứ mang tính bảo mật đều phải giữ nghiêm ngặt trên máy chủ nội bộ của công ty.",
+          "tip": "confidential: kaan-fuh-DEN-shuhl"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "automate",
+          "pos": "v",
+          "ipaUS": "/ˈɔː.t̬əˌmeɪt/",
+          "ipaUK": "/ˈɔː.tə.meɪt/",
+          "stress": "AW-tuh-mayt",
+          "meaning": "Tự động hóa",
+          "tip": "Nhấn âm 1, giọng Mỹ đọc chữ t giữa thành Flap T.",
+          "exEn": "We built a Python tool to automate weekly invoice generation.",
+          "exVi": "Chúng tôi xây một công cụ Python để tự động hóa việc xuất hóa đơn hằng tuần."
+        },
+        {
+          "word": "streamline",
+          "pos": "v",
+          "ipaUS": "/ˈstriːm.laɪn/",
+          "ipaUK": "/ˈstriːm.laɪn/",
+          "stress": "STREEM-lyn",
+          "meaning": "Tinh gọn, tối ưu hóa quy trình",
+          "tip": "Nhấn âm 1, cụm /str/ đọc liền 1 hơi.",
+          "exEn": "The new software helped us streamline customer onboarding by 40 percent.",
+          "exVi": "Phần mềm mới giúp chúng tôi tinh gọn quy trình tiếp nhận khách hàng tới 40%."
+        },
+        {
+          "word": "algorithm",
+          "pos": "n",
+          "ipaUS": "/ˈæl.ɡə.rɪ.ðəm/",
+          "ipaUK": "/ˈæl.ɡə.rɪ.ðəm/",
+          "stress": "AL-guh-ri-thuhm",
+          "meaning": "Thuật toán",
+          "tip": "Nhấn âm 1, đuôi -thm đọc hữu thanh /ðəm/ giống rhythm.",
+          "exEn": "The recommendation algorithm learns from what videos you watch.",
+          "exVi": "Thuật toán gợi ý học từ những video bạn xem."
+        },
+        {
+          "word": "hallucinate",
+          "pos": "v",
+          "ipaUS": "/həˈluː.səˌneɪt/",
+          "ipaUK": "/həˈluː.sɪ.neɪt/",
+          "stress": "huh-LOO-suh-nayt",
+          "meaning": "Gặp ảo giác / AI bịa thông tin sai",
+          "tip": "Nhấn âm 2, chữ c đọc là /s/.",
+          "exEn": "Always fact-check citations, as chatbots can sometimes hallucinate sources.",
+          "exVi": "Luôn kiểm tra lại trích dẫn vì chatbot đôi khi có thể bịa nguồn ảo giác."
+        },
+        {
+          "word": "privacy",
+          "pos": "n",
+          "ipaUS": "/ˈpraɪ.və.si/",
+          "ipaUK": "/ˈprɪv.ə.si/",
+          "stress": "PRY-vuh-see (US) / PRIV-uh-see (UK)",
+          "meaning": "Quyền riêng tư, sự riêng tư",
+          "tip": "Mỹ đọc /aɪ/, Anh đọc /ɪ/; nhấn âm 1.",
+          "exEn": "Review your browser's privacy settings before installing new extensions.",
+          "exVi": "Hãy xem lại cài đặt quyền riêng tư của trình duyệt trước khi cài tiện ích mới."
+        },
+        {
+          "word": "confidential",
+          "pos": "adj",
+          "ipaUS": "/ˌkɑːn.fəˈden.ʃəl/",
+          "ipaUK": "/ˌkɒn.fɪˈden.ʃəl/",
+          "stress": "kaan-fuh-DEN-shuhl",
+          "meaning": "Bảo mật, tuyệt mật",
+          "tip": "Nhấn âm 3 ngay trước -tial (/ʃəl/).",
+          "exEn": "Please do not forward this document—it contains confidential client data.",
+          "exVi": "Xin đừng chuyển tiếp tài liệu này — nó chứa dữ liệu bảo mật của khách hàng."
+        },
+        {
+          "word": "verify",
+          "pos": "v",
+          "ipaUS": "/ˈver.ə.faɪ/",
+          "ipaUK": "/ˈver.ɪ.faɪ/",
+          "stress": "VER-uh-fy",
+          "meaning": "Xác minh, kiểm chứng",
+          "tip": "Nhấn âm 1, âm đầu hữu thanh /v/.",
+          "exEn": "Can you verify these test measurements before we send the report?",
+          "exVi": "Cậu có thể xác minh lại các số đo kiểm thử này trước khi gửi báo cáo không?"
+        },
+        {
+          "word": "benchmark",
+          "pos": "n/v",
+          "ipaUS": "/ˈbentʃ.mɑːrk/",
+          "ipaUK": "/ˈbentʃ.mɑːk/",
+          "stress": "BENCH-maark",
+          "meaning": "Chuẩn đối chiếu / đo đạc so sánh",
+          "tip": "Nhấn âm 1, giữ rõ âm /tʃ/ trước /m/.",
+          "exEn": "Their new processor set a new industry benchmark for battery life.",
+          "exVi": "Bộ vi xử lý mới của họ đã thiết lập chuẩn đối chiếu mới của ngành về thời lượng pin."
+        },
+        {
+          "word": "breakthrough",
+          "pos": "n",
+          "ipaUS": "/ˈbreɪk.θruː/",
+          "ipaUK": "/ˈbreɪk.θruː/",
+          "stress": "BRAYK-throo",
+          "meaning": "Bước đột phá",
+          "tip": "Nhấn âm 1, gh câm, bật âm vô thanh /θ/ + /r/.",
+          "exEn": "Scientists announced a major breakthrough in solid-state battery technology.",
+          "exVi": "Các nhà khoa học đã công bố một bước đột phá lớn trong công nghệ pin thể rắn."
+        },
+        {
+          "word": "keep up with",
+          "pos": "phr. v",
+          "ipaUS": "/ˌkiːp ˈʌp wɪð/",
+          "ipaUK": "/ˌkiːp ˈʌp wɪð/",
+          "stress": "kee-PUP with",
+          "meaning": "Theo kịp, bắt kịp (tốc độ/xu hướng)",
+          "tip": "Nối keep up thành /kiː.pʌp/, nhấn ở UP.",
+          "exEn": "Reading tech newsletters helps me keep up with industry trends.",
+          "exVi": "Đọc bản tin công nghệ giúp tôi theo kịp các xu hướng của ngành."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Cặp khác biệt Mỹ – Anh kinh điển: `privacy`",
+          "points": [
+            "**US English:** **`/ˈpraɪ.və.si/`** (*PRY-vuh-see*, nguyên âm đôi `/aɪ/` giống *private*).",
+            "**UK English:** **`/ˈprɪv.ə.si/`** (*PRIV-uh-see*, nguyên âm ngắn `/ɪ/`).",
+            "Anh bấm nút 🇺🇸 US / 🇬🇧 UK trong trình luyện nghe để so sánh trực tiếp nhé!"
+          ]
+        },
+        {
+          "title": "2 âm `th` đối lập ngay trong cùng 1 bài (`algorithm` vs `breakthrough`)",
+          "points": [
+            "**Hữu thanh `/ð/`** trong `algorithm` (`/ˈæl.ɡə.rɪ.ðəm/`): đầu lưỡi giữa hai răng, **rung dây thanh quản** ở đuôi `-thm` (`/ðəm/`, giống *rhythm*).",
+            "**Vô thanh `/θ/`** trong `breakthrough` (`/ˈbreɪk.θruː/`): đầu lưỡi giữa hai răng, **thổi hơi nhẹ không rung cổ** rồi cuộn lưỡi ngay sang `/r/`."
+          ]
+        },
+        {
+          "title": "Đuôi `-tial` đọc là `/ʃəl/` trong `confidential` (`/ˌkɑːn.fəˈden.ʃəl/`)",
+          "points": [
+            "Tương tự *essential*, *potential*, *initial*: trọng âm luôn rơi vào âm ngay trước `-tial` (**DEN**), và `-tial` đọc cong môi gọn là **`/ʃəl/`**."
+          ]
+        },
+        {
+          "title": "Nối âm tự nhiên & Cụm `/str-/`",
+          "points": [
+            "`keep up with` → nối mượt `keep up` thành **`/kiː.pʌp/`** (*kee-pup with*).",
+            "`streamline` (`/ˈstriːm.laɪn/`) → lướt nhẹ `/s/` vào `/tr/` trong 1 hơi, tránh tách thành *xờ-trim-lai*."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_009_conference_networking",
+      "num": 9,
+      "date": "2026-12-30 10:00",
+      "badge": "Lesson 009 • B2–C1 Socializing & Networking",
+      "title": "Making Small Talk & Networking at a Tech Conference",
+      "subtitle": "Bắt chuyện & Mở rộng mối quan hệ tại hội thảo công nghệ",
+      "audio": "audio/lesson_009_conference_networking.mp3",
+      "dialogue": [
+        {
+          "speaker": "Sarah",
+          "en": "Great keynote speech, wasn't it? What was your biggest takeaway from the panel?",
+          "vi": "Bài phát biểu chính hay quá phải không? Bài học đọng lại lớn nhất của bạn từ phiên tọa đàm là gì?",
+          "tip": "keynote: KEE-noht • takeaway: TAYK-uh-way"
+        },
+        {
+          "speaker": "Thang",
+          "en": "Definitely! I found the section on edge AI really insightful—it actually relates closely to the niche my team works in.",
+          "vi": "Chắc chắn rồi! Mình thấy phần nói về AI tại biên cực kỳ sâu sắc — nó thực sự liên quan mật thiết tới mảng ngách mà nhóm mình đang làm.",
+          "tip": "insightful: IN-syt-fuhl • niche: US /nɪtʃ/ | UK /niːʃ/"
+        },
+        {
+          "speaker": "Sarah",
+          "en": "No way! That's a great icebreaker. I'm Sarah—I lead hardware partnerships at my company. By the way, I think we have a mutual colleague, Kevin?",
+          "vi": "Thật luôn à! Câu mở đầu phá băng tuyệt đấy. Mình là Sarah — phụ trách đối tác phần cứng ở công ty. Nhân tiện, hình như tụi mình có người đồng nghiệp chung là Kevin phải không?",
+          "tip": "icebreaker • mutual: MYOO-choo-uhl"
+        },
+        {
+          "speaker": "Thang",
+          "en": "Yes, Kevin introduced me to this event! It's always easier to build rapport when you share common contacts.",
+          "vi": "Đúng rồi, Kevin giới thiệu mình tới sự kiện này đấy! Luôn dễ tạo sự kết nối ăn ý hơn khi có người quen chung.",
+          "tip": "rapport: ra-POR (chữ t câm!)"
+        },
+        {
+          "speaker": "Sarah",
+          "en": "Totally agree. Since our teams focus on complementary chips, maybe we could collaborate on a demo later this year.",
+          "vi": "Hoàn toàn đồng ý. Vì hai nhóm tập trung vào các dòng chip bổ trợ nhau, biết đâu cuối năm nay tụi mình có thể hợp tác làm một bản demo.",
+          "tip": "collaborate: kuh-LAB-uh-rayt"
+        },
+        {
+          "speaker": "Thang",
+          "en": "I'd love to explore that! Let's swap LinkedIn profiles so I can follow up next week and keep in touch.",
+          "vi": "Mình rất muốn tìm hiểu thêm! Mình trao đổi LinkedIn nhé để tuần sau mình chủ động liên hệ lại và giữ liên lạc.",
+          "tip": "follow up → 'fo-lo-wup' • keep in touch → 'kee-pin touch'"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "keynote",
+          "pos": "n",
+          "ipaUS": "/ˈkiː.noʊt/",
+          "ipaUK": "/ˈkiː.nəʊt/",
+          "stress": "KEE-noht",
+          "meaning": "Bài phát biểu chính / diễn giả chính",
+          "tip": "Nhấn âm 1, kéo dài /iː/ và bật nhẹ /t/ cuối.",
+          "exEn": "The CEO delivered an inspiring keynote on the future of semiconductors.",
+          "exVi": "Vị CEO đã có bài phát biểu chính đầy cảm hứng về tương lai ngành bán dẫn."
+        },
+        {
+          "word": "insightful",
+          "pos": "adj",
+          "ipaUS": "/ˈɪn.saɪt.fəl/",
+          "ipaUK": "/ˈɪn.saɪt.fəl/",
+          "stress": "IN-syt-fuhl",
+          "meaning": "Sâu sắc, giàu góc nhìn giá trị",
+          "tip": "Nhấn âm 1, chữ gh câm, đuôi -ful đọc nhẹ.",
+          "exEn": "Thanks for the insightful feedback on our architecture design.",
+          "exVi": "Cảm ơn bạn vì những góp ý sâu sắc cho bản thiết kế kiến trúc của chúng tôi."
+        },
+        {
+          "word": "collaborate",
+          "pos": "v",
+          "ipaUS": "/kəˈlæb.ə.reɪt/",
+          "ipaUK": "/kəˈlæb.ə.reɪt/",
+          "stress": "kuh-LAB-uh-rayt",
+          "meaning": "Hợp tác, cộng tác",
+          "tip": "Nhấn âm 2, âm đầu schwa nhẹ /kə/.",
+          "exEn": "Our engineering team will collaborate with two universities on this research.",
+          "exVi": "Nhóm kỹ sư của chúng tôi sẽ hợp tác với hai trường đại học trong nghiên cứu này."
+        },
+        {
+          "word": "takeaway",
+          "pos": "n",
+          "ipaUS": "/ˈteɪk.ə.weɪ/",
+          "ipaUK": "/ˈteɪk.ə.weɪ/",
+          "stress": "TAYK-uh-way",
+          "meaning": "Điểm rút ra chính / bài học đọng lại",
+          "tip": "Nhấn âm 1, nối mượt /k/ sang /ə/.",
+          "exEn": "My main takeaway from the workshop is to simplify our onboarding flow.",
+          "exVi": "Bài học lớn nhất tôi rút ra từ buổi hội thảo là đơn giản hóa quy trình đón nhân viên mới."
+        },
+        {
+          "word": "icebreaker",
+          "pos": "n",
+          "ipaUS": "/ˈaɪsˌbreɪ.kɚ/",
+          "ipaUK": "/ˈaɪsˌbreɪ.kər/",
+          "stress": "YS-bray-ker",
+          "meaning": "Câu/hoạt động phá băng mở đầu",
+          "tip": "Nhấn âm 1, giữ rõ âm gió /s/ trước cụm /br/.",
+          "exEn": "Asking about someone's favorite travel spot is an easy icebreaker.",
+          "exVi": "Hỏi về điểm du lịch yêu thích của ai đó là một câu phá băng dễ dàng."
+        },
+        {
+          "word": "niche",
+          "pos": "n/adj",
+          "ipaUS": "/nɪtʃ/ (or /niːʃ/)",
+          "ipaUK": "/niːʃ/",
+          "stress": "NICH (US) / NEESH (UK)",
+          "meaning": "Thị trường ngách / chuyên biệt",
+          "tip": "Anh đọc /niːʃ/, Mỹ phổ biến /nɪtʃ/ hoặc /niːʃ/.",
+          "exEn": "The startup found a profitable niche in low-power medical sensors.",
+          "exVi": "Công ty khởi nghiệp đó đã tìm thấy một thị trường ngách sinh lời ở mảng cảm biến y tế tiêu thụ điện thấp."
+        },
+        {
+          "word": "rapport",
+          "pos": "n",
+          "ipaUS": "/ræpˈɔːr/",
+          "ipaUK": "/ræpˈɔːr/",
+          "stress": "ra-POR",
+          "meaning": "Sự ăn ý, kết nối thân thiện",
+          "tip": "Chữ t CÂM hoàn toàn! Nhấn âm 2.",
+          "exEn": "Good listeners build strong rapport with clients very quickly.",
+          "exVi": "Người biết lắng nghe xây dựng sự kết nối thân thiện với khách hàng rất nhanh."
+        },
+        {
+          "word": "mutual",
+          "pos": "adj",
+          "ipaUS": "/ˈmjuː.tʃu.əl/",
+          "ipaUK": "/ˈmjuː.tʃu.əl/",
+          "stress": "MYOO-choo-uhl",
+          "meaning": "Chung, lẫn nhau",
+          "tip": "Nhấn âm 1, cụm -tu- đọc thành /tʃu/.",
+          "exEn": "We met through a mutual friend back in college.",
+          "exVi": "Chúng tôi quen nhau qua một người bạn chung hồi đại học."
+        },
+        {
+          "word": "follow up",
+          "pos": "phr. v",
+          "ipaUS": "/ˌfɑː.loʊ ˈʌp/",
+          "ipaUK": "/ˌfɒl.əʊ ˈʌp/",
+          "stress": "fo-lo-WUP",
+          "meaning": "Liên hệ tiếp theo, theo sát",
+          "tip": "Nhấn UP, nối âm trượt /w/ nhẹ giữa oʊ và ʌ.",
+          "exEn": "I'll follow up with an email tomorrow morning with the slides attached.",
+          "exVi": "Sáng mai tôi sẽ liên hệ lại qua email có đính kèm bộ slide."
+        },
+        {
+          "word": "keep in touch",
+          "pos": "phrase",
+          "ipaUS": "/ˌkiːp ɪn ˈtʌtʃ/",
+          "ipaUK": "/ˌkiːp ɪn ˈtʌtʃ/",
+          "stress": "kee-pin TOUCH",
+          "meaning": "Giữ liên lạc",
+          "tip": "Nối keep in thành /kiː.pɪn/, nhấn ở touch.",
+          "exEn": "It was great meeting you—let's definitely keep in touch!",
+          "exVi": "Rất vui được gặp bạn — nhất định giữ liên lạc nhé!"
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Từ mượn tiếng Pháp câm âm cuối — `rapport` (`/ræpˈɔːr/`)",
+          "points": [
+            "Giống như *ballet* (`/bæˈleɪ/`) hay *buffet* (`/bəˈfeɪ/`), chữ **`t`** ở cuối **rapport** **câm hoàn toàn**! Nhấn mạnh vào âm 2: *ra-**POR*** (tránh đọc thành *ra-pót*)."
+          ]
+        },
+        {
+          "title": "Khác biệt thú vị giữa giọng Mỹ & giọng Anh ở `niche`",
+          "points": [
+            "Giọng Anh (UK): **`/niːʃ/`** (*neesh*, giữ nguyên kiểu Pháp).",
+            "Giọng Mỹ (US): phổ biến cả **`/nɪtʃ/`** (*nich*, vần giống *rich*) lẫn **`/niːʃ/`**. Hiểu cả hai cách giúp anh nghe tự tin trong mọi hội thảo quốc tế!"
+          ]
+        },
+        {
+          "title": "Âm đầu schwa `/ə/` trong `collaborate` (`/kəˈlæb.ə.reɪt/`)",
+          "points": [
+            "Rất nhiều người đọc nặng thành *cô-la-bơ-rết*. Thực tế âm 1 lướt cực nhẹ là **`/kə/`**, trọng âm dồn vào âm 2 **`/ˈlæb/`** (*kuh-**LAB**-uh-rayt*)."
+          ]
+        },
+        {
+          "title": "Âm trượt `/w/` & Nối phụ âm-nguyên âm tự nhiên",
+          "points": [
+            "`follow up` → miệng tròn ở `/oʊ/` tự nhiên tạo âm trượt **`/w/`** nối sang `up`: **`/ˈfɑː.loʊ.wʌp/`** (*fo-lo-wup*).",
+            "`keep in touch` → nối `/p/` của `keep` sang `in`: **`/kiː.pɪn ˈtʌtʃ/`** (*kee-pin touch*)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_008_customer_service_returns",
+      "num": 8,
+      "date": "2026-12-30 08:00",
+      "badge": "Lesson 008 • B1–B2 Daily Errands & Customer Service",
+      "title": "Returning a Defective Gadget & Requesting a Replacement",
+      "subtitle": "Đổi trả thiết bị bị lỗi & Yêu cầu bảo hành",
+      "audio": "audio/lesson_008_customer_service_returns.mp3",
+      "dialogue": [
+        {
+          "speaker": "Hai",
+          "en": "Hi there! I bought these wireless earbuds last week, and they seem to be defective—the charging case keeps malfunctioning.",
+          "vi": "Chào bạn! Tôi mua cặp tai nghe không dây này tuần trước, và nó có vẻ bị lỗi — hộp sạc cứ bị trục trặc liên tục.",
+          "tip": "defective: di-FEK-tiv (bật /v/) • malfunctioning"
+        },
+        {
+          "speaker": "Rep",
+          "en": "I'm sorry to hear that! Don't worry, we'll sort out this issue for you right away. Do you still have the original packaging?",
+          "vi": "Rất tiếc khi nghe điều đó! Anh đừng lo, chúng tôi sẽ giải quyết ổn thỏa vấn đề này cho anh ngay lập tức. Anh còn giữ hộp bao bì gốc không ạ?",
+          "tip": "sort out → 'sor-dout' • packaging: PAK-i-jing (↗)"
+        },
+        {
+          "speaker": "Hai",
+          "en": "Yes, I brought the box and the receipt. Since it's still under warranty, what's your return policy?",
+          "vi": "Có, tôi mang theo cả hộp và biên lai đây. Vì vẫn còn trong hạn bảo hành nên chính sách đổi trả bên mình thế nào nhỉ?",
+          "tip": "receipt: ri-SEET • warranty • policy: PAA-luh-see"
+        },
+        {
+          "speaker": "Rep",
+          "en": "Within 30 days, you can choose either a full refund or a brand-new replacement on the spot.",
+          "vi": "Trong vòng 30 ngày, anh có thể chọn hoàn tiền toàn bộ hoặc đổi một sản phẩm mới tinh ngay tại chỗ ạ.",
+          "tip": "refund (n): REE-fund • replacement: ri-PLAYS-muhnt"
+        },
+        {
+          "speaker": "Hai",
+          "en": "A replacement would be great—I really like the sound quality when it works!",
+          "vi": "Đổi cái mới thì tuyệt quá — tôi rất thích chất lượng âm thanh khi nó hoạt động bình thường!",
+          "tip": "works: bật rõ cụm /rks/"
+        },
+        {
+          "speaker": "Rep",
+          "en": "All set! I'll process the exchange promptly so you don't have to deal with any hassle.",
+          "vi": "Xong xuôi rồi ạ! Tôi sẽ xử lý thủ tục đổi hàng thật nhanh chóng để anh không gặp chút phiền phức nào.",
+          "tip": "promptly: PRAAMPT-lee • hassle: HAS-uhl"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "defective",
+          "pos": "adj",
+          "ipaUS": "/dɪˈfek.tɪv/",
+          "ipaUK": "/dɪˈfek.tɪv/",
+          "stress": "di-FEK-tiv",
+          "meaning": "Bị lỗi kỹ thuật, có khuyết tật",
+          "tip": "Nhấn âm 2, bật rõ âm hữu thanh /v/ ở cuối.",
+          "exEn": "The store recalled a batch of defective power banks.",
+          "exVi": "Cửa hàng đã thu hồi một lô sạc dự phòng bị lỗi."
+        },
+        {
+          "word": "warranty",
+          "pos": "n",
+          "ipaUS": "/ˈwɔːr.ən.ti/",
+          "ipaUK": "/ˈwɒr.ən.ti/",
+          "stress": "WOR-uhn-tee",
+          "meaning": "Chế độ / giấy bảo hành",
+          "tip": "Nhấn âm 1, âm đầu tròn môi /wɔːr/.",
+          "exEn": "This laptop comes with a two-year international warranty.",
+          "exVi": "Chiếc laptop này đi kèm bảo hành quốc tế hai năm."
+        },
+        {
+          "word": "refund",
+          "pos": "n/v",
+          "ipaUS": "/ˈriː.fʌnd/ (n) • /riːˈfʌnd/ (v)",
+          "ipaUK": "/ˈriː.fʌnd/ (n) • /riːˈfʌnd/ (v)",
+          "stress": "REE-fund (n) / ree-FUND (v)",
+          "meaning": "Tiền hoàn lại / hoàn tiền",
+          "tip": "Danh từ nhấn âm 1, động từ nhấn âm 2.",
+          "exEn": "If the package doesn't arrive by Friday, I'll ask for a full refund.",
+          "exVi": "Nếu kiện hàng không tới trước thứ Sáu, tôi sẽ yêu cầu hoàn tiền toàn bộ."
+        },
+        {
+          "word": "replacement",
+          "pos": "n",
+          "ipaUS": "/rɪˈpleɪs.mənt/",
+          "ipaUK": "/rɪˈpleɪs.mənt/",
+          "stress": "ri-PLAYS-muhnt",
+          "meaning": "Sản phẩm thay thế",
+          "tip": "Nhấn âm 2, giữ rõ âm gió /s/ trước /m/.",
+          "exEn": "They shipped a free replacement within 48 hours.",
+          "exVi": "Họ đã giao một sản phẩm thay thế miễn phí trong vòng 48 giờ."
+        },
+        {
+          "word": "malfunction",
+          "pos": "v/n",
+          "ipaUS": "/ˌmælˈfʌŋk.ʃən/",
+          "ipaUK": "/ˌmælˈfʌŋk.ʃən/",
+          "stress": "mal-FUNGK-shuhn",
+          "meaning": "Trục trặc, hoạt động sai hỏng",
+          "tip": "Nhấn âm 2, giữ âm mũi /ŋk/ trước /ʃən/.",
+          "exEn": "The printer began to malfunction right before the client presentation.",
+          "exVi": "Chiếc máy in bắt đầu trục trặc ngay trước buổi thuyết trình với khách hàng."
+        },
+        {
+          "word": "policy",
+          "pos": "n",
+          "ipaUS": "/ˈpɑː.lə.si/",
+          "ipaUK": "/ˈpɒl.ə.si/",
+          "stress": "PAA-luh-see",
+          "meaning": "Chính sách, quy định",
+          "tip": "Nhấn âm 1 (khác với police nhấn âm 2!).",
+          "exEn": "Always read the cancellation policy before booking a non-refundable hotel.",
+          "exVi": "Luôn đọc chính sách hủy phòng trước khi đặt khách sạn không hoàn tiền."
+        },
+        {
+          "word": "packaging",
+          "pos": "n",
+          "ipaUS": "/ˈpæk.ɪ.dʒɪŋ/",
+          "ipaUK": "/ˈpæk.ɪ.dʒɪŋ/",
+          "stress": "PAK-i-jing",
+          "meaning": "Bao bì, hộp đóng gói",
+          "tip": "Nhấn âm 1, âm giữa /dʒ/ mềm, đuôi mũi /ŋ/.",
+          "exEn": "Many brands are switching to eco-friendly packaging.",
+          "exVi": "Nhiều thương hiệu đang chuyển sang bao bì thân thiện môi trường."
+        },
+        {
+          "word": "hassle",
+          "pos": "n",
+          "ipaUS": "/ˈhæs.əl/",
+          "ipaUK": "/ˈhæs.əl/",
+          "stress": "HAS-uhl",
+          "meaning": "Sự phiền phức, rắc rối",
+          "tip": "Nhấn âm 1, nguyên âm /æ/ mở rộng, đuôi /əl/ nhẹ.",
+          "exEn": "Online check-in saves you the hassle of waiting in long lines.",
+          "exVi": "Làm thủ tục trực tuyến giúp bạn đỡ phiền phức khi phải xếp hàng dài."
+        },
+        {
+          "word": "promptly",
+          "pos": "adv",
+          "ipaUS": "/ˈprɑːmpt.li/",
+          "ipaUK": "/ˈprɒmpt.li/",
+          "stress": "PRAAMPT-lee",
+          "meaning": "Nhanh chóng, kịp thời",
+          "tip": "Nhấn âm 1, âm /t/ giữa /p/ và /l/ đọc rất nhẹ.",
+          "exEn": "Thank you for replying so promptly to my email.",
+          "exVi": "Cảm ơn bạn đã phản hồi email của tôi nhanh chóng như vậy."
+        },
+        {
+          "word": "sort out",
+          "pos": "phr. v",
+          "ipaUS": "/sɔːrt aʊt/",
+          "ipaUK": "/sɔːt aʊt/",
+          "stress": "sor-DOUT (US)",
+          "meaning": "Giải quyết ổn thỏa, thu xếp xong",
+          "tip": "Giọng Mỹ nối âm bằng Flap T thành /sɔːr.t̬aʊt/.",
+          "exEn": "Give me ten minutes—I'll sort out the billing mistake for you.",
+          "exVi": "Cho tôi mười phút — tôi sẽ giải quyết ổn thỏa lỗi hóa đơn cho anh."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Đổi trọng âm Danh từ vs Động từ với `refund`",
+          "points": [
+            "**Danh từ (nhấn âm 1):** *I'd like a full **RE**fund.* (`/ˈriː.fʌnd/`).",
+            "**Động từ (nhấn âm 2):** *They will re**FUND** my credit card.* (`/riːˈfʌnd/`).",
+            "Quy tắc này áp dụng cho rất nhiều từ công sở 2 âm tiết (*REcord / reCORD*, *PROject / proJECT*, *UPdate / upDATE*)."
+          ]
+        },
+        {
+          "title": "Tránh cặp từ cực dễ nhầm: `policy` vs `police`",
+          "points": [
+            "**policy** (*chính sách*): 3 âm tiết, nhấn âm 1 — **`/ˈpɑː.lə.si/`** (*PAA-luh-see*).",
+            "**police** (*cảnh sát*): 2 âm tiết, nhấn âm 2 — **`/pəˈliːs/`** (*puh-LEES*)."
+          ]
+        },
+        {
+          "title": "Nối âm Flap T giọng Mỹ trong `sort out` (`/sɔːr.t̬aʊt/`)",
+          "points": [
+            "Vì chữ `t` ở cuối `sort` đứng giữa `/r/` và nguyên âm `out`, người Mỹ nối liền thành **`/sɔːr.t̬aʊt/`** (*sor-dout*) cực kỳ mượt mà."
+          ]
+        },
+        {
+          "title": "Âm cuối `/v/` hữu thanh trong `defective` (`/dɪˈfek.tɪv/`)",
+          "points": [
+            "Nhớ đặt răng cửa trên chạm nhẹ môi dưới và rung cổ họng để kết thúc bằng `/v/` — tránh đọc thành `/f/` (*di-fék-típ*) hoặc bỏ mất âm cuối."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_007_movies_series_entertainment",
+      "num": 7,
+      "date": "2026-12-29 22:00",
+      "badge": "Lesson 007 • B1–C1 Hobbies & Entertainment",
+      "title": "Recommending a Great Series & Avoiding Spoilers",
+      "subtitle": "Giới thiệu phim bộ hay & Tránh tiết lộ nội dung",
+      "audio": "audio/lesson_007_movies_series_entertainment.mp3",
+      "dialogue": [
+        {
+          "speaker": "Maya",
+          "en": "Have you started watching that new sci-fi thriller yet? I got completely hooked after the first episode!",
+          "vi": "Cậu đã bắt đầu xem bộ phim khoa học viễn tưởng giật gân mới đó chưa? Mình mê mẩn luôn ngay từ tập đầu tiên!",
+          "tip": "hooked: /hʊkt/ (1 âm tiết, đuôi /t/)"
+        },
+        {
+          "speaker": "Long",
+          "en": "Not yet! To be honest, sci-fi isn't usually my favorite genre, and I wondered if it was a bit overrated.",
+          "vi": "Chưa đâu! Thật lòng thì khoa học viễn tưởng thường không phải thể loại yêu thích của mình, và mình đang tự hỏi liệu nó có bị thổi phồng quá mức không.",
+          "tip": "genre: ZHAAN-ruh (/ʒ/) • overrated"
+        },
+        {
+          "speaker": "Maya",
+          "en": "Trust me, it lives up to the hype. The story is super gripping, the cinematography is stunning, and the soundtrack gives you chills.",
+          "vi": "Tin mình đi, nó xứng đáng với lời khen đấy. Cốt truyện cực kỳ lôi cuốn, kỹ thuật quay phim đẹp mê hồn, còn nhạc phim nghe nổi da gà luôn.",
+          "tip": "gripping • cinematography • soundtrack"
+        },
+        {
+          "speaker": "Long",
+          "en": "Okay, you've convinced me! Just promise me—no spoilers!",
+          "vi": "Được rồi, cậu thuyết phục được mình đấy! Nhưng hứa đi — không tiết lộ nội dung nhé!",
+          "tip": "spoilers: SPOY-lerz (đuôi /z/)"
+        },
+        {
+          "speaker": "Maya",
+          "en": "My lips are sealed! All I'll say is there's an insane plot twist in episode four, and every episode ends on a massive cliffhanger.",
+          "vi": "Mình sẽ kín như bưng! Mình chỉ nói là có một cú ngoặt cốt truyện điên rồ ở tập bốn, và tập nào cũng kết lửng cực kỳ hồi hộp.",
+          "tip": "plot twist • cliffhanger (/ŋ/ không bật /ɡ/)"
+        },
+        {
+          "speaker": "Long",
+          "en": "Uh-oh, that sounds dangerous—I'll probably end up trying to binge-watch the whole season this weekend!",
+          "vi": "Ôi chao, nghe nguy hiểm quá — chắc cuối tuần này mình lại cày hết nguyên mùa phim mất thôi!",
+          "tip": "binge-watch: BINJ-waach"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "binge-watch",
+          "pos": "v",
+          "ipaUS": "/ˈbɪndʒˌwɑːtʃ/",
+          "ipaUK": "/ˈbɪndʒˌwɒtʃ/",
+          "stress": "BINJ-waach",
+          "meaning": "Cày phim liên tục nhiều tập",
+          "tip": "Phân biệt /dʒ/ (hữu thanh) ở binge và /tʃ/ (vô thanh) ở watch.",
+          "exEn": "We stayed indoors on a rainy Sunday to binge-watch our favorite comedy.",
+          "exVi": "Chúng tôi ở trong nhà ngày Chủ nhật mưa để cày bộ phim hài yêu thích."
+        },
+        {
+          "word": "genre",
+          "pos": "n",
+          "ipaUS": "/ˈʒɑːn.rə/",
+          "ipaUK": "/ˈʒɒn.rə/",
+          "stress": "ZHAAN-ruh",
+          "meaning": "Thể loại (phim, sách, nhạc)",
+          "tip": "Âm đầu là /ʒ/ (giống measure/vision), không đọc gen-re.",
+          "exEn": "What genre of music do you usually listen to while working?",
+          "exVi": "Bạn thường nghe thể loại nhạc nào khi làm việc?"
+        },
+        {
+          "word": "plot twist",
+          "pos": "n",
+          "ipaUS": "/ˈplɑːt ˌtwɪst/",
+          "ipaUK": "/ˈplɒt ˌtwɪst/",
+          "stress": "PLAAT twist",
+          "meaning": "Cú ngoặt cốt truyện bất ngờ",
+          "tip": "Nhấn PLAAT, giữ rõ cụm phụ âm /st/ ở cuối twist.",
+          "exEn": "Nobody saw the final plot twist coming—it shocked the entire audience.",
+          "exVi": "Không ai đoán trước được cú ngoặt cốt truyện cuối cùng — cả rạp đều sốc."
+        },
+        {
+          "word": "spoiler",
+          "pos": "n",
+          "ipaUS": "/ˈspɔɪ.lɚ/",
+          "ipaUK": "/ˈspɔɪ.lər/",
+          "stress": "SPOY-ler",
+          "meaning": "Thông tin làm lộ nội dung phim/sách",
+          "tip": "Nhấn âm 1, nguyên âm đôi /ɔɪ/ tròn môi rõ.",
+          "exEn": "I stayed off social media all week to avoid spoilers for the finale.",
+          "exVi": "Tôi tránh mạng xã hội cả tuần để khỏi dính tiết lộ nội dung tập cuối."
+        },
+        {
+          "word": "gripping",
+          "pos": "adj",
+          "ipaUS": "/ˈɡrɪp.ɪŋ/",
+          "ipaUK": "/ˈɡrɪp.ɪŋ/",
+          "stress": "GRIP-ing",
+          "meaning": "Lôi cuốn, hấp dẫn không rời mắt",
+          "tip": "Nhấn âm 1, âm /ɪ/ ngắn, kết thúc âm mũi /ŋ/.",
+          "exEn": "That documentary was so gripping that I didn't check my phone once.",
+          "exVi": "Bộ phim tài liệu đó lôi cuốn đến mức tôi không nhìn điện thoại một lần nào."
+        },
+        {
+          "word": "overrated",
+          "pos": "adj",
+          "ipaUS": "/ˌoʊ.vɚˈreɪ.t̬ɪd/",
+          "ipaUK": "/ˌəʊ.vəˈreɪ.tɪd/",
+          "stress": "oh-ver-RAY-tid",
+          "meaning": "Được đánh giá quá cao (thổi phồng)",
+          "tip": "Nhấn âm 3, giọng Mỹ đọc Flap T nhẹ như âm d.",
+          "exEn": "Everyone praised that cafe, though I thought the pastries were a bit overrated.",
+          "exVi": "Ai cũng khen quán cà phê đó, dù tôi thấy bánh ngọt hơi bị đánh giá quá cao."
+        },
+        {
+          "word": "cinematography",
+          "pos": "n",
+          "ipaUS": "/ˌsɪn.ə.məˈtɑː.ɡrə.fi/",
+          "ipaUK": "/ˌsɪn.ə.məˈtɒɡ.rə.fi/",
+          "stress": "sin-uh-muh-TAA-gruh-fee",
+          "meaning": "Kỹ thuật quay phim, nghệ thuật hình ảnh",
+          "tip": "Nhấn âm 4 ngay trước đuôi -graphy.",
+          "exEn": "The film won an Oscar for its breathtaking cinematography.",
+          "exVi": "Bộ phim đã giành giải Oscar nhờ kỹ thuật quay phim đẹp ngoạn mục."
+        },
+        {
+          "word": "soundtrack",
+          "pos": "n",
+          "ipaUS": "/ˈsaʊnd.træk/",
+          "ipaUK": "/ˈsaʊnd.træk/",
+          "stress": "SOWND-trak",
+          "meaning": "Nhạc phim",
+          "tip": "Nhấn âm 1, âm /d/ lướt nhẹ trước cụm /tr/.",
+          "exEn": "I still listen to the movie's soundtrack whenever I need to focus.",
+          "exVi": "Tôi vẫn nghe nhạc phim đó mỗi khi cần tập trung."
+        },
+        {
+          "word": "cliffhanger",
+          "pos": "n",
+          "ipaUS": "/ˈklɪfˌhæŋ.ɚ/",
+          "ipaUK": "/ˈklɪfˌhæŋ.ər/",
+          "stress": "KLIF-hang-er",
+          "meaning": "Đoạn kết lửng gây hồi hộp",
+          "tip": "Nhấn âm 1, âm /ŋ/ thuần túy (không đọc hang-gơ).",
+          "exEn": "The season ended on a huge cliffhanger, leaving fans anxious for next year.",
+          "exVi": "Mùa phim khép lại bằng một đoạn kết lửng cực lớn, khiến khán giả đứng ngồi không yên chờ năm sau."
+        },
+        {
+          "word": "hooked",
+          "pos": "adj",
+          "ipaUS": "/hʊkt/",
+          "ipaUK": "/hʊkt/",
+          "stress": "HOOKT",
+          "meaning": "Bị cuốn hút, mê mẩn",
+          "tip": "1 âm tiết duy nhất, đuôi -ed sau /k/ đọc là /t/.",
+          "exEn": "Once you read the first chapter of that mystery novel, you'll be hooked.",
+          "exVi": "Một khi bạn đọc chương đầu cuốn tiểu thuyết trinh thám đó, bạn sẽ mê mẩn ngay."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Từ mượn tiếng Pháp dễ đọc sai nhất — `genre` (`/ˈʒɑːn.rə/`)",
+          "points": [
+            "Không đọc là *gen-re* hay *zen-rơ*! Âm đầu là **`/ʒ/`** (giống âm giữa trong *vision*, *measure*, *television* — môi hơi chu tròn và rung dây thanh quản): **`/ˈʒɑːn.rə/`** (*ZHAAN-ruh*)."
+          ]
+        },
+        {
+          "title": "Quy tắc trọng âm cho từ đuôi `-graphy` (`cinematography`)",
+          "points": [
+            "Mọi từ tiếng Anh kết thúc bằng `-graphy` (*photography, geography, biography, cinematography*) đều có **trọng âm rơi ngay trước `-graphy`**: *sin-uh-muh-**TAA**-gruh-fee* (`/ˌsɪn.ə.məˈtɑː.ɡrə.fi/`)."
+          ]
+        },
+        {
+          "title": "Âm mũi `/ŋ/` thuần túy trong `cliffhanger` (`/ˈklɪfˌhæŋ.ɚ/`)",
+          "points": [
+            "Cụm `ng` trong *hanger* (và *singer*) chỉ đọc là âm mũi **`/ŋ/`** nhẹ, tuyệt đối **không** bật âm `/ɡ/` cứng như trong *finger* (`/ˈfɪŋ.ɡɚ/`)."
+          ]
+        },
+        {
+          "title": "Đuôi `-ed` gọn 1 âm tiết trong `hooked` (`/hʊkt/`)",
+          "points": [
+            "Vì âm trước là âm vô thanh `/k/`, nên `-ed` đọc là **`/t/`** ngay liền sau `/k/` (`hook-t`), nguyên âm ngắn `/ʊ/` (giống *book*, *look*)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_006_finance_budgeting",
+      "num": 6,
+      "date": "2026-12-29 20:00",
+      "badge": "Lesson 006 • B1–B2 Finance & Personal Budgeting",
+      "title": "Managing Subscriptions & Planning a Monthly Budget",
+      "subtitle": "Quản lý các gói đăng ký & Lập ngân sách hàng tháng",
+      "audio": "audio/lesson_006_finance_budgeting.mp3",
+      "dialogue": [
+        {
+          "speaker": "Bao",
+          "en": "I just checked my bank statement, and I went way over budget this month.",
+          "vi": "Mình vừa kiểm tra sao kê ngân hàng, tháng này tiêu vượt ngân sách nhiều quá.",
+          "tip": "checked: /tʃekt/ • budget: BUJ-it"
+        },
+        {
+          "speaker": "David",
+          "en": "What was your biggest expense? Rent, or dining out?",
+          "vi": "Khoản chi lớn nhất của cậu là gì? Tiền thuê nhà hay ăn ngoài?",
+          "tip": "expense: ik-SPENS • Rent ↗ or dining out ↘"
+        },
+        {
+          "speaker": "Bao",
+          "en": "Neither! It was a bunch of unused streaming subscriptions and late-night impulse buys online.",
+          "vi": "Không phải cả hai! Toàn là mấy gói đăng ký xem phim không dùng tới với mấy lần mua hàng bốc đồng lúc nửa đêm trên mạng.",
+          "tip": "subscriptions: suhb-SKRIP-shuhnz • impulse buys"
+        },
+        {
+          "speaker": "David",
+          "en": "That adds up fast. I started tracking every receipt and decided to cut back on takeout by cooking more affordable meals at home.",
+          "vi": "Mấy thứ đó cộng dồn nhanh lắm. Mình bắt đầu theo dõi từng biên lai và quyết định cắt giảm đồ ăn mang về bằng cách tự nấu các bữa phải chăng hơn ở nhà.",
+          "tip": "receipt: ri-SEET (câm p!) • cut back on → 'cut ba-kaan'"
+        },
+        {
+          "speaker": "Bao",
+          "en": "Smart move. I also forgot to submit my travel claim so the company can reimburse me for last week's taxi rides.",
+          "vi": "Khôn ngoan đấy. Mình còn quên nộp yêu cầu thanh toán công tác để công ty hoàn trả tiền taxi tuần trước nữa.",
+          "tip": "reimburse: ree-im-BURS (nhấn âm 3)"
+        },
+        {
+          "speaker": "David",
+          "en": "Definitely submit that tomorrow! Once I built a solid emergency fund, all that careful planning really started to pay off.",
+          "vi": "Nhớ nộp ngay ngày mai nhé! Từ khi mình xây xong quỹ dự phòng khẩn cấp vững chắc, mọi kế hoạch chi tiêu cẩn thận đó thực sự bắt đầu mang lại kết quả xứng đáng.",
+          "tip": "emergency fund • pay off → /peɪ.jɔːf/"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "budget",
+          "pos": "n/v",
+          "ipaUS": "/ˈbʌdʒ.ɪt/",
+          "ipaUK": "/ˈbʌdʒ.ɪt/",
+          "stress": "BUJ-it",
+          "meaning": "Ngân sách / lập ngân sách",
+          "tip": "Chữ d câm, nguyên âm u đọc /ʌ/ ngắn gọn.",
+          "exEn": "We need to stick to a strict monthly budget while saving for a house.",
+          "exVi": "Chúng tôi cần tuân thủ ngân sách hàng tháng chặt chẽ khi đang tiết kiệm mua nhà."
+        },
+        {
+          "word": "subscription",
+          "pos": "n",
+          "ipaUS": "/səbˈskrɪp.ʃən/",
+          "ipaUK": "/səbˈskrɪp.ʃən/",
+          "stress": "suhb-SKRIP-shuhn",
+          "meaning": "Gói đăng ký định kỳ",
+          "tip": "Nhấn âm 2, đọc liền cụm /skr/ và đuôi /ʃən/.",
+          "exEn": "I canceled three app subscriptions that I hadn't used in months.",
+          "exVi": "Tôi đã hủy ba gói đăng ký ứng dụng mà mấy tháng rồi không đụng tới."
+        },
+        {
+          "word": "impulse buy",
+          "pos": "n",
+          "ipaUS": "/ˈɪm.pʌls baɪ/",
+          "ipaUK": "/ˈɪm.pʌls baɪ/",
+          "stress": "IM-puhls by",
+          "meaning": "Món đồ mua bốc đồng",
+          "tip": "Nhấn âm 1 ở impulse, giữ rõ cụm /ls/.",
+          "exEn": "Waiting 24 hours before checking out helps prevent impulse buys.",
+          "exVi": "Đợi 24 tiếng trước khi thanh toán giúp tránh việc mua hàng bốc đồng."
+        },
+        {
+          "word": "expense",
+          "pos": "n",
+          "ipaUS": "/ɪkˈspens/",
+          "ipaUK": "/ɪkˈspens/",
+          "stress": "ik-SPENS",
+          "meaning": "Khoản chi phí",
+          "tip": "Nhấn âm 2, bật nhẹ âm gió /s/ ở cuối.",
+          "exEn": "Utilities and groceries are our main household expenses.",
+          "exVi": "Tiền điện nước và thực phẩm là những khoản chi chính trong gia đình."
+        },
+        {
+          "word": "cut back on",
+          "pos": "phr. v",
+          "ipaUS": "/kʌt bæk ɑːn/",
+          "ipaUK": "/kʌt bæk ɒn/",
+          "stress": "kut ba-KAAN",
+          "meaning": "Cắt giảm (chi tiêu / tiêu thụ)",
+          "tip": "Chặn hơi /t/ trước /b/, nối âm back on thành ba-kaan.",
+          "exEn": "I'm trying to cut back on sugar and sugary drinks this year.",
+          "exVi": "Năm nay tôi đang cố cắt giảm đường và đồ uống có đường."
+        },
+        {
+          "word": "affordable",
+          "pos": "adj",
+          "ipaUS": "/əˈfɔːr.də.bəl/",
+          "ipaUK": "/əˈfɔː.də.bəl/",
+          "stress": "uh-FOR-duh-buhl",
+          "meaning": "Hợp túi tiền, giá phải chăng",
+          "tip": "Nhấn âm 2, âm đầu schwa nhẹ /ə/.",
+          "exEn": "Finding an affordable apartment near the city center is challenging.",
+          "exVi": "Tìm một căn hộ giá phải chăng gần trung tâm thành phố khá khó khăn."
+        },
+        {
+          "word": "emergency fund",
+          "pos": "n",
+          "ipaUS": "/ɪˈmɝː.dʒən.si fʌnd/",
+          "ipaUK": "/ɪˈmɜː.dʒən.si fʌnd/",
+          "stress": "i-MUR-juhn-see fund",
+          "meaning": "Quỹ dự phòng khẩn cấp",
+          "tip": "Nhấn âm 2 ở emergency, giữ rõ đuôi /nd/ ở fund.",
+          "exEn": "Financial planners recommend keeping six months of living costs in an emergency fund.",
+          "exVi": "Các chuyên gia tài chính khuyên nên giữ 6 tháng chi phí sinh hoạt trong quỹ dự phòng khẩn cấp."
+        },
+        {
+          "word": "receipt",
+          "pos": "n",
+          "ipaUS": "/rɪˈsiːt/",
+          "ipaUK": "/rɪˈsiːt/",
+          "stress": "ri-SEET",
+          "meaning": "Biên lai, hóa đơn thanh toán",
+          "tip": "Chữ p CÂM hoàn toàn! Đọc vần giống seat.",
+          "exEn": "Always keep your receipt in case you need to return the item.",
+          "exVi": "Luôn giữ lại biên lai phòng khi bạn cần đổi trả món hàng."
+        },
+        {
+          "word": "reimburse",
+          "pos": "v",
+          "ipaUS": "/ˌriː.ɪmˈbɝːs/",
+          "ipaUK": "/ˌriː.ɪmˈbɜːs/",
+          "stress": "ree-im-BURS",
+          "meaning": "Hoàn trả tiền, thanh toán lại",
+          "tip": "Nhấn âm 3, bật rõ âm gió /s/ cuối.",
+          "exEn": "The company will reimburse all approved client dinner costs.",
+          "exVi": "Công ty sẽ hoàn trả toàn bộ chi phí tiếp khách ăn tối đã được duyệt."
+        },
+        {
+          "word": "pay off",
+          "pos": "phr. v",
+          "ipaUS": "/peɪ ɔːf/",
+          "ipaUK": "/peɪ ɒf/",
+          "stress": "pay-YAWF",
+          "meaning": "Mang lại thành quả xứng đáng / trả hết nợ",
+          "tip": "Nối âm trượt /j/ nhẹ giữa pay và off, giữ rõ /f/ cuối.",
+          "exEn": "All those extra hours of speaking practice will definitely pay off.",
+          "exVi": "Tất cả những giờ luyện nói thêm đó chắc chắn sẽ mang lại thành quả xứng đáng."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "2 âm câm cực kỳ hay đọc nhầm trong đời sống & công sở",
+          "points": [
+            "**receipt** (`/rɪˈsiːt/`): chữ **`p` câm hoàn toàn**! Hãy nhớ cặp âm giống *seat* (`/siːt/`), tránh đọc thành *ri-síp* (nhầm với *recipe* `/ˈres.ə.pi/` — công thức nấu ăn!).",
+            "**budget** (`/ˈbʌdʒ.ɪt/`): cụm `dg` chỉ đọc thành 1 âm **`/dʒ/`**, nguyên âm đầu là `/ʌ/` gọn (*BUJ-it*)."
+          ]
+        },
+        {
+          "title": "Chặn âm `/t/` (Stop T) & Nối âm trong `cut back on`",
+          "points": [
+            "Khi `/t/` đứng ngay trước phụ âm `/b/` (`cut back`), người bản xứ **không bật gió `/t/`** mà chỉ đặt lưỡi chặn hơi rồi chuyển ngay sang `/b/`.",
+            "Tiếp theo, nối phụ âm `/k/` của `back` sang nguyên âm `on`: **`/kʌt̚ bæ.kɑːn/`** (*cut ba-kaan*)."
+          ]
+        },
+        {
+          "title": "Âm trượt nối (Gliding `/j/`) trong `pay off` (`/peɪ.jɔːf/`)",
+          "points": [
+            "Vì `pay` kết thúc bằng nguyên âm đôi `/eɪ/` và `off` bắt đầu bằng nguyên âm `/ɔː/`, miệng tự nhiên tạo một âm trượt `/j/` rất nhẹ nối hai từ liền mạch (*pay-yoff*), kèm âm gió `/f/` rõ ở cuối."
+          ]
+        },
+        {
+          "title": "Phân biệt `expense` (`/ɪkˈspens/`) vs `expensive` (`/ɪkˈspen.sɪv/`)",
+          "points": [
+            "Danh từ **expense** có 2 âm tiết, kết thúc bằng **`/ns/`**.",
+            "Tính từ **expensive** có 3 âm tiết, kết thúc bằng âm hữu thanh **`/v/`** (răng trên chạm môi dưới và rung)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_005_dining_flavors",
+      "num": 5,
+      "date": "2026-12-29 18:00",
+      "badge": "Lesson 005 • B1–B2 Food & Dining",
+      "title": "Ordering Dinner & Describing Flavors at a Restaurant",
+      "subtitle": "Đặt món ăn tối & Miêu tả hương vị tại nhà hàng",
+      "audio": "audio/lesson_005_dining_flavors.mp3",
+      "dialogue": [
+        {
+          "speaker": "Chloe",
+          "en": "Everything on this menu looks delicious! Should we share an appetizer first?",
+          "vi": "Món nào trong thực đơn này nhìn cũng ngon! Mình gọi chung một món khai vị trước nhé?",
+          "tip": "appetizer: AP-uh-ty-zer • 'first? ↗'"
+        },
+        {
+          "speaker": "Khoa",
+          "en": "Sure! How about the crispy spring rolls? Just one thing—I'm allergic to peanuts, so let's double-check the dipping sauce.",
+          "vi": "Chắc chắn rồi! Gọi chả giò giòn thì sao? Chỉ một lưu ý nhỏ — mình bị dị ứng đậu phộng, nên hãy hỏi kỹ lại nước chấm nhé.",
+          "tip": "crispy: KRIS-pee • allergic: uh-LUR-jik"
+        },
+        {
+          "speaker": "Chloe",
+          "en": "Good catch, I'll let the server know. For the main dish, I'm craving something rich and savory rather than sweet.",
+          "vi": "Nhắc hay đấy, để mình báo nhân viên phục vụ. Còn món chính, mình đang thèm món gì đó đậm đà mặn thơm hơn là ngọt.",
+          "tip": "savory: SAY-vuh-ree (âm đầu /eɪ/)"
+        },
+        {
+          "speaker": "Khoa",
+          "en": "Their slow-cooked beef stew is super tender and tastes really authentic—not bland at all like some chain restaurants.",
+          "vi": "Món bò hầm chậm ở đây siêu mềm và rất chuẩn vị — không hề nhạt nhẽo như vài chuỗi nhà hàng khác đâu.",
+          "tip": "tender: TEN-der • authentic: aa-THEN-tik (/θ/) • bland: /blænd/"
+        },
+        {
+          "speaker": "Chloe",
+          "en": "Sold! Are the portions big? I don't want to waste food.",
+          "vi": "Chốt luôn! Khẩu phần có lớn không? Mình không muốn lãng phí đồ ăn.",
+          "tip": "portions: POR-shuhnz (đuôi /z/) • 'big? ↗'"
+        },
+        {
+          "speaker": "Khoa",
+          "en": "Pretty generous, actually, but we can always ask for a box to take the leftovers home. And hey, let's split the bill evenly tonight!",
+          "vi": "Thực ra khá nhiều đấy, nhưng mình luôn có thể xin hộp mang đồ ăn thừa về mà. À này, tối nay mình chia đều hóa đơn nhé!",
+          "tip": "leftovers: LEFT-oh-verz • split the bill: /splɪt ðə bɪl/"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "appetizer",
+          "pos": "n",
+          "ipaUS": "/ˈæp.ə.taɪ.zɚ/",
+          "ipaUK": "/ˈæp.ə.taɪ.zər/",
+          "stress": "AP-uh-ty-zer",
+          "meaning": "Món khai vị",
+          "tip": "Nhấn âm 1, âm -z- đọc hữu thanh /z/.",
+          "exEn": "We ordered garlic bread and soup as an appetizer.",
+          "exVi": "Chúng tôi gọi bánh mì bơ tỏi và súp làm món khai vị."
+        },
+        {
+          "word": "savory",
+          "pos": "adj",
+          "ipaUS": "/ˈseɪ.vɚ.i/",
+          "ipaUK": "/ˈseɪ.vər.i/",
+          "stress": "SAY-vuh-ree",
+          "meaning": "Đậm đà, vị mặn thơm (không ngọt)",
+          "tip": "Âm đầu là /eɪ/ (như save), không đọc /æ/.",
+          "exEn": "I prefer a savory breakfast like eggs and toast over sweet pancakes.",
+          "exVi": "Tôi thích bữa sáng đậm đà như trứng và bánh mì nướng hơn bánh kếp ngọt."
+        },
+        {
+          "word": "crispy",
+          "pos": "adj",
+          "ipaUS": "/ˈkrɪs.pi/",
+          "ipaUK": "/ˈkrɪs.pi/",
+          "stress": "KRIS-pee",
+          "meaning": "Giòn rụm",
+          "tip": "Nhấn âm 1, bật rõ cụm /kr/ và âm gió /s/.",
+          "exEn": "The fried chicken was golden and crispy on the outside.",
+          "exVi": "Món gà rán vàng ươm và giòn rụm bên ngoài."
+        },
+        {
+          "word": "tender",
+          "pos": "adj",
+          "ipaUS": "/ˈten.dɚ/",
+          "ipaUK": "/ˈten.dər/",
+          "stress": "TEN-der",
+          "meaning": "Mềm (thịt/đồ ăn dễ nhai)",
+          "tip": "Nhấn âm 1, bật hơi rõ âm /t/ ở đầu.",
+          "exEn": "Cook the pork on low heat until it becomes juicy and tender.",
+          "exVi": "Nấu thịt heo ở lửa nhỏ cho đến khi mọng nước và mềm."
+        },
+        {
+          "word": "allergic",
+          "pos": "adj",
+          "ipaUS": "/əˈlɝː.dʒɪk/",
+          "ipaUK": "/əˈlɜː.dʒɪk/",
+          "stress": "uh-LUR-jik",
+          "meaning": "Bị dị ứng",
+          "tip": "Nhấn âm 2, âm đầu schwa nhẹ /ə/.",
+          "exEn": "Are you allergic to any ingredients, such as shellfish or dairy?",
+          "exVi": "Anh có bị dị ứng thành phần nào như hải sản có vỏ hay sữa không?"
+        },
+        {
+          "word": "portion",
+          "pos": "n",
+          "ipaUS": "/ˈpɔːr.ʃən/",
+          "ipaUK": "/ˈpɔː.ʃən/",
+          "stress": "POR-shuhn",
+          "meaning": "Khẩu phần ăn",
+          "tip": "Nhấn âm 1, đuôi -tion cong môi /ʃən/.",
+          "exEn": "The restaurant serves huge portions at a very reasonable price.",
+          "exVi": "Nhà hàng phục vụ khẩu phần rất lớn với mức giá hợp lý."
+        },
+        {
+          "word": "authentic",
+          "pos": "adj",
+          "ipaUS": "/ɑːˈθen.t̬ɪk/",
+          "ipaUK": "/ɔːˈθen.tɪk/",
+          "stress": "aa-THEN-tik",
+          "meaning": "Chuẩn vị, đích thực, nguyên bản",
+          "tip": "Nhấn âm 2, âm /θ/ đặt lưỡi giữa hai răng và thổi hơi.",
+          "exEn": "This little shop downtown makes the most authentic pho in the city.",
+          "exVi": "Quán nhỏ ở trung tâm này nấu phở chuẩn vị nhất thành phố."
+        },
+        {
+          "word": "bland",
+          "pos": "adj",
+          "ipaUS": "/blænd/",
+          "ipaUK": "/blænd/",
+          "stress": "BLAND",
+          "meaning": "Nhạt nhẽo, thiếu gia vị",
+          "tip": "Nguyên âm /æ/ mở rộng miệng, giữ cụm /nd/ cuối.",
+          "exEn": "The soup tasted a bit bland, so I added a pinch of salt and pepper.",
+          "exVi": "Món súp hơi nhạt nên tôi thêm một nhúm muối và tiêu."
+        },
+        {
+          "word": "leftovers",
+          "pos": "n (pl.)",
+          "ipaUS": "/ˈleftˌoʊ.vərz/",
+          "ipaUK": "/ˈleftˌəʊ.vəz/",
+          "stress": "LEFT-oh-verz",
+          "meaning": "Đồ ăn thừa (còn lại sau bữa)",
+          "tip": "Nhấn âm 1, đuôi số nhiều đọc hữu thanh /z/.",
+          "exEn": "I usually pack dinner leftovers for lunch the next day.",
+          "exVi": "Tôi thường gói đồ ăn thừa bữa tối để mang đi ăn trưa hôm sau."
+        },
+        {
+          "word": "split the bill",
+          "pos": "phrase",
+          "ipaUS": "/splɪt ðə bɪl/",
+          "ipaUK": "/splɪt ðə bɪl/",
+          "stress": "SPLIT the BIL",
+          "meaning": "Chia hóa đơn (trả chung)",
+          "tip": "Đọc /spl/ liền 1 hơi, giữ âm /l/ tối ở cuối bill.",
+          "exEn": "Since there are six of us, let's just split the bill six ways.",
+          "exVi": "Vì có sáu người, mình cứ chia đều hóa đơn làm sáu phần nhé."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Dịch chuyển trọng âm giữa Danh từ & Tính từ (`allergy` vs `allergic`)",
+          "points": [
+            "Danh từ **allergy** (`/ˈæl.ɚ.dʒi/`): nhấn âm 1, nguyên âm `/æ/`.",
+            "Tính từ **allergic** (`/əˈlɝː.dʒɪk/`): nhảy trọng âm sang **âm 2**, âm đầu rút gọn thành schwa `/ə/` (*uh-LUR-jik*). Đây là quy tắc cực hữu ích với nhiều từ đuôi `-ic` (*economy → economic*, *photograph → photographic*)."
+          ]
+        },
+        {
+          "title": "Âm vô thanh `/θ/` trong `authentic` (`/ɑːˈθen.t̬ɪk/`)",
+          "points": [
+            "Đưa đầu lưỡi nhô nhẹ giữa hai hàm răng cửa, thổi luồng hơi êm ra ngoài (không rung cổ họng) để tránh đọc nhầm thành *o-ten-tíc* (`/t/`)."
+          ]
+        },
+        {
+          "title": "Âm cuối `-s` đọc là `/z/` trong `leftovers` (`/ˈleftˌoʊ.vərz/`)",
+          "points": [
+            "Vì âm trước `-s` là âm hữu thanh (`/r/` giọng Mỹ hoặc `/ə/` giọng Anh), nên `-s` **bắt buộc đọc là `/z/`** (rung cổ họng), không xì vô thanh `/s/`."
+          ]
+        },
+        {
+          "title": "Cụm 3 phụ âm đầu `/spl-/` trong `split the bill`",
+          "points": [
+            "Lướt nhanh `/s/` → `/p/` → `/l/` trong **1 hơi duy nhất** (`/splɪt/`), không chèn nguyên âm thành *xờ-pờ-lít*. Đọc liền mạch cả cụm: `split-the-bill` (`/splɪt ðə bɪl/`)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_004_health_posture_fitness",
+      "num": 4,
+      "date": "2026-12-29 16:00",
+      "badge": "Lesson 004 • B1–B2 Health & Fitness",
+      "title": "Staying Active & Fixing Poor Posture at Work",
+      "subtitle": "Giữ thói quen vận động & Khắc phục tư thế ngồi làm việc",
+      "audio": "audio/lesson_004_health_posture_fitness.mp3",
+      "dialogue": [
+        {
+          "speaker": "Elena",
+          "en": "Ugh, my neck and shoulders feel so stiff today. Sitting at a desk all day is really hurting my posture.",
+          "vi": "Ôi, cổ và vai mình hôm nay cứng đơ luôn. Ngồi bàn giấy cả ngày thực sự làm hỏng tư thế của mình rồi.",
+          "tip": "stiff: bật rõ /f/ cuối • posture: PAAS-cher (đuôi /tʃɚ/)"
+        },
+        {
+          "speaker": "Tuan",
+          "en": "Same here. Having a sedentary job catches up with you fast. Have you tried taking five-minute breaks to stretch?",
+          "vi": "Mình cũng vậy. Làm công việc ít vận động thì cơ thể xuống nhanh lắm. Cậu đã thử nghỉ 5 phút để giãn cơ chưa?",
+          "tip": "sedentary: SED-uhn-ter-ee • stretch: /stretʃ/ (↗)"
+        },
+        {
+          "speaker": "Elena",
+          "en": "I keep forgetting when I'm focused! Also, I barely drink enough water to stay hydrated.",
+          "vi": "Mình cứ quên hoài mỗi khi tập trung! Với lại mình cũng ít uống đủ nước để giữ cơ thể đủ nước nữa.",
+          "tip": "hydrated: hy-DRAY-t̬id (Flap T giọng Mỹ)"
+        },
+        {
+          "speaker": "Tuan",
+          "en": "I set an hourly reminder. Since I started going to the gym to work out three times a week, my stamina has improved a lot.",
+          "vi": "Mình đặt nhắc nhở mỗi giờ đấy. Từ khi mình bắt đầu đi tập gym ba buổi một tuần, sức bền của mình cải thiện rõ rệt.",
+          "tip": "work out → nối âm 'wur-KOUT' • stamina: STAM-uh-nuh"
+        },
+        {
+          "speaker": "Elena",
+          "en": "That's awesome. My biggest struggle is staying consistent—I always quit after two weeks!",
+          "vi": "Tuyệt thế. Khó khăn lớn nhất của mình là duy trì đều đặn — mình toàn bỏ cuộc sau hai tuần thôi!",
+          "tip": "consistent: kuhn-SIS-tuhnt (âm đầu schwa /kən/)"
+        },
+        {
+          "speaker": "Tuan",
+          "en": "Start small so you avoid burnout. Even a 20-minute evening walk is a great way to wind down after work.",
+          "vi": "Hãy bắt đầu từ việc nhỏ để tránh bị kiệt quệ. Ngay cả đi bộ buổi tối 20 phút cũng là cách tuyệt vời để thư giãn sau giờ làm.",
+          "tip": "burnout: BURN-owt • wind down: wyne-DOWN (/waɪnd/)"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sedentary",
+          "pos": "adj",
+          "ipaUS": "/ˈsed.ən.ter.i/",
+          "ipaUK": "/ˈsed.ən.tər.i/",
+          "stress": "SED-uhn-ter-ee",
+          "meaning": "Ít vận động, ngồi nhiều",
+          "tip": "Nhấn âm 1, giọng Mỹ đọc rõ âm 3 -ter-.",
+          "exEn": "Doctors warn that a sedentary lifestyle increases the risk of back pain.",
+          "exVi": "Bác sĩ cảnh báo lối sống ít vận động làm tăng nguy cơ đau lưng."
+        },
+        {
+          "word": "posture",
+          "pos": "n",
+          "ipaUS": "/ˈpɑːs.tʃɚ/",
+          "ipaUK": "/ˈpɒs.tʃər/",
+          "stress": "PAAS-cher",
+          "meaning": "Tư thế (ngồi, đứng)",
+          "tip": "Nhấn âm 1, đuôi -ture đọc là /tʃɚ/.",
+          "exEn": "Adjusting your monitor height can dramatically improve your posture.",
+          "exVi": "Điều chỉnh độ cao màn hình có thể cải thiện đáng kể tư thế của bạn."
+        },
+        {
+          "word": "stiff",
+          "pos": "adj",
+          "ipaUS": "/stɪf/",
+          "ipaUK": "/stɪf/",
+          "stress": "STIF",
+          "meaning": "Căng cứng, mỏi cứng",
+          "tip": "Nguyên âm /ɪ/ ngắn, kết thúc rõ âm gió /f/.",
+          "exEn": "I woke up with a stiff neck because I slept on the wrong pillow.",
+          "exVi": "Tôi thức dậy với cái cổ cứng đơ vì nằm sai gối."
+        },
+        {
+          "word": "stretch",
+          "pos": "v/n",
+          "ipaUS": "/stretʃ/",
+          "ipaUK": "/stretʃ/",
+          "stress": "STRETCH",
+          "meaning": "Giãn cơ, kéo căng",
+          "tip": "Cụm /str/ đọc liền 1 hơi, bật rõ /tʃ/ cuối.",
+          "exEn": "Always stretch for five minutes after a run to prevent sore muscles.",
+          "exVi": "Luôn giãn cơ 5 phút sau khi chạy để tránh đau nhức cơ."
+        },
+        {
+          "word": "stamina",
+          "pos": "n",
+          "ipaUS": "/ˈstæm.ə.nə/",
+          "ipaUK": "/ˈstæm.ɪ.nə/",
+          "stress": "STAM-uh-nuh",
+          "meaning": "Sức bền, thể lực",
+          "tip": "Nhấn âm 1, hai âm tiết sau đọc lướt nhẹ.",
+          "exEn": "Swimming regularly is one of the best ways to build stamina.",
+          "exVi": "Bơi lội thường xuyên là một trong những cách tốt nhất để rèn sức bền."
+        },
+        {
+          "word": "consistent",
+          "pos": "adj",
+          "ipaUS": "/kənˈsɪs.tənt/",
+          "ipaUK": "/kənˈsɪs.tənt/",
+          "stress": "kuhn-SIS-tuhnt",
+          "meaning": "Đều đặn, kiên trì, nhất quán",
+          "tip": "Nhấn âm 2, âm đầu schwa nhẹ /kən/.",
+          "exEn": "To master English, being consistent for 15 minutes daily beats cramming once a week.",
+          "exVi": "Để giỏi tiếng Anh, kiên trì 15 phút mỗi ngày hiệu quả hơn học nhồi một lần mỗi tuần."
+        },
+        {
+          "word": "burnout",
+          "pos": "n",
+          "ipaUS": "/ˈbɝːn.aʊt/",
+          "ipaUK": "/ˈbɜːn.aʊt/",
+          "stress": "BURN-owt",
+          "meaning": "Tình trạng kiệt quệ",
+          "tip": "Nhấn âm 1, nối mượt /n/ sang /aʊ/.",
+          "exEn": "Working overtime every weekend eventually leads to burnout.",
+          "exVi": "Làm thêm giờ mỗi cuối tuần rốt cuộc sẽ dẫn đến kiệt quệ."
+        },
+        {
+          "word": "hydrated",
+          "pos": "adj",
+          "ipaUS": "/haɪˈdreɪ.t̬ɪd/",
+          "ipaUK": "/haɪˈdreɪ.tɪd/",
+          "stress": "hy-DRAY-tid",
+          "meaning": "Đủ nước (cơ thể được cấp đủ nước)",
+          "tip": "Nhấn âm 2, giọng Mỹ dùng Flap T nhẹ.",
+          "exEn": "Keep a reusable bottle on your desk to remind yourself to stay hydrated.",
+          "exVi": "Hãy để một bình nước cá nhân trên bàn để nhắc bản thân uống đủ nước."
+        },
+        {
+          "word": "work out",
+          "pos": "phr. v",
+          "ipaUS": "/ˌwɝːk ˈaʊt/",
+          "ipaUK": "/ˌwɜːk ˈaʊt/",
+          "stress": "wur-KOUT",
+          "meaning": "Tập thể dục, tập luyện",
+          "tip": "Cụm động từ nhấn OUT; nối âm /k/ sang /aʊ/.",
+          "exEn": "I prefer to work out early in the morning before checking emails.",
+          "exVi": "Tôi thích tập thể dục vào sáng sớm trước khi kiểm tra email."
+        },
+        {
+          "word": "wind down",
+          "pos": "phr. v",
+          "ipaUS": "/ˌwaɪnd ˈdaʊn/",
+          "ipaUK": "/ˌwaɪnd ˈdaʊn/",
+          "stress": "wyne-DOWN",
+          "meaning": "Thư giãn, thả lỏng cuối ngày",
+          "tip": "Chú ý: wind đọc là /waɪnd/ (vần mind), KHÔNG phải /wɪnd/!",
+          "exEn": "Reading a book for twenty minutes helps me wind down before bed.",
+          "exVi": "Đọc sách 20 phút giúp tôi thư giãn trước khi đi ngủ."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Bẫy phát âm kinh điển — `wind down` (`/ˌwaɪnd ˈdaʊn/`)",
+          "points": [
+            "Danh từ *wind* (gió) đọc là `/wɪnd/`, nhưng động từ *wind* (cuốn dây, giảm tốc, thư giãn trong **wind down**) đọc là **`/waɪnd/`** (vần giống *find, mind*).",
+            "Khi nói tự nhiên, hai âm `/d/` đứng cạnh nhau gộp lại thành một: **`/waɪnˈdaʊn/`** (*wine-down*)."
+          ]
+        },
+        {
+          "title": "Đuôi `-ture` đọc là `/tʃɚ/` trong `posture` (`/ˈpɑːs.tʃɚ/`)",
+          "points": [
+            "Rất nhiều từ tiếng Anh đuôi `-ture` đều đọc **`/tʃɚ/`** (*posture, feature, culture, picture, future*), không đọc thành *-tua* hay *-tơ*."
+          ]
+        },
+        {
+          "title": "Đổi trọng âm giữa Cụm động từ vs Danh từ ghép (`work out` vs `workout`)",
+          "points": [
+            "Cụm động từ: *I **work OUT** three times a week.* (nhấn **OUT**).",
+            "Danh từ ghép: *That was a great **WORK**out!* (`/ˈwɝː.kaʊt/`, nhấn **WORK**).",
+            "Luôn nối âm `/k/` sang `/aʊ/`: **`/wɝː.kaʊt/`** (*wur-kout*)."
+          ]
+        },
+        {
+          "title": "Cụm phụ âm đầu `/st-/` và `/str-/` (`stiff`, `stamina`, `stretch`)",
+          "points": [
+            "Đọc nhẹ âm xì `/s/` trước rồi chuyển ngay sang `/t/` hoặc `/tr/` trong **1 hơi duy nhất** (tránh tách thành *xờ-típ* hay *xờ-trét*). Đặc biệt với **stretch** (`/stretʃ/`), đừng quên bật rõ âm `/tʃ/` ở cuối."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_003_debugging_release",
+      "num": 3,
+      "date": "2026-12-29 14:00",
+      "badge": "Lesson 003 • B2–C1 Workplace & Engineering/Tech",
+      "title": "Debugging a Tricky Issue & Coordinating a Release",
+      "subtitle": "Gỡ lỗi kỹ thuật & Phối hợp triển khai bản phát hành",
+      "audio": "audio/lesson_003_debugging_release.mp3",
+      "dialogue": [
+        {
+          "speaker": "Rachel",
+          "en": "Hey Huy, are we still on track to deploy the update this afternoon?",
+          "vi": "Chào Huy, chúng ta vẫn đúng tiến độ triển khai bản cập nhật chiều nay chứ?",
+          "tip": "deploy: di-PLOY • Lên giọng cuối câu 'afternoon? ↗'"
+        },
+        {
+          "speaker": "Huy",
+          "en": "Not quite yet. QA reported a performance bottleneck, and I'm helping the team troubleshoot it right now.",
+          "vi": "Chưa hẳn đâu. Bên QA vừa báo một điểm nghẽn hiệu năng, và mình đang giúp nhóm chẩn đoán khắc phục ngay lúc này.",
+          "tip": "bottleneck: BAA-duhl-nek (Flap T) • troubleshoot: TRUB-uhl-shoot"
+        },
+        {
+          "speaker": "Rachel",
+          "en": "Were you able to reproduce the bug on the test server?",
+          "vi": "Cậu có tái hiện được lỗi đó trên máy chủ thử nghiệm không?",
+          "tip": "reproduce: ree-pruh-DOOS (US) / ree-pruh-DYOOS (UK)"
+        },
+        {
+          "speaker": "Huy",
+          "en": "Yes, finally! We managed to pinpoint the root cause—a memory leak triggered under heavy load.",
+          "vi": "Có, cuối cùng cũng được rồi! Bọn mình đã xác định chính xác nguyên nhân gốc rễ — một lỗi rò rỉ bộ nhớ xảy ra khi tải cao.",
+          "tip": "pinpoint: PIN-poynt • root cause: root KAAZ (âm cuối /z/)"
+        },
+        {
+          "speaker": "Rachel",
+          "en": "Is a permanent fix feasible before 5 p.m., or should we ship a temporary workaround?",
+          "vi": "Sửa triệt để trước 5 giờ chiều có khả thi không, hay chúng ta nên tung một giải pháp tạm thời?",
+          "tip": "feasible: FEE-zuh-buhl (/z/) • workaround: WUR-kuh-rownd"
+        },
+        {
+          "speaker": "Huy",
+          "en": "A clean fix will take about two hours. Just in case, we also have an automated rollback script ready.",
+          "vi": "Bản sửa chuẩn sẽ mất khoảng hai tiếng. Phòng hờ rủi ro, bọn mình cũng đã chuẩn bị sẵn kịch bản khôi phục tự động.",
+          "tip": "Just in case → nối âm 'jus-tin case' • rollback: ROHL-bak"
+        },
+        {
+          "speaker": "Rachel",
+          "en": "Great. Let's align with the QA lead at 4 p.m. and decide whether to go live today or tomorrow morning.",
+          "vi": "Tuyệt vời. Hãy thống nhất với trưởng nhóm QA lúc 4 giờ chiều rồi quyết định xem phát hành hôm nay hay sáng mai nhé.",
+          "tip": "align: uh-LYN (câm chữ g)"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bottleneck",
+          "pos": "n",
+          "ipaUS": "/ˈbɑːt̬.əl.nek/",
+          "ipaUK": "/ˈbɒt.l̩.nek/",
+          "stress": "BAA-duhl-nek",
+          "meaning": "Điểm nghẽn, nút thắt cổ chai",
+          "tip": "Nhấn âm 1, giọng Mỹ đọc Flap T nhẹ như âm d.",
+          "exEn": "Manual approval is currently the biggest bottleneck in our workflow.",
+          "exVi": "Phê duyệt thủ công hiện là điểm nghẽn lớn nhất trong quy trình của chúng tôi."
+        },
+        {
+          "word": "reproduce",
+          "pos": "v",
+          "ipaUS": "/ˌriː.prəˈduːs/",
+          "ipaUK": "/ˌriː.prəˈdjuːs/",
+          "stress": "ree-pruh-DOOS",
+          "meaning": "Tái hiện (lỗi), sao chép lại",
+          "tip": "Nhấn âm 3, bật rõ âm gió /s/ ở cuối.",
+          "exEn": "Without clear steps, it's hard to reproduce the crash.",
+          "exVi": "Không có các bước rõ ràng thì rất khó tái hiện lại lỗi sập ứng dụng."
+        },
+        {
+          "word": "root cause",
+          "pos": "n",
+          "ipaUS": "/ˌruːt ˈkɑːz/",
+          "ipaUK": "/ˌruːt ˈkɔːz/",
+          "stress": "root KAAZ",
+          "meaning": "Nguyên nhân gốc rễ",
+          "tip": "Nhấn mạnh ở cause, kết thúc bằng âm hữu thanh /z/.",
+          "exEn": "Let's focus on fixing the root cause instead of just treating the symptoms.",
+          "exVi": "Hãy tập trung xử lý nguyên nhân gốc rễ thay vì chỉ chữa phần ngọn."
+        },
+        {
+          "word": "workaround",
+          "pos": "n",
+          "ipaUS": "/ˈwɝː.kə.raʊnd/",
+          "ipaUK": "/ˈwɜː.kə.raʊnd/",
+          "stress": "WUR-kuh-rownd",
+          "meaning": "Giải pháp tạm thời / cách xử lý vòng",
+          "tip": "Nhấn âm 1, giữ cụm phụ âm /nd/ ở cuối.",
+          "exEn": "While we wait for the vendor patch, users can apply this simple workaround.",
+          "exVi": "Trong lúc chờ bản vá từ nhà cung cấp, người dùng có thể áp dụng cách xử lý tạm thời này."
+        },
+        {
+          "word": "pinpoint",
+          "pos": "v",
+          "ipaUS": "/ˈpɪn.pɔɪnt/",
+          "ipaUK": "/ˈpɪn.pɔɪnt/",
+          "stress": "PIN-poynt",
+          "meaning": "Xác định chính xác (nguyên nhân/vị trí)",
+          "tip": "Nhấn âm 1, bật rõ đuôi /nt/.",
+          "exEn": "The new logs helped us pinpoint exactly where the latency spiked.",
+          "exVi": "Bản ghi hệ thống mới đã giúp chúng tôi xác định chính xác chỗ độ trễ tăng vọt."
+        },
+        {
+          "word": "deploy",
+          "pos": "v",
+          "ipaUS": "/dɪˈplɔɪ/",
+          "ipaUK": "/dɪˈplɔɪ/",
+          "stress": "di-PLOY",
+          "meaning": "Triển khai (phần mềm/hệ thống)",
+          "tip": "Nhấn âm 2, nguyên âm đôi /ɔɪ/ tròn môi.",
+          "exEn": "We never deploy major changes on Friday afternoons.",
+          "exVi": "Chúng tôi không bao giờ triển khai thay đổi lớn vào chiều thứ Sáu."
+        },
+        {
+          "word": "rollback",
+          "pos": "n",
+          "ipaUS": "/ˈroʊl.bæk/",
+          "ipaUK": "/ˈrəʊl.bæk/",
+          "stress": "ROHL-bak",
+          "meaning": "Khôi phục về phiên bản trước",
+          "tip": "Nhấn âm 1, giữ âm /l/ tối trước khi bật /b/.",
+          "exEn": "The monitoring alert triggered an instant rollback to version 2.3.",
+          "exVi": "Cảnh báo giám sát đã kích hoạt khôi phục tức thì về phiên bản 2.3."
+        },
+        {
+          "word": "feasible",
+          "pos": "adj",
+          "ipaUS": "/ˈfiː.zə.bəl/",
+          "ipaUK": "/ˈfiː.zə.bəl/",
+          "stress": "FEE-zuh-buhl",
+          "meaning": "Khả thi, có thể thực hiện được",
+          "tip": "Nhấn âm 1, chữ s đọc là /z/ hữu thanh.",
+          "exEn": "Shipping both features in one sprint doesn't seem feasible.",
+          "exVi": "Giao cả hai tính năng trong một sprint nghe có vẻ không khả thi."
+        },
+        {
+          "word": "align",
+          "pos": "v",
+          "ipaUS": "/əˈlaɪn/",
+          "ipaUK": "/əˈlaɪn/",
+          "stress": "uh-LYN",
+          "meaning": "Thống nhất, đồng bộ (kế hoạch/quan điểm)",
+          "tip": "Nhấn âm 2, chữ g câm hoàn toàn!",
+          "exEn": "Let's hold a quick kickoff call to align on the project priorities.",
+          "exVi": "Hãy họp khởi động nhanh để thống nhất các ưu tiên của dự án."
+        },
+        {
+          "word": "troubleshoot",
+          "pos": "v",
+          "ipaUS": "/ˈtrʌb.əl.ʃuːt/",
+          "ipaUK": "/ˈtrʌb.əl.ʃuːt/",
+          "stress": "TRUB-uhl-shoot",
+          "meaning": "Chẩn đoán và khắc phục sự cố",
+          "tip": "Nhấn âm 1, cong môi rõ cho âm /ʃ/ trong shoot.",
+          "exEn": "She spent the morning helping a client troubleshoot their network setup.",
+          "exVi": "Cô ấy dành cả buổi sáng giúp khách hàng khắc phục sự cố cấu hình mạng."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Chữ `g` câm & chữ `s` đọc thành `/z/`",
+          "points": [
+            "**align** (`/əˈlaɪn/`): chữ **g** câm hoàn toàn (giống *design*, *sign*). Tránh đọc thành *ơ-lai-gờ*.",
+            "**feasible** (`/ˈfiː.zə.bəl/`) và **cause** (`/kɑːz/`): đều chứa âm hữu thanh **`/z/`** (rung dây thanh quản), không đọc vô thanh thành `/s/`."
+          ]
+        },
+        {
+          "title": "Âm Flap T (`/t̬/`) đặc trưng giọng Mỹ trong `bottleneck`",
+          "points": [
+            "Ở giọng Mỹ, `tt` đứng giữa nguyên âm và âm `/əl/` trong **bottleneck** (`/ˈbɑːt̬.əl.nek/`) được đọc lướt rất nhẹ giống âm `d` nhanh (*BAA-duhl-nek*), giống cách người Mỹ đọc *water*, *little*, *bottle*."
+          ]
+        },
+        {
+          "title": "Phân biệt nguyên âm `/uː/` vs `/juː/` (US vs UK) ở `reproduce`",
+          "points": [
+            "Giọng Mỹ: `/ˌriː.prəˈduːs/` (*ree-pruh-DOOS*).",
+            "Giọng Anh: `/ˌriː.prəˈdjuːs/` (*ree-pruh-DYOOS*, có âm trượt `/j/`)."
+          ]
+        },
+        {
+          "title": "Nối âm công sở tự nhiên (Connected Speech)",
+          "points": [
+            "`Not quite yet` → nối âm `quite yet` thường tạo âm trượt nhẹ `/kwaɪtʃet/` hoặc dừng hơi nhẹ ở `/t/` rồi bật `yet`.",
+            "`align with` → nhấn mạnh **ALIGN** và lướt nhẹ `with` (`/wɪð/` hoặc `/wɪθ/`).",
+            "`Just in case` → nối âm `Just in` thành **`/dʒʌs.tɪn keɪs/`** (*jus-tin case*)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_002_airport_flight_delay",
+      "num": 2,
+      "date": "2026-12-29 12:50",
+      "badge": "Lesson 002 • B1–B2 Travel & Airport",
+      "title": "Checking In & Dealing with a Flight Delay",
+      "subtitle": "Làm thủ tục sân bay & Xử lý chuyến bay bị hoãn",
+      "audio": "audio/lesson_002_airport_flight_delay.mp3",
+      "dialogue": [
+        {
+          "speaker": "Agent",
+          "en": "Good afternoon! May I see your passport and itinerary, please?",
+          "vi": "Chào buổi chiều! Tôi có thể xem hộ chiếu và lịch trình bay của anh không ạ?",
+          "tip": "May I → nối nhẹ /meɪ.jaɪ/ • itinerary: eye-TIN-uh-rer-ee (↗)"
+        },
+        {
+          "speaker": "Nam",
+          "en": "Here you go. I only have one carry-on bag today. By the way, I heard the flight to Singapore is delayed.",
+          "vi": "Của cô đây. Hôm nay tôi chỉ có một túi hành lý xách tay thôi. Nhân tiện, tôi nghe nói chuyến bay đi Singapore bị hoãn.",
+          "tip": "carry-on: KER-ee-aan • delayed: di-LAYD"
+        },
+        {
+          "speaker": "Agent",
+          "en": "Yes, I apologize for the inconvenience. Due to heavy turbulence earlier, the incoming aircraft arrived late.",
+          "vi": "Vâng, tôi rất xin lỗi vì sự bất tiện này. Do nhiễu động không khí mạnh trước đó nên máy bay đến bị trễ.",
+          "tip": "turbulence: TUR-byoo-luhns • arrived: /əˈraɪvd/"
+        },
+        {
+          "speaker": "Nam",
+          "en": "Oh no, I have a short layover in Singapore before my connecting flight to Melbourne. Will I need to reschedule?",
+          "vi": "Ôi không, tôi chỉ có thời gian quá cảnh ngắn ở Singapore trước chuyến bay nối chuyến đi Melbourne. Liệu tôi có phải đổi lịch không?",
+          "tip": "layover: LAY-oh-ver • reschedule: US ree-SKED-jool / UK ree-SHED-jool (↗)"
+        },
+        {
+          "speaker": "Agent",
+          "en": "Let me check. Good news—your connecting flight is still wide open, not overbooked. Here is your updated boarding pass.",
+          "vi": "Để tôi kiểm tra nhé. Tin tốt là chuyến nối chuyến của anh vẫn còn nhiều chỗ, không bị đặt vượt chỗ đâu. Đây là thẻ lên máy bay mới của anh.",
+          "tip": "overbooked: oh-ver-BOOKT (đuôi /t/) • boarding pass: BOR-ding pæs"
+        },
+        {
+          "speaker": "Nam",
+          "en": "That's a huge relief! Thank you so much for handling this so smoothly.",
+          "vi": "Thật nhẹ cả người! Cảm ơn cô rất nhiều vì đã xử lý suôn sẻ như vậy.",
+          "tip": "smoothly: SMOOTH-lee (âm /ð/ rung cổ họng)"
+        },
+        {
+          "speaker": "Agent",
+          "en": "You're very welcome! Please take this meal voucher while you wait at Gate 14. Have a safe trip!",
+          "vi": "Không có gì ạ! Anh cứ nhận phiếu ăn uống này trong lúc chờ ở Cửa 14 nhé. Chúc anh có chuyến đi an toàn!",
+          "tip": "voucher: VOW-cher • Have a → nối âm /hæ.və/"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "itinerary",
+          "pos": "n",
+          "ipaUS": "/aɪˈtɪn.ə.rer.i/",
+          "ipaUK": "/aɪˈtɪn.ər.ər.i/",
+          "stress": "eye-TIN-uh-rer-ee",
+          "meaning": "Lịch trình chuyến đi",
+          "tip": "Nhấn âm 2, chữ i đầu đọc là /aɪ/.",
+          "exEn": "Please email me your travel itinerary before Friday.",
+          "exVi": "Làm ơn gửi email lịch trình công tác của bạn cho tôi trước thứ Sáu."
+        },
+        {
+          "word": "layover",
+          "pos": "n",
+          "ipaUS": "/ˈleɪˌoʊ.vɚ/",
+          "ipaUK": "/ˈleɪˌəʊ.vər/",
+          "stress": "LAY-oh-ver",
+          "meaning": "Thời gian quá cảnh / dừng chân",
+          "tip": "Nhấn âm 1, nối mượt từ /eɪ/ sang /oʊ/.",
+          "exEn": "We have a four-hour layover in Tokyo, so let's grab some ramen.",
+          "exVi": "Chúng ta có 4 tiếng quá cảnh ở Tokyo, đi làm tô mì ramen nhé."
+        },
+        {
+          "word": "delayed",
+          "pos": "adj",
+          "ipaUS": "/dɪˈleɪd/",
+          "ipaUK": "/dɪˈleɪd/",
+          "stress": "di-LAYD",
+          "meaning": "Bị hoãn, bị trễ",
+          "tip": "Nhấn âm 2, đuôi -ed đọc gọn là /d/.",
+          "exEn": "Our morning train was delayed by twenty minutes due to rain.",
+          "exVi": "Chuyến tàu sáng của chúng tôi bị trễ 20 phút do mưa."
+        },
+        {
+          "word": "boarding pass",
+          "pos": "n",
+          "ipaUS": "/ˈbɔːr.dɪŋ ˌpæs/",
+          "ipaUK": "/ˈbɔː.dɪŋ ˌpɑːs/",
+          "stress": "BOR-ding pas",
+          "meaning": "Thẻ lên máy bay",
+          "tip": "Giữ rõ âm cuối /s/ của pass.",
+          "exEn": "Keep your boarding pass handy until you pass security.",
+          "exVi": "Hãy cầm sẵn thẻ lên máy bay cho đến khi qua cửa an ninh."
+        },
+        {
+          "word": "carry-on",
+          "pos": "n/adj",
+          "ipaUS": "/ˈker.i.ɑːn/",
+          "ipaUK": "/ˈkær.i.ɒn/",
+          "stress": "KER-ee-aan",
+          "meaning": "Hành lý xách tay",
+          "tip": "Nhấn âm 1, đọc liền mạch thành cụm.",
+          "exEn": "Traveling with just a carry-on saves a lot of time at baggage claim.",
+          "exVi": "Đi du lịch chỉ với hành lý xách tay tiết kiệm rất nhiều thời gian ở khu lấy hành lý."
+        },
+        {
+          "word": "overbooked",
+          "pos": "adj",
+          "ipaUS": "/ˌoʊ.vɚˈbʊkt/",
+          "ipaUK": "/ˌəʊ.vəˈbʊkt/",
+          "stress": "oh-ver-BOOKT",
+          "meaning": "Bị đặt vượt số chỗ",
+          "tip": "Nhấn âm 3, đuôi -ed sau /k/ đọc là /t/.",
+          "exEn": "The hotel was overbooked, so they upgraded us to a suite.",
+          "exVi": "Khách sạn bị đặt vượt phòng nên họ nâng hạng cho chúng tôi lên phòng suite."
+        },
+        {
+          "word": "voucher",
+          "pos": "n",
+          "ipaUS": "/ˈvaʊ.tʃɚ/",
+          "ipaUK": "/ˈvaʊ.tʃər/",
+          "stress": "VOW-cher",
+          "meaning": "Phiếu ưu đãi / phiếu đổi dịch vụ",
+          "tip": "Nhấn âm 1, bật rõ âm /v/ đầu và /tʃ/ giữa.",
+          "exEn": "The airline gave every passenger a fifteen-dollar food voucher.",
+          "exVi": "Hãng bay đã phát cho mỗi hành khách một phiếu ăn trị giá 15 đô."
+        },
+        {
+          "word": "reschedule",
+          "pos": "v",
+          "ipaUS": "/ˌriːˈskedʒ.uːl/",
+          "ipaUK": "/ˌriːˈʃedʒ.uːl/",
+          "stress": "ree-SKED-jool (US) / ree-SHED-jool (UK)",
+          "meaning": "Đổi lịch, dời lịch",
+          "tip": "Mỹ đọc /sk/, Anh đọc /ʃ/; nhấn âm 2.",
+          "exEn": "Could we reschedule our call to tomorrow afternoon?",
+          "exVi": "Chúng ta có thể dời cuộc gọi sang chiều mai được không?"
+        },
+        {
+          "word": "turbulence",
+          "pos": "n",
+          "ipaUS": "/ˈtɝː.bju.ləns/",
+          "ipaUK": "/ˈtɜː.bju.ləns/",
+          "stress": "TUR-byoo-luhns",
+          "meaning": "Nhiễu động không khí (rung lắc)",
+          "tip": "Nhấn âm 1, giữ nhẹ cụm /ns/ ở cuối.",
+          "exEn": "Fasten your seatbelt—we're expecting mild turbulence.",
+          "exVi": "Hãy thắt dây an toàn — máy bay sắp đi qua vùng nhiễu động nhẹ."
+        },
+        {
+          "word": "smoothly",
+          "pos": "adv",
+          "ipaUS": "/ˈsmuːð.li/",
+          "ipaUK": "/ˈsmuːð.li/",
+          "stress": "SMOOTH-lee",
+          "meaning": "Trôi chảy, suôn sẻ",
+          "tip": "Âm /ð/ đặt lưỡi giữa hai răng và rung cổ họng.",
+          "exEn": "Thanks to good preparation, the product demo went very smoothly.",
+          "exVi": "Nhờ chuẩn bị kỹ, buổi trình diễn sản phẩm đã diễn ra rất suôn sẻ."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Quy tắc đuôi `-ed` cực kỳ quan trọng trong bài",
+          "points": [
+            "**overbooked** (`/ˌoʊ.vɚˈbʊkt/`): vì âm trước là âm vô thanh `/k/`, nên `-ed` đọc là **`/t/`** (*book-t*), tuyệt đối không đọc thêm âm tiết thành *book-kịt*.",
+            "**delayed** (`/dɪˈleɪd/`): vì âm trước là nguyên âm `/eɪ/`, nên `-ed` đọc là **`/d/`** (*lay-d*).",
+            "**updated** (`/ʌpˈdeɪ.tɪd/`): vì âm trước là `/t/`, nên mới đọc thành **`/ɪd/`** (*day-tid*)."
+          ]
+        },
+        {
+          "title": "Phân biệt chuẩn Mỹ (US) vs Anh (UK) với từ `reschedule`",
+          "points": [
+            "Người Mỹ đọc **`/ˌriːˈskedʒ.uːl/`** (*ree-SKED-jool*, có âm `/sk/`).",
+            "Người Anh thường đọc **`/ˌriːˈʃedʒ.uːl/`** (*ree-SHED-jool*, có âm `/ʃ/`).",
+            "Anh hãy chọn nhất quán 1 giọng (ví dụ US) nhưng cần biết cả 2 để nghe không bị bỡ ngỡ ở sân bay quốc tế."
+          ]
+        },
+        {
+          "title": "Âm `/ð/` hữu thanh trong `smoothly` (`/ˈsmuːð.li/`)",
+          "points": [
+            "Người Việt hay đọc nhầm thành *smút-li* (`/t/` hoặc `/θ/`). Cách đọc đúng: kéo dài nguyên âm `/uː/`, đưa đầu lưỡi chạm nhẹ giữa răng cửa trên và dưới, **rung dây thanh quản** để tạo âm `/ð/` rồi chuyển nhanh sang `/li/`."
+          ]
+        },
+        {
+          "title": "Nối âm (Connected Speech) giúp câu nói tự nhiên như người bản xứ",
+          "points": [
+            "`Here you go` → đọc lướt nhẹ thành **`/hɪr jə ɡoʊ/`** (không nhấn mạnh *you*).",
+            "`Have a safe trip` → nối âm `Have a` thành **`/hæ.və/`** (*ha-vuh safe trip*).",
+            "`May I see...` → nối âm `May I` bằng âm trượt `/j/` nhẹ: **`/meɪ.jaɪ/`**."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_001_coffee_catchup",
+      "num": 1,
+      "date": "2026-12-29 11:55",
+      "badge": "Lesson 001 • B1–B2 Daily & Workplace",
+      "title": "Grabbing Coffee & Catching Up Before Work",
+      "subtitle": "Gọi cà phê & Trò chuyện nhanh với đồng nghiệp",
+      "audio": "audio/lesson_001_coffee_catchup.mp3",
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "en": "Morning, Minh! You look exhausted. Did you stay up late again?",
+          "vi": "Chào buổi sáng, Minh! Nhìn cậu kiệt sức thế. Lại thức khuya nữa à?",
+          "tip": "Lên giọng cuối câu 'again? ↗' • exhausted: ig-ZAA-stid (câm h)"
+        },
+        {
+          "speaker": "Minh",
+          "en": "Yeah, it's been a hectic week. I was trying to wrap up a report before our tight deadline today.",
+          "vi": "Ừ, cả tuần nay bận quay cuồng luôn. Mình đang cố hoàn tất bản báo cáo trước hạn chót gấp hôm nay.",
+          "tip": "wrap up → nối âm 'ra-pup' • tight: câm 'gh'"
+        },
+        {
+          "speaker": "Alex",
+          "en": "I totally get it. I felt pretty overwhelmed yesterday too. Let's grab some coffee and catch up for five minutes.",
+          "vi": "Mình hoàn toàn hiểu mà. Hôm qua mình cũng thấy khá quá tải. Đi làm ly cà phê rồi tán gẫu cập nhật tình hình 5 phút nhé.",
+          "tip": "overwhelmed: oh-ver-WELMD • catch up → nối âm 'cat-chup'"
+        },
+        {
+          "speaker": "Minh",
+          "en": "Sounds great. I desperately need some caffeine to recharge before the 9 a.m. meeting.",
+          "vi": "Nghe tuyệt đấy. Mình đang cực kỳ cần chút caffein để nạp lại năng lượng trước cuộc họp 9 giờ sáng.",
+          "tip": "caffeine: KAF-een • recharge: ree-CHARJ (bật đuôi /dʒ/)"
+        },
+        {
+          "speaker": "Alex",
+          "en": "One iced americano for you, right? Put your wallet away—it's my treat today!",
+          "vi": "Một ly americano đá cho cậu, đúng không? Cất ví đi — hôm nay mình khao!",
+          "tip": "right? ↗ • treat: nguyên âm dài /iː/ + bật /t/"
+        },
+        {
+          "speaker": "Minh",
+          "en": "Aw, thanks a lot, Alex! Next time is on me.",
+          "vi": "Ồ, cảm ơn Alex nhiều nhé! Lần tới để mình mời.",
+          "tip": "thanks a lot → nối âm 'thank-suh-lot'"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hectic",
+          "pos": "adj",
+          "ipaUS": "/ˈhek.tɪk/",
+          "ipaUK": "/ˈhek.tɪk/",
+          "stress": "HEK-tik",
+          "meaning": "Bận rộn, quay cuồng",
+          "tip": "Nhấn âm 1, bật rõ âm cuối /k/.",
+          "exEn": "My Monday mornings are always hectic with back-to-back meetings.",
+          "exVi": "Sáng thứ Hai của tôi lúc nào cũng quay cuồng với các cuộc họp nối tiếp nhau."
+        },
+        {
+          "word": "exhausted",
+          "pos": "adj",
+          "ipaUS": "/ɪɡˈzɑː.stɪd/",
+          "ipaUK": "/ɪɡˈzɔː.stɪd/",
+          "stress": "ig-ZAA-stid",
+          "meaning": "Kiệt sức, mệt nhoài",
+          "tip": "Chữ h câm, chữ x phát âm là /ɡz/.",
+          "exEn": "After a 12-hour flight, I was too exhausted to unpack.",
+          "exVi": "Sau chuyến bay 12 tiếng, tôi kiệt sức đến mức không dỡ nổi hành lý."
+        },
+        {
+          "word": "overwhelmed",
+          "pos": "adj",
+          "ipaUS": "/ˌoʊ.vɚˈwelmd/",
+          "ipaUK": "/ˌəʊ.vəˈwelmd/",
+          "stress": "oh-ver-WELMD",
+          "meaning": "Quá tải, choáng ngợp",
+          "tip": "Chữ h câm, kết thúc cụm phụ âm /lmd/ gọn.",
+          "exEn": "New hires often feel overwhelmed during their first week.",
+          "exVi": "Nhân viên mới thường cảm thấy quá tải trong tuần đầu tiên."
+        },
+        {
+          "word": "caffeine",
+          "pos": "n",
+          "ipaUS": "/ˈkæf.iːn/",
+          "ipaUK": "/ˈkæf.iːn/",
+          "stress": "KAF-een",
+          "meaning": "Chất caffein",
+          "tip": "Âm /æ/ mở miệng rộng, kéo dài /iːn/.",
+          "exEn": "I try to avoid caffeine after 3 p.m. so I can sleep better.",
+          "exVi": "Tôi cố tránh caffein sau 3 giờ chiều để ngủ ngon hơn."
+        },
+        {
+          "word": "recharge",
+          "pos": "v",
+          "ipaUS": "/riːˈtʃɑːrdʒ/",
+          "ipaUK": "/ˌriːˈtʃɑːdʒ/",
+          "stress": "ree-CHARJ",
+          "meaning": "Nạp lại năng lượng / sạc lại",
+          "tip": "Nhấn âm 2, giữ rõ đuôi /dʒ/.",
+          "exEn": "I'm taking a short weekend trip to recharge my batteries.",
+          "exVi": "Tôi sẽ đi du lịch cuối tuần ngắn ngày để nạp lại năng lượng."
+        },
+        {
+          "word": "catch up",
+          "pos": "phr. v",
+          "ipaUS": "/kætʃ ʌp/",
+          "ipaUK": "/kætʃ ʌp/",
+          "stress": "cat-CHUP",
+          "meaning": "Trò chuyện cập nhật / bắt kịp",
+          "tip": "Nối âm /tʃ/ sang /ʌ/ thành /kæ.tʃʌp/.",
+          "exEn": "Let's catch up over lunch sometime this week.",
+          "exVi": "Tuần này hôm nào ăn trưa rồi cập nhật tình hình nhé."
+        },
+        {
+          "word": "wrap up",
+          "pos": "phr. v",
+          "ipaUS": "/ræp ʌp/",
+          "ipaUK": "/ræp ʌp/",
+          "stress": "ra-PUP",
+          "meaning": "Hoàn tất, kết thúc",
+          "tip": "Chữ w câm hoàn toàn, nối âm /p/ sang /ʌ/.",
+          "exEn": "Let's wrap up the meeting five minutes early.",
+          "exVi": "Chúng ta kết thúc cuộc họp sớm 5 phút nhé."
+        },
+        {
+          "word": "tight",
+          "pos": "adj",
+          "ipaUS": "/taɪt/",
+          "ipaUK": "/taɪt/",
+          "stress": "TYT",
+          "meaning": "Gấp gáp, sát sao (lịch/hạn)",
+          "tip": "Cụm gh câm, bật rõ âm /t/ cuối.",
+          "exEn": "We're working on a very tight schedule for this product launch.",
+          "exVi": "Chúng tôi đang làm việc theo một lịch trình rất sát cho đợt ra mắt sản phẩm này."
+        },
+        {
+          "word": "grab",
+          "pos": "v",
+          "ipaUS": "/ɡræb/",
+          "ipaUK": "/ɡræb/",
+          "stress": "GRAB",
+          "meaning": "Lấy nhanh / đi ăn uống nhanh",
+          "tip": "Kết thúc bằng âm hữu thanh /b/ (không đọc /p/).",
+          "exEn": "Do you have time to grab a quick bite before the train leaves?",
+          "exVi": "Cậu có kịp ăn nhẹ chút gì trước khi tàu chạy không?"
+        },
+        {
+          "word": "treat",
+          "pos": "n",
+          "ipaUS": "/triːt/",
+          "ipaUK": "/triːt/",
+          "stress": "TREET",
+          "meaning": "Chầu khao, món chiêu đãi",
+          "tip": "Nguyên âm dài /iː/, bật nhẹ /t/ cuối.",
+          "exEn": "Don't worry about the bill—dinner is my treat.",
+          "exVi": "Đừng lo hóa đơn — bữa tối này tôi mời."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Âm câm (Silent letters) cực kỳ dễ sai",
+          "points": [
+            "**exhausted** (`/ɪɡˈzɑː.stɪd/`) và **overwhelmed** (`/ˌoʊ.vɚˈwelmd/`): chữ **h** hoàn toàn câm — đừng đọc là *ek-hao-tịt* hay *âu-vơ-heo*.",
+            "**wrap** (`/ræp/`): chữ **w** câm hoàn toàn (giống *write*, *wrong*).",
+            "**tight** (`/taɪt/`): cụm **gh** câm hoàn toàn."
+          ]
+        },
+        {
+          "title": "Nối âm tự nhiên (Connected Speech / Linking)",
+          "points": [
+            "`catch up` → đọc liền thành **`/kæ.tʃʌp/`** (*cat-chup*), không tách rời `catch ... up`.",
+            "`wrap up` → đọc liền thành **`/ræ.pʌp/`** (*ra-pup*).",
+            "`thanks a lot` → đọc liền thành **`/θæŋk.sə.lɑːt/`** (*thank-suh-lot*).",
+            "`put your` → thường luyến nhẹ thành **`/pʊtʃər/`** trong giao tiếp nhanh tự nhiên."
+          ]
+        },
+        {
+          "title": "Âm cuối (Ending sounds) — lỗi phổ biến của người Việt",
+          "points": [
+            "**exhausted** kết thúc bằng `/ɪd/` (vì âm trước là `/t/`), **overwhelmed** kết thúc bằng `/d/` (sau `/m/`), KHÔNG thêm một âm tiết `/ɪd/` thành *overwhelm-mịt*!",
+            "**recharge** kết thúc bằng `/dʒ/` (âm rung cổ họng, đầu lưỡi chạm vòm miệng trên), không đọc mất đuôi thành *ri-cha*."
+          ]
+        },
+        {
+          "title": "Bài tập Shadowing 2 phút",
+          "points": [
+            "Mở trang luyện nghe đi kèm, chọn tốc độ **0.85x**, nghe từng câu trong đoạn hội thoại và nhại lại ngay theo ngữ điệu lên giọng ở câu hỏi Yes/No (*\"Did you stay up late again? ↗\"*, *\"One iced americano for you, right? ↗\"*) và xuống giọng ở câu trần thuật."
+          ]
+        }
+      ]
+    }
+  ]
+}
