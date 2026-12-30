@@ -1,8 +1,197 @@
 {
-  "updatedAt": "2026-12-30 18:55",
-  "totalLessons": 13,
-  "totalWords": 130,
+  "updatedAt": "2026-12-30 20:29",
+  "totalLessons": 14,
+  "totalWords": 140,
   "lessons": [
+    {
+      "id": "lesson_014_career_performance_review",
+      "num": 14,
+      "date": "2026-12-30 20:00",
+      "badge": "Lesson 014 • B2–C1 Education & Career",
+      "title": "Performance Reviews & Planning Career Growth",
+      "subtitle": "Đánh giá hiệu suất công việc & Hoạch định lộ trình thăng tiến",
+      "audio": "audio/lesson_014_career_performance_review.mp3",
+      "dialogue": [
+        {
+          "speaker": "Claire",
+          "en": "Thanks for meeting today, Phong. First off, congratulations on hitting every major project milestone this quarter!",
+          "vi": "Cảm ơn Phong đã họp hôm nay nhé. Trước hết, chúc mừng bạn đã đạt toàn bộ các cột mốc dự án quan trọng trong quý này!",
+          "tip": "milestone: MYL-stohn"
+        },
+        {
+          "speaker": "Phong",
+          "en": "Thank you, Claire! I really appreciate the constructive feedback you've given me throughout the year.",
+          "vi": "Cảm ơn chị Claire! Em thực sự trân trọng những góp ý mang tính xây dựng mà chị đã dành cho em suốt cả năm qua.",
+          "tip": "constructive: kuhn-STRUK-tiv"
+        },
+        {
+          "speaker": "Claire",
+          "en": "One thing that really made you stand out was your initiative—you spotted design gaps early without waiting to be asked.",
+          "vi": "Một điểm khiến em thực sự nổi bật là sự chủ động — em phát hiện sớm các lỗ hổng thiết kế mà không cần chờ nhắc.",
+          "tip": "stand out → 'stan-dout' • initiative: i-NISH-uh-tiv"
+        },
+        {
+          "speaker": "Phong",
+          "en": "That means a lot. Looking ahead to next year, I'd love to take on more leadership responsibilities and work toward a promotion to Senior Engineer.",
+          "vi": "Lời khen đó rất có ý nghĩa với em. Hướng tới năm sau, em rất muốn đảm nhận thêm trách nhiệm dẫn dắt và phấn đấu thăng chức lên Kỹ sư Cao cấp.",
+          "tip": "take on → 'tay-kaan' • promotion: pruh-MOH-shuhn"
+        },
+        {
+          "speaker": "Claire",
+          "en": "Your technical strength is already there. To reach that level, focus on learning to delegate routine tasks and mentor our two new junior hires.",
+          "vi": "Điểm mạnh chuyên môn của em thì đã đủ rồi. Để lên cấp bậc đó, hãy tập trung học cách ủy quyền các đầu việc thường nhật và cố vấn cho hai bạn nhân viên mới nhé.",
+          "tip": "strength: /streŋθ/ • delegate • mentor"
+        },
+        {
+          "speaker": "Phong",
+          "en": "Got it! Should I also document these achievements cleanly on my internal profile and résumé before the review panel meets?",
+          "vi": "Em nắm rõ rồi ạ! Em có nên tổng hợp gọn gàng các thành tích này vào hồ sơ nội bộ và bản CV trước khi hội đồng đánh giá họp không chị?",
+          "tip": "résumé: REZ-uh-may (3 âm tiết!)"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "milestone",
+          "pos": "n",
+          "ipaUS": "/ˈmaɪl.stoʊn/",
+          "ipaUK": "/ˈmaɪl.stəʊn/",
+          "stress": "MYL-stohn",
+          "meaning": "Cột mốc quan trọng",
+          "tip": "Nhấn âm 1, giữ nhẹ âm /l/ tối trước /s/.",
+          "exEn": "Reaching 100,000 active users was a huge milestone for the startup.",
+          "exVi": "Đạt mốc 100.000 người dùng hoạt động là một cột mốc lớn của công ty khởi nghiệp."
+        },
+        {
+          "word": "constructive",
+          "pos": "adj",
+          "ipaUS": "/kənˈstrʌk.tɪv/",
+          "ipaUK": "/kənˈstrʌk.tɪv/",
+          "stress": "kuhn-STRUK-tiv",
+          "meaning": "Mang tính xây dựng (tích cực)",
+          "tip": "Nhấn âm 2, âm đầu schwa nhẹ, bật /v/ cuối.",
+          "exEn": "Good managers give constructive criticism that helps you improve.",
+          "exVi": "Quản lý giỏi đưa ra những góp ý xây dựng giúp bạn tiến bộ."
+        },
+        {
+          "word": "initiative",
+          "pos": "n",
+          "ipaUS": "/ɪˈnɪʃ.ə.t̬ɪv/",
+          "ipaUK": "/ɪˈnɪʃ.ə.tɪv/",
+          "stress": "i-NISH-uh-tiv",
+          "meaning": "Sự chủ động / sáng kiến",
+          "tip": "Nhấn âm 2, cụm -ti- đọc cong môi là /ʃ/.",
+          "exEn": "She showed great initiative by organizing weekly knowledge-sharing sessions.",
+          "exVi": "Cô ấy thể hiện sự chủ động tuyệt vời khi tổ chức các buổi chia sẻ kiến thức hằng tuần."
+        },
+        {
+          "word": "mentor",
+          "pos": "n/v",
+          "ipaUS": "/ˈmen.tɔːr/",
+          "ipaUK": "/ˈmen.tɔːr/",
+          "stress": "MEN-tor",
+          "meaning": "Người cố vấn / hướng dẫn dìu dắt",
+          "tip": "Nhấn âm 1, không nhấn âm 2 thành men-to.",
+          "exEn": "Having an experienced mentor accelerated my career growth dramatically.",
+          "exVi": "Có một người cố vấn giàu kinh nghiệm giúp sự nghiệp của tôi phát triển nhanh hơn hẳn."
+        },
+        {
+          "word": "delegate",
+          "pos": "v",
+          "ipaUS": "/ˈdel.ə.ɡeɪt/",
+          "ipaUK": "/ˈdel.ɪ.ɡeɪt/",
+          "stress": "DEL-uh-gayt",
+          "meaning": "Ủy quyền, phân công việc",
+          "tip": "Động từ đuôi /ɡeɪt/ (khác danh từ đại biểu /ɡət/).",
+          "exEn": "New team leads often struggle to delegate instead of doing everything themselves.",
+          "exVi": "Các trưởng nhóm mới thường gặp khó khi phân công việc thay vì tự làm hết."
+        },
+        {
+          "word": "promotion",
+          "pos": "n",
+          "ipaUS": "/prəˈmoʊ.ʃən/",
+          "ipaUK": "/prəˈməʊ.ʃən/",
+          "stress": "pruh-MOH-shuhn",
+          "meaning": "Sự thăng chức / thăng tiến",
+          "tip": "Nhấn âm 2, âm đầu schwa nhẹ /prə/, đuôi /ʃən/.",
+          "exEn": "After three years of strong results, he earned a well-deserved promotion.",
+          "exVi": "Sau ba năm đạt kết quả ấn tượng, anh ấy đã nhận được đợt thăng chức xứng đáng."
+        },
+        {
+          "word": "strength",
+          "pos": "n",
+          "ipaUS": "/streŋθ/",
+          "ipaUK": "/streŋθ/",
+          "stress": "STRENGTH",
+          "meaning": "Điểm mạnh, sức mạnh",
+          "tip": "Âm mũi /ŋ/ chuyển ngay sang /θ/ vô thanh ở cuối.",
+          "exEn": "Clear communication is one of his biggest strengths during client calls.",
+          "exVi": "Giao tiếp rõ ràng là một trong những điểm mạnh lớn nhất của anh ấy khi họp khách hàng."
+        },
+        {
+          "word": "résumé",
+          "pos": "n",
+          "ipaUS": "/ˈrez.ə.meɪ/",
+          "ipaUK": "/ˈrez.juː.meɪ/",
+          "stress": "REZ-uh-may",
+          "meaning": "Sơ yếu lý lịch / bản CV",
+          "tip": "3 âm tiết nhấn âm 1 — KHÔNG đọc /rɪˈzuːm/ (tiếp tục)!",
+          "exEn": "Keep your résumé concise—ideally one to two pages with measurable impact.",
+          "exVi": "Hãy giữ bản CV thật súc tích — lý tưởng là một đến hai trang kèm số liệu cụ thể."
+        },
+        {
+          "word": "stand out",
+          "pos": "phr. v",
+          "ipaUS": "/ˌstænd ˈaʊt/",
+          "ipaUK": "/ˌstænd ˈaʊt/",
+          "stress": "stan-DOUT",
+          "meaning": "Nổi bật, tạo ấn tượng khác biệt",
+          "tip": "Nối /d/ sang /aʊ/ thành /stænˈdaʊt/, nhấn OUT.",
+          "exEn": "Adding real portfolio projects will make your application stand out.",
+          "exVi": "Thêm các dự án thực tế sẽ giúp hồ sơ ứng tuyển của bạn nổi bật hẳn lên."
+        },
+        {
+          "word": "take on",
+          "pos": "phr. v",
+          "ipaUS": "/ˌteɪk ˈɑːn/",
+          "ipaUK": "/ˌteɪk ˈɒn/",
+          "stress": "tay-KAAN",
+          "meaning": "Đảm nhận, gánh vác (trách nhiệm mới)",
+          "tip": "Nối /k/ sang /ɑː/ thành /teɪˈkɑːn/, nhấn ON.",
+          "exEn": "Don't take on more projects than your team can realistically deliver.",
+          "exVi": "Đừng đảm nhận nhiều dự án hơn khả năng thực tế mà nhóm bạn có thể bàn giao."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Bẫy phát âm kinh điển trong sự nghiệp — `résumé` vs `resume`",
+          "points": [
+            "**Danh từ `résumé`** *(CV xin việc)*: 3 âm tiết, nhấn âm 1 — **`/ˈrez.ə.meɪ/`** (*REZ-uh-may*).",
+            "**Động từ `resume`** *(tiếp tục lại)*: 2 âm tiết, nhấn âm 2 — **`/rɪˈzuːm/`** (*ri-ZOOM*).",
+            "Rất nhiều người đọc nhầm *CV* thành *ri-zum* — sửa được từ này sẽ tạo ấn tượng cực chuyên nghiệp khi phỏng vấn!"
+          ]
+        },
+        {
+          "title": "Đổi cách đọc đuôi `-ate` ở `delegate` (Động từ vs Danh từ)",
+          "points": [
+            "**Động từ** *(ủy quyền)*: **`/ˈdel.ə.ɡeɪt/`** (đuôi đọc rõ `/eɪt/`).",
+            "**Danh từ** *(đại biểu)*: **`/ˈdel.ə.ɡət/`** (đuôi lướt nhẹ `/ət/`). Quy tắc này giống hệt *graduate*, *estimate*, *separate*."
+          ]
+        },
+        {
+          "title": "Cụm phụ âm cuối khó `/ŋθ/` trong `strength` (`/streŋθ/`)",
+          "points": [
+            "Đọc liền cụm `/str/` ở đầu, đưa gốc lưỡi lên tạo âm mũi **`/ŋ/`**, rồi nhanh chóng đưa đầu lưỡi ra giữa hai răng thổi hơi vô thanh **`/θ/`** (tránh bỏ đuôi thành *xờ-treng*)."
+          ]
+        },
+        {
+          "title": "Nối âm cụm động từ tự nhiên (`stand out`, `take on`)",
+          "points": [
+            "`stand out` → **`/stænˈdaʊt/`** (*stan-dout*).",
+            "`take on` → **`/teɪˈkɑːn/`** (*tay-kaan*)."
+          ]
+        }
+      ]
+    },
     {
       "id": "lesson_013_pharmacy_cold_symptoms",
       "num": 13,
