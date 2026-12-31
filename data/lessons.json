@@ -1,8 +1,196 @@
 {
-  "updatedAt": "2026-12-31 18:27",
-  "totalLessons": 17,
-  "totalWords": 170,
+  "updatedAt": "2026-12-31 18:30",
+  "totalLessons": 18,
+  "totalWords": 180,
   "lessons": [
+    {
+      "id": "lesson_018_weekend_hiking_nature",
+      "num": 18,
+      "date": "2026-12-31 17:00",
+      "badge": "Lesson 018 • B1–B2 Outdoor Activities & Nature",
+      "title": "Planning a Weekend Hiking Trip & Packing Smart",
+      "subtitle": "Lên kế hoạch leo núi cuối tuần & Chuẩn bị hành trang gọn nhẹ",
+      "audio": null,
+      "dialogue": [
+        {
+          "speaker": "Jake",
+          "en": "Are you still up for hiking Mount Pine this Saturday? I heard the ridge trail is super scenic.",
+          "vi": "Cậu vẫn muốn leo núi Pine thứ Bảy này chứ? Mình nghe nói cung đường mòn dọc sườn núi cảnh đẹp thơ mộng lắm.",
+          "tip": "trail • scenic: SEE-nik (câm c)"
+        },
+        {
+          "speaker": "Son",
+          "en": "Count me in! I really need a day in nature to unplug from emails and screens. How tough is the terrain?",
+          "vi": "Cho mình tham gia với! Mình thực sự cần một ngày hòa mình với thiên nhiên để ngắt kết nối khỏi email và màn hình. Địa hình có khó đi không?",
+          "tip": "unplug • terrain: tuh-RAYN"
+        },
+        {
+          "speaker": "Jake",
+          "en": "The first half is gentle, but the final stretch gets pretty steep. Still, the sunrise view from the summit is breathtaking!",
+          "vi": "Nửa đầu khá thoai thoải, nhưng chặng cuối hơi dốc đứng. Dù vậy, cảnh bình minh từ đỉnh núi đẹp đến nín thở luôn!",
+          "tip": "steep • breathtaking (/e/ + /θ/)"
+        },
+        {
+          "speaker": "Son",
+          "en": "Nice! What kind of gear should I pack? Does it get chilly at that altitude?",
+          "vi": "Tuyệt quá! Mình nên mang theo những trang bị gì? Ở độ cao đó trời có lạnh không?",
+          "tip": "gear • altitude"
+        },
+        {
+          "speaker": "Jake",
+          "en": "Definitely bring a waterproof jacket, sturdy boots, and plenty of snacks—mountain weather shifts fast.",
+          "vi": "Nhất định mang theo áo khoác chống thấm nước, giày leo núi chắc chắn và nhiều đồ ăn nhẹ nhé — thời tiết trên núi đổi nhanh lắm.",
+          "tip": "waterproof"
+        },
+        {
+          "speaker": "Son",
+          "en": "Got it! Let's set off around 5:30 a.m. so we beat the midday heat and finish before afternoon clouds roll in.",
+          "vi": "Ok luôn! Mình xuất phát tầm 5 giờ 30 sáng để tránh nắng trưa và về trước khi mây chiều kéo tới nhé.",
+          "tip": "set off → 'se-daaf'"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "scenic",
+          "pos": "adj",
+          "ipaUS": "/ˈsiː.nɪk/",
+          "ipaUK": "/ˈsiː.nɪk/",
+          "stress": "SEE-nik",
+          "meaning": "Có cảnh đẹp ngoạn mục, thơ mộng",
+          "tip": "Chữ c sau s câm (giống scene, science).",
+          "exEn": "We took the scenic coastal highway instead of the crowded expressway.",
+          "exVi": "Chúng tôi chọn đi đường ven biển tuyệt đẹp thay vì cao tốc đông đúc."
+        },
+        {
+          "word": "trail",
+          "pos": "n",
+          "ipaUS": "/treɪl/",
+          "ipaUK": "/treɪl/",
+          "stress": "TRAYL",
+          "meaning": "Đường mòn (leo núi / đi bộ)",
+          "tip": "Bật rõ /tr/, giữ âm /l/ tối ở cuối.",
+          "exEn": "Follow the red markers so you don't wander off the main trail.",
+          "exVi": "Hãy đi theo các biển đánh dấu màu đỏ để không đi lạc khỏi đường mòn chính."
+        },
+        {
+          "word": "steep",
+          "pos": "adj",
+          "ipaUS": "/stiːp/",
+          "ipaUK": "/stiːp/",
+          "stress": "STEEP",
+          "meaning": "Dốc đứng (cũng nghĩa là giá rất đắt)",
+          "tip": "Nguyên âm dài /iː/ + bật môi /p/ cuối.",
+          "exEn": "The climb up to the waterfall was steep, so we paused twice to catch our breath.",
+          "exVi": "Đoạn leo lên thác khá dốc nên chúng tôi dừng hai lần để lấy hơi."
+        },
+        {
+          "word": "breathtaking",
+          "pos": "adj",
+          "ipaUS": "/ˈbreθˌteɪ.kɪŋ/",
+          "ipaUK": "/ˈbreθˌteɪ.kɪŋ/",
+          "stress": "BRETH-tay-king",
+          "meaning": "Đẹp đến nín thở, ngoạn mục",
+          "tip": "Âm /e/ ngắn + vô thanh /θ/ (không đọc /iː/ như breathe).",
+          "exEn": "Standing above the clouds at sunrise was truly breathtaking.",
+          "exVi": "Đứng trên biển mây lúc bình minh thực sự đẹp đến nín thở."
+        },
+        {
+          "word": "gear",
+          "pos": "n",
+          "ipaUS": "/ɡɪr/",
+          "ipaUK": "/ɡɪər/",
+          "stress": "GEER",
+          "meaning": "Trang bị, đồ nghề chuyên dụng",
+          "tip": "Âm đầu /ɡ/ cứng, trượt mượt /ɪ/ sang /r/.",
+          "exEn": "Don't forget to check your camping gear the night before the trip.",
+          "exVi": "Đừng quên kiểm tra trang bị cắm trại vào tối trước chuyến đi."
+        },
+        {
+          "word": "waterproof",
+          "pos": "adj",
+          "ipaUS": "/ˈwɑː.t̬ɚ.pruːf/",
+          "ipaUK": "/ˈwɔː.tə.pruːf/",
+          "stress": "WAA-der-proof",
+          "meaning": "Chống thấm nước",
+          "tip": "Nhấn âm 1, giọng Mỹ dùng Flap T, bật rõ /f/ cuối.",
+          "exEn": "My new watch is waterproof up to fifty meters.",
+          "exVi": "Chiếc đồng hồ mới của tôi chống thấm nước ở độ sâu tới 50 mét."
+        },
+        {
+          "word": "altitude",
+          "pos": "n",
+          "ipaUS": "/ˈæl.t̬ə.tuːd/",
+          "ipaUK": "/ˈæl.tɪ.tʃuːd/",
+          "stress": "AL-tuh-tood (US) / AL-ti-chood (UK)",
+          "meaning": "Độ cao (so với mực nước biển)",
+          "tip": "Mỹ đọc đuôi /tuːd/, Anh đọc /tʃuːd/; nhấn âm 1.",
+          "exEn": "At high altitude, the air is thinner and you tire more quickly.",
+          "exVi": "Ở độ cao lớn, không khí loãng hơn và bạn nhanh mệt hơn."
+        },
+        {
+          "word": "terrain",
+          "pos": "n",
+          "ipaUS": "/təˈreɪn/",
+          "ipaUK": "/təˈreɪn/",
+          "stress": "tuh-RAYN",
+          "meaning": "Địa hình",
+          "tip": "Nhấn âm 2, âm đầu schwa nhẹ /tə/.",
+          "exEn": "This electric bike handles rocky mountain terrain effortlessly.",
+          "exVi": "Chiếc xe đạp điện này xử lý địa hình núi đá một cách nhẹ nhàng."
+        },
+        {
+          "word": "set off",
+          "pos": "phr. v",
+          "ipaUS": "/set ˈɑːf/",
+          "ipaUK": "/set ˈɒf/",
+          "stress": "se-DAAF (US)",
+          "meaning": "Khởi hành, lên đường",
+          "tip": "Giọng Mỹ nối Flap T thành /se.t̬ɑːf/, nhấn OFF.",
+          "exEn": "We'll set off right after breakfast to avoid weekend traffic.",
+          "exVi": "Chúng ta sẽ khởi hành ngay sau bữa sáng để tránh kẹt xe cuối tuần."
+        },
+        {
+          "word": "unplug",
+          "pos": "v",
+          "ipaUS": "/ʌnˈplʌɡ/",
+          "ipaUK": "/ʌnˈplʌɡ/",
+          "stress": "un-PLUG",
+          "meaning": "Ngắt kết nối công nghệ để thư giãn",
+          "tip": "Nhấn âm 2, giữ rõ âm hữu thanh /ɡ/ cuối.",
+          "exEn": "Spending Sunday afternoons offline helps me unplug and reset.",
+          "exVi": "Dành chiều Chủ nhật không lên mạng giúp tôi ngắt kết nối và tái tạo năng lượng."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Chữ `c` câm sau `s` trong `scenic` (`/ˈsiː.nɪk/`)",
+          "points": [
+            "Cụm `sc` trước `e` hoặc `i` chỉ đọc là một âm **`/s/`** duy nhất (*scenic, scene, science, scissors*) — tránh đọc thừa âm `/k/` thành *xơ-kê-níc*."
+          ]
+        },
+        {
+          "title": "Phân biệt `breath` (`/breθ/`) vs `breathe` (`/briːð/`) qua từ `breathtaking`",
+          "points": [
+            "**breath** *(hơi thở — danh từ)*: nguyên âm ngắn `/e/` + âm vô thanh **`/θ/`** → **breathtaking** (`/ˈbreθˌteɪ.kɪŋ/`).",
+            "**breathe** *(thở — động từ)*: nguyên âm dài `/iː/` + âm hữu thanh **`/ð/`**."
+          ]
+        },
+        {
+          "title": "Khác biệt Mỹ – Anh ở đuôi `-tude` (`altitude`)",
+          "points": [
+            "Giọng Mỹ: **`/ˈæl.t̬ə.tuːd/`** (*AL-tuh-tood*, giống *attitude, gratitude*).",
+            "Giọng Anh: **`/ˈæl.tɪ.tʃuːd/`** (*AL-ti-chood*)."
+          ]
+        },
+        {
+          "title": "Trọng âm ở `terrain` & Nối âm Flap T ở `set off`",
+          "points": [
+            "**terrain** (`/təˈreɪn/`) nhấn âm 2 (*tuh-**RAYN***), lướt nhẹ âm đầu `/tə/`.",
+            "**set off** nối mượt thành **`/se.t̬ɑːf/`** (*se-daaf*)."
+          ]
+        }
+      ]
+    },
     {
       "id": "lesson_017_shopping_gifts_quality",
       "num": 17,
