@@ -1,8 +1,195 @@
 {
-  "updatedAt": "2026-12-31 08:45",
-  "totalLessons": 15,
-  "totalWords": 150,
+  "updatedAt": "2026-12-31 11:11",
+  "totalLessons": 16,
+  "totalWords": 160,
   "lessons": [
+    {
+      "id": "lesson_016_online_meetings_glitches",
+      "num": 16,
+      "date": "2026-12-31 11:00",
+      "badge": "Lesson 016 • B1–C1 Remote Meetings & Workplace",
+      "title": "Running Online Meetings & Handling Tech Glitches",
+      "subtitle": "Điều phối họp trực tuyến & Xử lý sự cố đường truyền",
+      "audio": null,
+      "dialogue": [
+        {
+          "speaker": "Hannah",
+          "en": "Hey Tung! You're still on mute—we can't hear you yet!",
+          "vi": "Chào Tùng! Cậu vẫn đang tắt micro đấy — bọn mình chưa nghe thấy cậu đâu!",
+          "tip": "mute: /mjuːt/"
+        },
+        {
+          "speaker": "Tung",
+          "en": "Oops, my bad! Can you hear me now? By the way, I'm hearing a slight echo on the line.",
+          "vi": "Ôi, lỗi mình! Giờ mọi người nghe rõ chưa? Nhân tiện, mình đang nghe có tiếng vọng nhẹ trên đường truyền.",
+          "tip": "echo: EK-oh (ch = /k/)"
+        },
+        {
+          "speaker": "Hannah",
+          "en": "Let me plug in my headset—that should fix it. Also, your video is lagging a bit, and your voice cut out for two seconds.",
+          "vi": "Để mình cắm tai nghe vào — chắc sẽ hết đấy. Với lại hình của cậu hơi giật trễ một chút, tiếng cũng vừa bị ngắt quãng mất hai giây.",
+          "tip": "lagging • cut out → 'cu-dout'"
+        },
+        {
+          "speaker": "Tung",
+          "en": "Thanks for letting me know—I'll turn off my camera to save bandwidth. Let's keep today's update concise and stick to our agenda.",
+          "vi": "Cảm ơn đã báo nhé — mình sẽ tắt camera để tiết kiệm băng thông. Hãy giữ phần cập nhật hôm nay thật súc tích và bám sát chương trình họp nhé.",
+          "tip": "concise • agenda"
+        },
+        {
+          "speaker": "Hannah",
+          "en": "Sounds good! Before we move on, could you clarify who owns the firmware testing?",
+          "vi": "Nghe hợp lý đấy! Trước khi chuyển mục, cậu có thể làm rõ xem ai phụ trách phần kiểm thử firmware không?",
+          "tip": "clarify: KLAR-uh-fy"
+        },
+        {
+          "speaker": "Tung",
+          "en": "Let's circle back to that after I check with Ben. For now, let me do a quick recap and email everyone the action items right after this call.",
+          "vi": "Để mình quay lại vấn đề đó sau khi hỏi lại Ben nhé. Còn bây giờ, để mình tóm tắt nhanh rồi gửi email danh sách đầu việc cần làm cho mọi người ngay sau cuộc gọi.",
+          "tip": "circle back • recap • action items"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "agenda",
+          "pos": "n",
+          "ipaUS": "/əˈdʒen.də/",
+          "ipaUK": "/əˈdʒen.də/",
+          "stress": "uh-JEN-duh",
+          "meaning": "Chương trình / nội dung cuộc họp",
+          "tip": "Nhấn âm 2, hai âm schwa đầu & cuối đọc nhẹ.",
+          "exEn": "Please share the meeting agenda at least an hour beforehand.",
+          "exVi": "Vui lòng chia sẻ nội dung cuộc họp trước ít nhất một tiếng."
+        },
+        {
+          "word": "mute",
+          "pos": "v/adj",
+          "ipaUS": "/mjuːt/",
+          "ipaUK": "/mjuːt/",
+          "stress": "MYOOT",
+          "meaning": "Tắt tiếng (micro)",
+          "tip": "Nhớ có âm trượt /j/ giữa /m/ và /uː/.",
+          "exEn": "Could everyone please mute their microphones while she presents?",
+          "exVi": "Mọi người vui lòng tắt micro trong lúc cô ấy thuyết trình nhé?"
+        },
+        {
+          "word": "echo",
+          "pos": "n/v",
+          "ipaUS": "/ˈek.oʊ/",
+          "ipaUK": "/ˈek.əʊ/",
+          "stress": "EK-oh",
+          "meaning": "Tiếng vọng / bị dội âm",
+          "tip": "Cụm ch đọc là /k/ (không đọc ê-chô).",
+          "exEn": "If two laptops join the same room with speakers on, you'll get a loud echo.",
+          "exVi": "Nếu hai laptop vào chung phòng họp mà cùng bật loa ngoài thì sẽ bị dội âm rất to."
+        },
+        {
+          "word": "lag",
+          "pos": "v/n",
+          "ipaUS": "/læɡ/",
+          "ipaUK": "/læɡ/",
+          "stress": "LAG",
+          "meaning": "Bị trễ, giật hình/tiếng",
+          "tip": "Nguyên âm /æ/ mở rộng, giữ rõ đuôi hữu thanh /ɡ/.",
+          "exEn": "My screen share started to lag when the Wi-Fi signal dropped.",
+          "exVi": "Màn hình chia sẻ của tôi bắt đầu giật trễ khi sóng Wi-Fi yếu đi."
+        },
+        {
+          "word": "cut out",
+          "pos": "phr. v",
+          "ipaUS": "/kʌt aʊt/",
+          "ipaUK": "/kʌt aʊt/",
+          "stress": "ku-DOUT (US)",
+          "meaning": "Bị mất tiếng / ngắt quãng",
+          "tip": "Giọng Mỹ nối âm Flap T thành /kʌ.t̬aʊt/.",
+          "exEn": "Sorry, you cut out for a moment—could you repeat the last sentence?",
+          "exVi": "Xin lỗi, tiếng cậu vừa bị mất một lúc — cậu nhắc lại câu cuối được không?"
+        },
+        {
+          "word": "clarify",
+          "pos": "v",
+          "ipaUS": "/ˈklær.ə.faɪ/",
+          "ipaUK": "/ˈklær.ɪ.faɪ/",
+          "stress": "KLAR-uh-fy",
+          "meaning": "Làm rõ, giải thích rõ thêm",
+          "tip": "Nhấn âm 1, cụm /kl/ đọc liền mạch.",
+          "exEn": "Just to clarify, is the deadline this Friday or next Monday?",
+          "exVi": "Để làm rõ lại chút, hạn chót là thứ Sáu tuần này hay thứ Hai tuần sau?"
+        },
+        {
+          "word": "concise",
+          "pos": "adj",
+          "ipaUS": "/kənˈsaɪs/",
+          "ipaUK": "/kənˈsaɪs/",
+          "stress": "kuhn-SYS",
+          "meaning": "Ngắn gọn, súc tích",
+          "tip": "Nhấn âm 2, kết thúc bằng âm gió vô thanh /s/.",
+          "exEn": "Executives prefer concise summaries rather than five-page reports.",
+          "exVi": "Cấp lãnh đạo thích các bản tóm tắt súc tích hơn là báo cáo dài năm trang."
+        },
+        {
+          "word": "action item",
+          "pos": "n",
+          "ipaUS": "/ˈæk.ʃən ˌaɪ.t̬əm/",
+          "ipaUK": "/ˈæk.ʃən ˌaɪ.təm/",
+          "stress": "AK-shuhn EYE-duhm",
+          "meaning": "Đầu việc cần làm sau họp",
+          "tip": "Giọng Mỹ dùng Flap T trong item.",
+          "exEn": "Let's assign an owner and due date to every action item.",
+          "exVi": "Hãy phân công người phụ trách và hạn hoàn thành cho từng đầu việc."
+        },
+        {
+          "word": "recap",
+          "pos": "n/v",
+          "ipaUS": "/ˈriː.kæp/",
+          "ipaUK": "/ˈriː.kæp/",
+          "stress": "REE-kap",
+          "meaning": "Tóm tắt nhanh các ý chính",
+          "tip": "Nhấn âm 1, nguyên âm dài /iː/ + /æ/ rộng miệng.",
+          "exEn": "Before we wrap up, let's do a quick recap of what we decided.",
+          "exVi": "Trước khi kết thúc, hãy tóm tắt nhanh những gì chúng ta đã thống nhất."
+        },
+        {
+          "word": "circle back",
+          "pos": "phr. v",
+          "ipaUS": "/ˈsɝː.kəl bæk/",
+          "ipaUK": "/ˈsɜː.kəl bæk/",
+          "stress": "SUR-kuhl bak",
+          "meaning": "Quay lại thảo luận sau",
+          "tip": "Nhấn SUR-kuhl, bật rõ âm /k/ ở cuối back.",
+          "exEn": "Let's circle back on the pricing question once finance sends the numbers.",
+          "exVi": "Mình sẽ quay lại câu hỏi về giá ngay khi bên tài chính gửi số liệu."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Cụm `ch` đọc là `/k/` trong `echo` (`/ˈek.oʊ/`)",
+          "points": [
+            "Trong tiếng Anh, nhiều từ mượn gốc Hy Lạp có `ch` đọc là **`/k/`** (*echo, tech, mechanic, stomach, chrome*) — tuyệt đối không đọc *ê-chô*."
+          ]
+        },
+        {
+          "title": "Âm trượt `/j/` cực quan trọng trong `mute` (`/mjuːt/`)",
+          "points": [
+            "Giống như *commute* (bài 011) hay *music*, luôn thêm âm trượt `/j/` sau `/m/` để đọc thành **`/mjuːt/`** (*myoot*) — tránh đọc thành *mút* dễ nghe nhầm sang *moot*."
+          ]
+        },
+        {
+          "title": "Âm đầu schwa `/ə/` & `/kən/` (`agenda`, `concise`)",
+          "points": [
+            "**agenda** (`/əˈdʒen.də/`): lướt nhẹ hai đầu, dồn lực vào âm giữa **JEN**.",
+            "**concise** (`/kənˈsaɪs/`): lướt nhẹ `con-` thành `/kən/`, bật rõ âm gió vô thanh **`/s/`** ở cuối (không đọc thành `/z/`)."
+          ]
+        },
+        {
+          "title": "Flap T giọng Mỹ trong `cut out` & `action item`",
+          "points": [
+            "`cut out` nối mượt thành **`/kʌ.t̬aʊt/`** (*cu-dout*).",
+            "`item` trong giọng Mỹ đọc là **`/ˈaɪ.t̬əm/`** (*EYE-duhm*)."
+          ]
+        }
+      ]
+    },
     {
       "id": "lesson_015_new_year_resolutions",
       "num": 15,
