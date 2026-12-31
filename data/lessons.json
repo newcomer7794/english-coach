@@ -1,8 +1,195 @@
 {
-  "updatedAt": "2026-12-30 20:29",
-  "totalLessons": 14,
-  "totalWords": 140,
+  "updatedAt": "2026-12-31 08:45",
+  "totalLessons": 15,
+  "totalWords": 150,
   "lessons": [
+    {
+      "id": "lesson_015_new_year_resolutions",
+      "num": 15,
+      "date": "2026-12-31 08:00",
+      "badge": "Lesson 015 • B1–C1 Celebrations & Goal-Setting",
+      "title": "New Year's Eve Celebrations & Setting Goals",
+      "subtitle": "Đón Giao thừa & Đặt mục tiêu năm mới",
+      "audio": "audio/lesson_015_new_year_resolutions.mp3",
+      "dialogue": [
+        {
+          "speaker": "Anna",
+          "en": "Can you believe it's New Year's Eve already? Are you going downtown to watch the countdown and fireworks tonight?",
+          "vi": "Không thể tin được đã là đêm Giao thừa rồi! Tối nay cậu có ra trung tâm xem đếm ngược và pháo hoa không?",
+          "tip": "countdown • fireworks (↗)"
+        },
+        {
+          "speaker": "Minh",
+          "en": "My friends and I are hosting a cozy dinner on the rooftop instead—we'll raise a toast at midnight!",
+          "vi": "Nhóm bạn mình lại tổ chức bữa tối ấm cúng trên sân thượng — bọn mình sẽ nâng ly chúc mừng vào lúc nửa đêm!",
+          "tip": "toast: /toʊst/"
+        },
+        {
+          "speaker": "Anna",
+          "en": "That sounds way better than fighting the crowds. Have you had a chance to reflect on this past year?",
+          "vi": "Nghe thích hơn hẳn việc chen chúc đám đông. Cậu đã có dịp nhìn lại một năm vừa qua chưa?",
+          "tip": "reflect on → 'ri-FLEK-taan'"
+        },
+        {
+          "speaker": "Minh",
+          "en": "Definitely. It was busy, so my main New Year's resolution is to prioritize my health and practice speaking English every day.",
+          "vi": "Chắc chắn rồi. Một năm khá bận rộn, nên quyết tâm năm mới lớn nhất của mình là ưu tiên sức khỏe và luyện nói tiếng Anh mỗi ngày.",
+          "tip": "resolution • prioritize"
+        },
+        {
+          "speaker": "Anna",
+          "en": "Love that! I used to set overly ambitious goals and quit by February. Now I keep them small and achievable so I can actually stick to them.",
+          "vi": "Thích thế! Trước đây mình hay đặt mục tiêu quá tham vọng rồi bỏ cuộc ngay tháng Hai. Giờ mình giữ mục tiêu nhỏ và khả thi để thực sự kiên trì theo đuổi được.",
+          "tip": "ambitious • achievable • stick to"
+        },
+        {
+          "speaker": "Minh",
+          "en": "Smart strategy! Here's to a great year ahead—I'm really looking forward to what's coming next!",
+          "vi": "Chiến lược thông minh đấy! Chúc một năm mới tuyệt vời phía trước — mình thực sự rất mong chờ những điều sắp tới!",
+          "tip": "looking forward to → lướt 'to' thành /tə/"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "resolution",
+          "pos": "n",
+          "ipaUS": "/ˌrez.əˈluː.ʃən/",
+          "ipaUK": "/ˌrez.əˈluː.ʃən/",
+          "stress": "rez-uh-LOO-shuhn",
+          "meaning": "Quyết tâm / mục tiêu năm mới",
+          "tip": "Nhấn âm 3, chữ s đọc hữu thanh /z/, đuôi /ʃən/.",
+          "exEn": "Her top New Year's resolution is to read one book every month.",
+          "exVi": "Mục tiêu năm mới hàng đầu của cô ấy là đọc một cuốn sách mỗi tháng."
+        },
+        {
+          "word": "reflect on",
+          "pos": "phr. v",
+          "ipaUS": "/rɪˈflekt ɑːn/",
+          "ipaUK": "/rɪˈflekt ɒn/",
+          "stress": "ri-FLEK-taan",
+          "meaning": "Nhìn lại, suy ngẫm về",
+          "tip": "Nhấn âm 2, nối mượt /t/ sang on.",
+          "exEn": "Take a quiet evening to reflect on everything you accomplished this year.",
+          "exVi": "Hãy dành một buổi tối yên tĩnh để nhìn lại tất cả những gì bạn đã đạt được năm nay."
+        },
+        {
+          "word": "countdown",
+          "pos": "n",
+          "ipaUS": "/ˈkaʊntˌdaʊn/",
+          "ipaUK": "/ˈkaʊnt.daʊn/",
+          "stress": "KOWNT-down",
+          "meaning": "Sự đếm ngược",
+          "tip": "Nhấn âm 1, chặn hơi nhẹ ở /t/ trước /d/.",
+          "exEn": "The crowd cheered loudly during the ten-second countdown to midnight.",
+          "exVi": "Đám đông hò reo vang dội trong 10 giây đếm ngược tới nửa đêm."
+        },
+        {
+          "word": "fireworks",
+          "pos": "n (pl.)",
+          "ipaUS": "/ˈfaɪr.wɝːks/",
+          "ipaUK": "/ˈfaɪə.wɜːks/",
+          "stress": "FYR-wurks",
+          "meaning": "Pháo hoa",
+          "tip": "Nhấn âm 1, bật rõ cụm cuối /rks/.",
+          "exEn": "We had a clear view of the fireworks from our balcony.",
+          "exVi": "Chúng tôi ngắm pháo hoa rất rõ từ ban công nhà mình."
+        },
+        {
+          "word": "toast",
+          "pos": "n/v",
+          "ipaUS": "/toʊst/",
+          "ipaUK": "/təʊst/",
+          "stress": "TOHST",
+          "meaning": "Nâng ly chúc mừng",
+          "tip": "Nguyên âm đôi /oʊ/, giữ rõ cụm /st/ cuối.",
+          "exEn": "Let's make a toast to good health and new opportunities!",
+          "exVi": "Hãy nâng ly chúc cho sức khỏe dồi dào và những cơ hội mới!"
+        },
+        {
+          "word": "ambitious",
+          "pos": "adj",
+          "ipaUS": "/æmˈbɪʃ.əs/",
+          "ipaUK": "/æmˈbɪʃ.əs/",
+          "stress": "am-BISH-uhs",
+          "meaning": "Tham vọng, có chí lớn",
+          "tip": "Nhấn âm 2, đuôi -tious đọc cong môi /ʃəs/.",
+          "exEn": "Launching three products in one year is an ambitious target.",
+          "exVi": "Ra mắt ba sản phẩm trong một năm là một mục tiêu đầy tham vọng."
+        },
+        {
+          "word": "achievable",
+          "pos": "adj",
+          "ipaUS": "/əˈtʃiː.və.bəl/",
+          "ipaUK": "/əˈtʃiː.və.bəl/",
+          "stress": "uh-CHEE-vuh-buhl",
+          "meaning": "Có thể đạt được, khả thi",
+          "tip": "Nhấn âm 2, kéo dài /iː/ và giữ âm /v/ rõ.",
+          "exEn": "Breaking a big goal into weekly tasks makes it much more achievable.",
+          "exVi": "Chia mục tiêu lớn thành các việc theo tuần khiến nó dễ đạt được hơn nhiều."
+        },
+        {
+          "word": "prioritize",
+          "pos": "v",
+          "ipaUS": "/praɪˈɔːr.ə.taɪz/",
+          "ipaUK": "/praɪˈɒr.ɪ.taɪz/",
+          "stress": "pry-OR-uh-tyz",
+          "meaning": "Ưu tiên, sắp xếp thứ tự ưu tiên",
+          "tip": "Nhấn âm 2, kết thúc bằng âm hữu thanh /z/.",
+          "exEn": "When deadlines overlap, you have to prioritize the highest-impact tasks.",
+          "exVi": "Khi các hạn chót chồng chéo, bạn phải ưu tiên những việc tạo tác động lớn nhất."
+        },
+        {
+          "word": "stick to",
+          "pos": "phr. v",
+          "ipaUS": "/stɪk tuː/",
+          "ipaUK": "/stɪk tuː/",
+          "stress": "STIK tuh",
+          "meaning": "Kiên trì bám sát (kế hoạch/thói quen)",
+          "tip": "Nhấn STIK, đọc lướt to thành /tə/.",
+          "exEn": "It's easier to stick to a study habit when you track your progress.",
+          "exVi": "Dễ kiên trì bám sát thói quen học hơn khi bạn theo dõi tiến độ của mình."
+        },
+        {
+          "word": "look forward to",
+          "pos": "phr. v",
+          "ipaUS": "/lʊk ˈfɔːr.wɚd tuː/",
+          "ipaUK": "/lʊk ˈfɔː.wəd tuː/",
+          "stress": "luk FOR-werd tuh",
+          "meaning": "Mong chờ, háo hức chờ đợi",
+          "tip": "Nhấn FOR-werd; luôn đi kèm V-ing hoặc Danh từ.",
+          "exEn": "I'm really looking forward to working with you next year.",
+          "exVi": "Tôi thực sự rất mong chờ được làm việc cùng bạn trong năm tới."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Chữ `s` đọc hữu thanh `/z/` trong `resolution` & `prioritize`",
+          "points": [
+            "**resolution** (`/ˌrez.əˈluː.ʃən/`): âm đầu `res-` đọc **`/rez/`** (rung cổ họng), không đọc *rê-xô-lu-sần*.",
+            "**prioritize** (`/praɪˈɔːr.ə.taɪz/`): kết thúc bằng âm hữu thanh **`/z/`** (tương tự *organize, realize*)."
+          ]
+        },
+        {
+          "title": "Chặn âm `/t/` (Stop T) trong `countdown` (`/ˈkaʊntˌdaʊn/`)",
+          "points": [
+            "Vì `/t/` đứng ngay trước `/d/`, người bản xứ đặt lưỡi chặn hơi ở `/t/` (không bật gió mạnh) rồi nhả luôn sang `/d/` của `down`, nghe cực kỳ gọn và tự nhiên."
+          ]
+        },
+        {
+          "title": "Đuôi `-tious` đọc là `/ʃəs/` & Âm đầu schwa `/ə/`",
+          "points": [
+            "**ambitious** (`/æmˈbɪʃ.əs/`): `-tious` luôn đọc **`/ʃəs/`** (giống *cautious, nutritious*).",
+            "**achievable** (`/əˈtʃiː.və.bəl/`): lướt nhẹ âm đầu `/ə/`, bật mạnh `/tʃiː/` và giữ âm `/v/` rõ."
+          ]
+        },
+        {
+          "title": "Rút gọn `to` thành `/tə/` trong giao tiếp tự nhiên",
+          "points": [
+            "Khi nói **stick to** và **look forward to**, từ `to` hiếm khi đọc nặng thành `/tuː/` mà luôn rút gọn nhẹ thành **`/tə/`**: *stick-tuh a plan*, *looking forward-tuh seeing you*."
+          ]
+        }
+      ]
+    },
     {
       "id": "lesson_014_career_performance_review",
       "num": 14,
