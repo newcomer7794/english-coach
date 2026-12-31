@@ -1,8 +1,195 @@
 {
-  "updatedAt": "2026-12-31 11:11",
-  "totalLessons": 16,
-  "totalWords": 160,
+  "updatedAt": "2026-12-31 18:27",
+  "totalLessons": 17,
+  "totalWords": 170,
   "lessons": [
+    {
+      "id": "lesson_017_shopping_gifts_quality",
+      "num": 17,
+      "date": "2026-12-31 14:00",
+      "badge": "Lesson 017 • B1–B2 Shopping & Gifts",
+      "title": "Picking Out a Thoughtful Gift & Comparing Quality",
+      "subtitle": "Chọn mua quà tặng ý nghĩa & So sánh chất lượng sản phẩm",
+      "audio": null,
+      "dialogue": [
+        {
+          "speaker": "Lam",
+          "en": "Thanks for helping me pick out a birthday gift for my brother! I want something practical and thoughtful.",
+          "vi": "Cảm ơn Linh đã giúp mình chọn quà sinh nhật cho em trai nhé! Mình muốn món gì đó thiết thực và tinh tế.",
+          "tip": "pick out → 'pi-kout' • thoughtful"
+        },
+        {
+          "speaker": "Linh",
+          "en": "What about this leather backpack? It has a sleek, minimalist design, and the stitching looks super durable.",
+          "vi": "Chiếc ba lô da này thì sao? Thiết kế bóng bẩy, tối giản, mà đường may nhìn cực kỳ bền bỉ nữa.",
+          "tip": "sleek • minimalist • durable"
+        },
+        {
+          "speaker": "Lam",
+          "en": "Oh, that's really eye-catching! Let me check the price tag—whoa, it's 30 percent off today. That's a total bargain!",
+          "vi": "Ồ, nhìn bắt mắt thật đấy! Để mình xem tem giá — chà, hôm nay giảm 30% luôn. Quá hời luôn ấy!",
+          "tip": "eye-catching • bargain: BAR-gin"
+        },
+        {
+          "speaker": "Linh",
+          "en": "Even at full price, investing in good quality is always worthwhile because he'll use it every day for years.",
+          "vi": "Kể cả giá gốc, đầu tư vào đồ chất lượng tốt vẫn luôn đáng giá vì cậu ấy sẽ dùng mỗi ngày trong nhiều năm mà.",
+          "tip": "worthwhile: wurth-WYL"
+        },
+        {
+          "speaker": "Lam",
+          "en": "True! Let's ask the cashier if they can gift-wrap it nicely and include a gift receipt.",
+          "vi": "Chuẩn rồi! Để mình hỏi thu ngân xem họ có gói quà đẹp giúp và kèm hóa đơn quà tặng không.",
+          "tip": "gift-wrap (câm w) • receipt (câm p)"
+        },
+        {
+          "speaker": "Linh",
+          "en": "Good thinking—that way he can easily exchange the color if he prefers black over navy blue.",
+          "vi": "Nghĩ chu đáo đấy — như vậy em cậu có thể dễ dàng đổi màu nếu thích màu đen hơn màu xanh đậm.",
+          "tip": "exchange: iks-CHAYNJ"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "thoughtful",
+          "pos": "adj",
+          "ipaUS": "/ˈθɑːt.fəl/",
+          "ipaUK": "/ˈθɔːt.fəl/",
+          "stress": "THAAT-fuhl",
+          "meaning": "Chu đáo, tinh tế",
+          "tip": "Âm vô thanh /θ/ ở đầu, cụm gh câm hoàn toàn.",
+          "exEn": "Writing a handwritten note is such a thoughtful gesture.",
+          "exVi": "Viết một tấm thiệp tay là một cử chỉ thật tinh tế và chu đáo."
+        },
+        {
+          "word": "durable",
+          "pos": "adj",
+          "ipaUS": "/ˈdʊr.ə.bəl/",
+          "ipaUK": "/ˈdʒʊə.rə.bəl/",
+          "stress": "DOOR-uh-buhl (US) / JOO-ruh-buhl (UK)",
+          "meaning": "Bền bỉ, lâu hỏng",
+          "tip": "Mỹ đọc /d/, Anh đọc /dʒ/; nhấn âm 1.",
+          "exEn": "Stainless steel bottles are much more durable than plastic ones.",
+          "exVi": "Bình inox bền bỉ hơn nhiều so với bình nhựa."
+        },
+        {
+          "word": "sleek",
+          "pos": "adj",
+          "ipaUS": "/sliːk/",
+          "ipaUK": "/sliːk/",
+          "stress": "SLEEK",
+          "meaning": "Bóng bẩy, tinh gọn hiện đại",
+          "tip": "Nguyên âm dài /iː/, bật rõ âm /k/ cuối.",
+          "exEn": "The new smartphone has a sleek aluminum body that feels great in the hand.",
+          "exVi": "Chiếc điện thoại mới có thân nhôm tinh gọn cầm rất thích tay."
+        },
+        {
+          "word": "minimalist",
+          "pos": "adj/n",
+          "ipaUS": "/ˈmɪn.ə.məl.ɪst/",
+          "ipaUK": "/ˈmɪn.ɪ.məl.ɪst/",
+          "stress": "MIN-uh-muhl-ist",
+          "meaning": "Tối giản / người theo lối sống tối giản",
+          "tip": "Nhấn âm 1, giữ rõ cụm cuối /st/.",
+          "exEn": "I love a clean, minimalist desk setup with zero cable clutter.",
+          "exVi": "Tôi rất thích bàn làm việc gọn gàng, tối giản không có dây cáp bừa bộn."
+        },
+        {
+          "word": "bargain",
+          "pos": "n/v",
+          "ipaUS": "/ˈbɑːr.ɡɪn/",
+          "ipaUK": "/ˈbɑː.ɡɪn/",
+          "stress": "BAR-gin",
+          "meaning": "Món hời / mặc cả",
+          "tip": "Đuôi -ain đọc gọn là /ɪn/, KHÔNG đọc ba-gên!",
+          "exEn": "Getting round-trip tickets for under 300 dollars was a real bargain.",
+          "exVi": "Mua được vé khứ hồi dưới 300 đô thực sự là một món hời."
+        },
+        {
+          "word": "worthwhile",
+          "pos": "adj",
+          "ipaUS": "/ˌwɝːθˈwaɪl/",
+          "ipaUK": "/ˌwɜːθˈwaɪl/",
+          "stress": "wurth-WYL",
+          "meaning": "Đáng giá, xứng đáng",
+          "tip": "Nhấn âm 2, bật /θ/ ở giữa, câm h trong while.",
+          "exEn": "Spending twenty minutes a day on pronunciation is definitely worthwhile.",
+          "exVi": "Dành 20 phút mỗi ngày luyện phát âm chắc chắn rất xứng đáng."
+        },
+        {
+          "word": "gift-wrap",
+          "pos": "v",
+          "ipaUS": "/ˈɡɪftˌræp/",
+          "ipaUK": "/ˈɡɪftˌræp/",
+          "stress": "GIFT-rap",
+          "meaning": "Gói quà",
+          "tip": "Nhấn GIFT, chữ w trong wrap câm hoàn toàn.",
+          "exEn": "Most bookstores will gift-wrap your purchase for free if you ask.",
+          "exVi": "Hầu hết hiệu sách sẽ gói quà miễn phí nếu bạn yêu cầu."
+        },
+        {
+          "word": "exchange",
+          "pos": "v/n",
+          "ipaUS": "/ɪksˈtʃeɪndʒ/",
+          "ipaUK": "/ɪksˈtʃeɪndʒ/",
+          "stress": "iks-CHAYNJ",
+          "meaning": "Đổi (hàng, size, ngoại tệ)",
+          "tip": "Nhấn âm 2, đối lập đầu /tʃ/ vô thanh và đuôi /dʒ/ hữu thanh.",
+          "exEn": "Could I exchange this jacket for a medium size, please?",
+          "exVi": "Cho tôi đổi chiếc áo khoác này sang cỡ M được không ạ?"
+        },
+        {
+          "word": "pick out",
+          "pos": "phr. v",
+          "ipaUS": "/ˈpɪk ˌaʊt/",
+          "ipaUK": "/ˈpɪk ˌaʊt/",
+          "stress": "pi-KOUT",
+          "meaning": "Chọn lựa ra",
+          "tip": "Nối /k/ sang /aʊ/ thành /pɪ.kaʊt/.",
+          "exEn": "It took us an hour to pick out the right paint color for the living room.",
+          "exVi": "Chúng tôi mất cả tiếng để chọn ra màu sơn phù hợp cho phòng khách."
+        },
+        {
+          "word": "eye-catching",
+          "pos": "adj",
+          "ipaUS": "/ˈaɪˌkætʃ.ɪŋ/",
+          "ipaUK": "/ˈaɪˌkætʃ.ɪŋ/",
+          "stress": "EYE-kach-ing",
+          "meaning": "Bắt mắt, thu hút ánh nhìn",
+          "tip": "Nhấn EYE, mở rộng miệng âm /æ/ ở catch.",
+          "exEn": "The designer created an eye-catching poster for the product launch.",
+          "exVi": "Nhà thiết kế đã tạo ra một tấm áp phích rất bắt mắt cho buổi ra mắt sản phẩm."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Bẫy chính tả kinh điển ở `bargain` (`/ˈbɑːr.ɡɪn/`)",
+          "points": [
+            "Đuôi `-ain` không nhấn trọng âm trong tiếng Anh **không đọc là `/eɪn/`** mà rút gọn thành **`/ɪn/`** hoặc **`/ən/`** (*BAR-gin*). Quy tắc này giống hệt *mountain* (`/ˈmaʊn.tən/`), *captain* (`/ˈkæp.tɪn/`), *certain* (`/ˈsɝː.tən/`)."
+          ]
+        },
+        {
+          "title": "Khác biệt Mỹ – Anh rõ rệt ở `durable`",
+          "points": [
+            "**US English:** **`/ˈdʊr.ə.bəl/`** (*DOOR-uh-buhl*, bắt đầu bằng `/d/`).",
+            "**UK English:** **`/ˈdʒʊə.rə.bəl/`** (*JOO-ruh-buhl*, có âm `/dʒ/` mềm)."
+          ]
+        },
+        {
+          "title": "Đối lập `/tʃ/` vô thanh vs `/dʒ/` hữu thanh ngay trong 1 từ (`exchange`)",
+          "points": [
+            "Trong **exchange** (`/ɪksˈtʃeɪndʒ/`), âm tiết nhấn bắt đầu bằng bật hơi vô thanh **`/tʃ/`** và kết thúc bằng âm rung cổ họng **`/dʒ/`** — đừng đọc đuôi thành `/tʃ/` hoặc bỏ mất âm cuối!"
+          ]
+        },
+        {
+          "title": "Luyện âm vô thanh `/θ/` & Âm câm (`thoughtful`, `worthwhile`, `gift-wrap`)",
+          "points": [
+            "Cả **thoughtful** (`/ˈθɑːt.fəl/`) và **worthwhile** (`/ˌwɝːθˈwaɪl/`) đều có âm **`/θ/`** (đầu lưỡi giữa hai răng, thổi hơi nhẹ).",
+            "Nhớ câm **`gh`** trong *thoughtful* và câm **`w`** trong *gift-wrap*."
+          ]
+        }
+      ]
+    },
     {
       "id": "lesson_016_online_meetings_glitches",
       "num": 16,
