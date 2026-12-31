@@ -1,8 +1,186 @@
 {
-  "updatedAt": "2026-12-31 18:30",
-  "totalLessons": 18,
-  "totalWords": 180,
+  "updatedAt": "2026-12-31 20:02",
+  "totalLessons": 19,
+  "totalWords": 190,
   "lessons": [
+    {
+      "id": "lesson_019_focus_productivity",
+      "num": 19,
+      "date": "2026-12-31 20:00",
+      "badge": "Lesson 019 • B2–C1 Productivity & Learning Skills",
+      "title": "Building Deep Focus & Beating Digital Distractions",
+      "subtitle": "Rèn luyện sự tập trung sâu & Tránh xao nhãng từ thiết bị số",
+      "audio": null,
+      "dialogue": [
+        {
+          "speaker": "Duc",
+          "en": "How do you manage to get through so much reading every week? Whenever I sit down to study, I tend to procrastinate or zone out after ten minutes.",
+          "vi": "Làm sao cậu hoàn thành hết chừng ấy tài liệu đọc mỗi tuần hay vậy? Cứ hễ mình ngồi xuống học là lại hay trì hoãn hoặc thẫn thờ mất tập trung sau mười phút.",
+          "tip": "get through • procrastinate • zone out"
+        },
+        {
+          "speaker": "Nina",
+          "en": "Honestly, it's less about strict discipline and more about removing distractions. First, I silence every phone notification and leave my phone in another room.",
+          "vi": "Thật ra không hẳn là do kỷ luật thép đâu, mà chủ yếu là loại bỏ yếu tố gây xao nhãng. Đầu tiên, mình tắt sạch mọi thông báo điện thoại rồi để máy sang phòng khác.",
+          "tip": "discipline: DIS-uh-plin • distractions • notification"
+        },
+        {
+          "speaker": "Duc",
+          "en": "That makes sense. I used to try to multitask—answering chats while studying—and I realized I wasn't being productive at all.",
+          "vi": "Nghe có lý đấy. Trước mình hay cố làm nhiều việc cùng lúc — vừa trả lời tin nhắn vừa học — rồi nhận ra mình chẳng năng suất chút nào.",
+          "tip": "multitask • productive"
+        },
+        {
+          "speaker": "Nina",
+          "en": "Exactly! Try to set aside just one focused 45-minute block every morning. Once you finish the first session, you build real momentum for the rest of the day.",
+          "vi": "Chính xác! Cậu cứ thử dành riêng một khung 45 phút tập trung mỗi sáng thôi. Một khi xong phiên đầu tiên, cậu sẽ tạo được đà tiến triển rất tốt cho cả ngày còn lại.",
+          "tip": "set aside → 'se-duh-SYD' • momentum"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "distraction",
+          "pos": "n",
+          "ipaUS": "/dɪˈstræk.ʃən/",
+          "ipaUK": "/dɪˈstræk.ʃən/",
+          "stress": "di-STRAK-shuhn",
+          "meaning": "Yếu tố gây xao nhãng",
+          "tip": "Nhấn âm 2, cụm /str/ liền hơi + đuôi /ʃən/.",
+          "exEn": "Open-plan offices can be full of noisy distractions.",
+          "exVi": "Văn phòng không gian mở có thể đầy những yếu tố ồn ào gây xao nhãng."
+        },
+        {
+          "word": "procrastinate",
+          "pos": "v",
+          "ipaUS": "/proʊˈkræs.tə.neɪt/",
+          "ipaUK": "/prəʊˈkræs.tɪ.neɪt/",
+          "stress": "proh-KRAS-tuh-nayt",
+          "meaning": "Trì hoãn, lần lữa",
+          "tip": "Nhấn âm 2, đuôi động từ -ate đọc rõ /neɪt/.",
+          "exEn": "I always procrastinate when a task feels too vague or overwhelming.",
+          "exVi": "Tôi luôn hay trì hoãn khi một công việc có vẻ quá mơ hồ hoặc quá tải."
+        },
+        {
+          "word": "multitask",
+          "pos": "v",
+          "ipaUS": "/ˌmʌl.t̬iˈtæsk/",
+          "ipaUK": "/ˌmʌl.tiˈtɑːsk/",
+          "stress": "mul-ti-TASK",
+          "meaning": "Làm nhiều việc cùng lúc (đa nhiệm)",
+          "tip": "Mỹ đọc /tæsk/, Anh đọc /tɑːsk/; giữ cụm /sk/ cuối.",
+          "exEn": "Studies show that trying to multitask actually slows down deep thinking.",
+          "exVi": "Các nghiên cứu cho thấy cố làm đa nhiệm thực ra làm chậm quá trình tư duy sâu."
+        },
+        {
+          "word": "productive",
+          "pos": "adj",
+          "ipaUS": "/prəˈdʌk.tɪv/",
+          "ipaUK": "/prəˈdʌk.tɪv/",
+          "stress": "pruh-DUK-tiv",
+          "meaning": "Năng suất, hiệu quả",
+          "tip": "Nhấn âm 2, âm đầu schwa nhẹ, bật rõ /v/ cuối.",
+          "exEn": "I'm usually most productive between 8 a.m. and 11 a.m.",
+          "exVi": "Tôi thường làm việc năng suất nhất trong khoảng từ 8 giờ đến 11 giờ sáng."
+        },
+        {
+          "word": "momentum",
+          "pos": "n",
+          "ipaUS": "/məˈmen.t̬əm/",
+          "ipaUK": "/məˈmen.təm/",
+          "stress": "muh-MEN-tuhm",
+          "meaning": "Đà tiến triển, động lực duy trì",
+          "tip": "Nhấn âm 2, âm đầu schwa nhẹ /mə/.",
+          "exEn": "Small daily wins help you keep up your momentum when learning a language.",
+          "exVi": "Những thành quả nhỏ hằng ngày giúp bạn giữ vững đà tiến bộ khi học ngoại ngữ."
+        },
+        {
+          "word": "discipline",
+          "pos": "n",
+          "ipaUS": "/ˈdɪs.ə.plɪn/",
+          "ipaUK": "/ˈdɪs.ə.plɪn/",
+          "stress": "DIS-uh-plin",
+          "meaning": "Tính kỷ luật",
+          "tip": "Chữ c câm sau s, đuôi -line đọc ngắn /plɪn/ (KHÔNG đọc plai!).",
+          "exEn": "Consistency builds discipline far better than sudden bursts of motivation.",
+          "exVi": "Sự đều đặn xây dựng tính kỷ luật tốt hơn nhiều so với cảm hứng nhất thời."
+        },
+        {
+          "word": "notification",
+          "pos": "n",
+          "ipaUS": "/ˌnoʊ.t̬ə.fəˈkeɪ.ʃən/",
+          "ipaUK": "/ˌnəʊ.tɪ.fɪˈkeɪ.ʃən/",
+          "stress": "noh-tuh-fuh-KAY-shuhn",
+          "meaning": "Thông báo (điện thoại / ứng dụng)",
+          "tip": "Nhấn âm 4 ngay trước đuôi -tion.",
+          "exEn": "Turn on Do Not Disturb mode to mute non-urgent notifications.",
+          "exVi": "Hãy bật chế độ Không làm phiền để tắt các thông báo không khẩn cấp."
+        },
+        {
+          "word": "set aside",
+          "pos": "phr. v",
+          "ipaUS": "/ˌset əˈsaɪd/",
+          "ipaUK": "/ˌset əˈsaɪd/",
+          "stress": "se-duh-SYD (US)",
+          "meaning": "Dành riêng ra (thời gian / tiền bạc)",
+          "tip": "Giọng Mỹ nối Flap T thành /se.t̬əˈsaɪd/, nhấn SIDE.",
+          "exEn": "Try to set aside fifteen minutes every evening to review your flashcards.",
+          "exVi": "Hãy thử dành riêng 15 phút mỗi tối để ôn thẻ từ vựng của bạn."
+        },
+        {
+          "word": "zone out",
+          "pos": "phr. v",
+          "ipaUS": "/ˌzoʊn ˈaʊt/",
+          "ipaUK": "/ˌzəʊn ˈaʊt/",
+          "stress": "zoh-NOUT",
+          "meaning": "Mất tập trung, thẫn thờ trôi suy nghĩ",
+          "tip": "Nối /n/ sang /aʊ/ thành /zoʊˈnaʊt/, giữ âm /z/ đầu.",
+          "exEn": "Sorry, I totally zoned out during that long slide—what did he just say?",
+          "exVi": "Xin lỗi, mình hoàn toàn mất tập trung đoạn slide dài đó — anh ấy vừa nói gì thế?"
+        },
+        {
+          "word": "get through",
+          "pos": "phr. v",
+          "ipaUS": "/ɡet θruː/",
+          "ipaUK": "/ɡet θruː/",
+          "stress": "get THROO",
+          "meaning": "Hoàn thành xong / vượt qua",
+          "tip": "Chặn hơi /t/ trước /θr/ (Stop T), cụm gh câm hoàn toàn.",
+          "exEn": "Once I get through these emails, I'll start working on the presentation.",
+          "exVi": "Ngay khi xử lý xong đống email này, tôi sẽ bắt tay làm bài thuyết trình."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Bẫy chính tả kép ở `discipline` (`/ˈdɪs.ə.plɪn/`)",
+          "points": [
+            "Bẫy 1: chữ **`c`** sau `s` **câm hoàn toàn** (giống *scenic* ở bài 018).",
+            "Bẫy 2: đuôi `-line` KHÔNG đọc là `/laɪn/` (như *online*) mà rút gọn thành **`/lɪn/`** → ***DIS**-uh-plin*."
+          ]
+        },
+        {
+          "title": "Âm đầu schwa lướt nhẹ ở `productive` & `momentum`",
+          "points": [
+            "**productive** (`/prəˈdʌk.tɪv/`): không đọc nặng *prô-đắc-típ*, hãy lướt nhẹ `/prə/` rồi nhấn mạnh **DUK** và bật rõ `/v/` cuối.",
+            "**momentum** (`/məˈmen.t̬əm/`): lướt nhẹ `/mə/` đầu, nhấn rõ âm 2 **MEN**."
+          ]
+        },
+        {
+          "title": "Khác biệt US vs UK ở `multitask`",
+          "points": [
+            "Giọng Mỹ: **`/ˌmʌl.t̬iˈtæsk/`** (`/æ/`, giống *forecast* bài 012).",
+            "Giọng Anh: **`/ˌmʌl.tiˈtɑːsk/`** (`/ɑː/`)."
+          ]
+        },
+        {
+          "title": "Nối âm & Chặn âm mượt mà (`set aside`, `zone out`, `get through`)",
+          "points": [
+            "`set aside` → **`/se.t̬əˈsaɪd/`** (*se-duh-SYD*).",
+            "`zone out` → **`/zoʊˈnaʊt/`** (*zoh-nout*).",
+            "`get through` → chặn nhẹ hơi `/t/` rồi bật ngay `/θr/` của `through`."
+          ]
+        }
+      ]
+    },
     {
       "id": "lesson_018_weekend_hiking_nature",
       "num": 18,
