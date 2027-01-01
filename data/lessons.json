@@ -1,8 +1,196 @@
 {
-  "updatedAt": "2027-01-01 15:03",
-  "totalLessons": 22,
-  "totalWords": 220,
+  "updatedAt": "2027-01-01 21:23",
+  "totalLessons": 23,
+  "totalWords": 230,
   "lessons": [
+    {
+      "id": "lesson_023_personal_finance_investing",
+      "num": 23,
+      "date": "2027-01-01 17:00",
+      "badge": "Lesson 023 • B2–C1 Personal Finance & Investing",
+      "title": "Talking About Savings, Interest Rates & Smart Investing",
+      "subtitle": "Tiết kiệm, lãi suất & Đầu tư dài hạn thông minh",
+      "audio": null,
+      "dialogue": [
+        {
+          "speaker": "Long",
+          "en": "I noticed our bank just lowered the savings interest rate again. With inflation rising, cash sitting in a checking account loses value fast.",
+          "vi": "Mình để ý ngân hàng mình lại vừa hạ lãi suất tiết kiệm rồi. Lạm phát tăng thế này thì tiền mặt để yên trong tài khoản thanh toán mất giá nhanh lắm.",
+          "tip": "interest rate: IN-trist rayt • inflation"
+        },
+        {
+          "speaker": "Chloe",
+          "en": "Totally! That's why I started building a simple investment portfolio instead of leaving everything in cash.",
+          "vi": "Chuẩn luôn! Đó là lý do mình bắt đầu xây dựng một danh mục đầu tư đơn giản thay vì giữ toàn bộ bằng tiền mặt.",
+          "tip": "portfolio: port-FOH-lee-oh"
+        },
+        {
+          "speaker": "Long",
+          "en": "Isn't the stock market pretty volatile right now, though? I'm nervous about buying at the wrong time.",
+          "vi": "Nhưng thị trường chứng khoán lúc này không phải khá biến động sao? Mình hơi lo chuyện mua nhầm thời điểm.",
+          "tip": "volatile: US VAA-luh-duhl | UK VOL-uh-tyl"
+        },
+        {
+          "speaker": "Chloe",
+          "en": "It definitely swings short-term, so the key is to diversify across different assets—like index funds, bonds, and a few solid dividend stocks.",
+          "vi": "Ngắn hạn thì chắc chắn có lên xuống, nên mấu chốt là đa dạng hóa qua nhiều loại tài sản khác nhau — như quỹ chỉ số, trái phiếu và vài cổ phiếu trả cổ tức ổn định.",
+          "tip": "diversify • assets • dividend"
+        },
+        {
+          "speaker": "Long",
+          "en": "That makes sense. And if you reinvest those returns, they compound over time, right?",
+          "vi": "Nghe hợp lý đấy. Và nếu tái đầu tư khoản sinh lời đó, chúng sẽ tích lũy lãi kép theo thời gian đúng không?",
+          "tip": "compound (v): kuhm-POUND"
+        },
+        {
+          "speaker": "Chloe",
+          "en": "Exactly! As long as you don't dip into your investments for impulse spending, staying patient really pays off in the long run.",
+          "vi": "Chính xác! Miễn là cậu không rút bớt tiền đầu tư ra để chi tiêu bốc đồng, thì sự kiên nhẫn chắc chắn sẽ mang lại trái ngọt về lâu dài.",
+          "tip": "dip into → 'di-PIN-too' • in the long run"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "inflation",
+          "pos": "n",
+          "ipaUS": "/ɪnˈfleɪ.ʃən/",
+          "ipaUK": "/ɪnˈfleɪ.ʃən/",
+          "stress": "in-FLAY-shuhn",
+          "meaning": "Lạm phát",
+          "tip": "Nhấn âm 2 ngay trước đuôi -tion (/ʃən/).",
+          "exEn": "Rising inflation has pushed up grocery and housing costs this year.",
+          "exVi": "Lạm phát gia tăng đã đẩy chi phí thực phẩm và nhà ở lên cao trong năm nay."
+        },
+        {
+          "word": "interest rate",
+          "pos": "n",
+          "ipaUS": "/ˈɪn.trɪst reɪt/",
+          "ipaUK": "/ˈɪn.trest reɪt/",
+          "stress": "IN-trist rayt",
+          "meaning": "Lãi suất",
+          "tip": "Chỉ đọc 2 âm tiết gọn ở interest (nuốt nhẹ chữ e giữa).",
+          "exEn": "Locking in a fixed interest rate protects you if borrowing costs climb.",
+          "exVi": "Chốt mức lãi suất cố định giúp bạn an tâm nếu chi phí vay tăng lên."
+        },
+        {
+          "word": "portfolio",
+          "pos": "n",
+          "ipaUS": "/ˌpɔːrtˈfoʊ.li.oʊ/",
+          "ipaUK": "/ˌpɔːtˈfəʊ.li.əʊ/",
+          "stress": "port-FOH-lee-oh",
+          "meaning": "Danh mục đầu tư (hoặc hồ sơ năng lực)",
+          "tip": "Nhấn âm 2 FOH, giữ tròn môi hai nguyên âm o.",
+          "exEn": "She reviews her investment portfolio once every quarter.",
+          "exVi": "Cô ấy rà soát lại danh mục đầu tư của mình mỗi quý một lần."
+        },
+        {
+          "word": "diversify",
+          "pos": "v",
+          "ipaUS": "/dɪˈvɝː.sə.faɪ/",
+          "ipaUK": "/daɪˈvɜː.sɪ.faɪ/",
+          "stress": "di-VUR-suh-fy (US)",
+          "meaning": "Đa dạng hóa",
+          "tip": "Mỹ thường đọc âm đầu /dɪ/, Anh đọc /daɪ/; nhấn âm 2 VUR.",
+          "exEn": "Financial advisors always recommend that you diversify to lower risk.",
+          "exVi": "Các cố vấn tài chính luôn khuyên bạn đa dạng hóa để giảm rủi ro."
+        },
+        {
+          "word": "volatile",
+          "pos": "adj",
+          "ipaUS": "/ˈvɑː.lə.t̬əl/",
+          "ipaUK": "/ˈvɒl.ə.taɪl/",
+          "stress": "VAA-luh-duhl (US)",
+          "meaning": "Biến động mạnh, thất thường",
+          "tip": "US rút đuôi -ile thành /t̬əl/; UK đọc rõ /taɪl/.",
+          "exEn": "Tech startups can be exciting, but their shares are often highly volatile.",
+          "exVi": "Các công ty khởi nghiệp công nghệ rất thú vị nhưng cổ phiếu thường biến động mạnh."
+        },
+        {
+          "word": "compound",
+          "pos": "adj/v",
+          "ipaUS": "(adj) /ˈkɑːm.paʊnd/ • (v) /kəmˈpaʊnd/",
+          "ipaUK": "(adj) /ˈkɒm.paʊnd/ • (v) /kəmˈpaʊnd/",
+          "stress": "COM-pound (adj) / kuhm-POUND (v)",
+          "meaning": "Lãi kép / tích lũy kép",
+          "tip": "Đổi trọng âm: tính từ nhấn âm 1, động từ nhấn âm 2.",
+          "exEn": "Starting early gives compound interest decades to work in your favor.",
+          "exVi": "Bắt đầu sớm giúp lãi kép có hàng chục năm phát huy sức mạnh cho bạn."
+        },
+        {
+          "word": "dividend",
+          "pos": "n",
+          "ipaUS": "/ˈdɪv.ə.dend/",
+          "ipaUK": "/ˈdɪv.ɪ.dend/",
+          "stress": "DIV-uh-dend",
+          "meaning": "Cổ tức",
+          "tip": "Nhấn âm 1 DIV, bật rõ /v/ và giữ cụm /nd/ cuối.",
+          "exEn": "Many retirees rely on quarterly dividends for steady passive income.",
+          "exVi": "Nhiều người nghỉ hưu dựa vào cổ tức hằng quý để có thu nhập thụ động ổn định."
+        },
+        {
+          "word": "asset",
+          "pos": "n",
+          "ipaUS": "/ˈæs.et/",
+          "ipaUK": "/ˈæs.et/",
+          "stress": "AS-et",
+          "meaning": "Tài sản (hoặc điểm mạnh quý giá)",
+          "tip": "Nhấn âm 1, nguyên âm mở /æ/ + âm gió vô thanh /s/ (không đọc /z/).",
+          "exEn": "Speaking fluent English is a huge career asset in international engineering teams.",
+          "exVi": "Nói tiếng Anh trôi chảy là một tài sản sự nghiệp to lớn trong các đội ngũ kỹ thuật quốc tế."
+        },
+        {
+          "word": "dip into",
+          "pos": "phr. v",
+          "ipaUS": "/dɪp ˈɪn.tuː/",
+          "ipaUK": "/dɪp ˈɪn.tuː/",
+          "stress": "di-PIN-too",
+          "meaning": "Rút bớt ra dùng (từ quỹ tiết kiệm)",
+          "tip": "Nối /p/ sang /ɪ/ thành /dɪˈpɪn.tuː/, nhấn IN.",
+          "exEn": "I had to dip into my savings to cover an unexpected car repair.",
+          "exVi": "Tôi buộc phải rút bớt tiền tiết kiệm để chi trả khoản sửa xe bất ngờ."
+        },
+        {
+          "word": "in the long run",
+          "pos": "phrase",
+          "ipaUS": "/ɪn ðə ˈlɑːŋ rʌn/",
+          "ipaUK": "/ɪn ðə ˈlɒŋ rʌn/",
+          "stress": "in thuh LONG RUN",
+          "meaning": "Về lâu dài, xét dài hạn",
+          "tip": "Nhấn LONG và RUN; giữ âm mũi /ŋ/ ở long (không bật /ɡ/).",
+          "exEn": "Buying quality tools costs more upfront, but saves money in the long run.",
+          "exVi": "Mua dụng cụ chất lượng tốn nhiều hơn lúc đầu, nhưng lại tiết kiệm tiền về lâu dài."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Khác biệt Mỹ – Anh rõ rệt ở `volatile` & `diversify`",
+          "points": [
+            "**volatile:** Giọng Mỹ rút đuôi `-ile` thành schwa + Flap T → **`/ˈvɑː.lə.t̬əl/`** (*VAA-luh-duhl*, giống *mobile, fragile, agile* trong tiếng Anh Mỹ!). Giọng Anh giữ nguyên **`/taɪl/`** → **`/ˈvɒl.ə.taɪl/`**.",
+            "**diversify:** Giọng Mỹ thường bắt đầu nhẹ **`/dɪˈvɝː.sə.faɪ/`**, giọng Anh bắt đầu **`/daɪˈvɜː.sɪ.faɪ/`**."
+          ]
+        },
+        {
+          "title": "Rút gọn âm giữa tự nhiên ở `interest rate` (`/ˈɪn.trɪst reɪt/`)",
+          "points": [
+            "Người bản xứ hầu như không đọc `interest` thành 3 âm tiết (*in-tơ-rét*) mà nuốt nhẹ chữ `e` giữa thành **2 âm tiết gọn: `IN-trist`** (tương tự *different* `/ˈdɪf.rənt/`, *chocolate* `/ˈtʃɑːk.lət/`)."
+          ]
+        },
+        {
+          "title": "Đổi trọng âm theo từ loại ở `compound`",
+          "points": [
+            "**Tính từ / Danh từ:** nhấn âm 1 — **`/ˈkɑːm.paʊnd/`** (*COM-pound interest* = lãi kép).",
+            "**Động từ:** nhấn âm 2, âm đầu rút thành schwa — **`/kəmˈpaʊnd/`** (*gains com-**POUND** over time*)."
+          ]
+        },
+        {
+          "title": "Nối âm & Nhịp nhấn tự nhiên (`dip into`, `in the long run`)",
+          "points": [
+            "`dip into` → **`/dɪˈpɪn.tuː/`** (*di-PIN-too*).",
+            "`in the long run` → lướt nhẹ `in the` (`/ɪn ðə/`), nhấn đều vào **LONG** và **RUN** với âm mũi `/ŋ/` rõ (không bật `/ɡ/` ở cuối *long*)."
+          ]
+        }
+      ]
+    },
     {
       "id": "lesson_022_cybersecurity_phishing",
       "num": 22,
