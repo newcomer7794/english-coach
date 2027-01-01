@@ -1,8 +1,196 @@
 {
-  "updatedAt": "2027-01-01 11:07",
-  "totalLessons": 21,
-  "totalWords": 210,
+  "updatedAt": "2027-01-01 15:03",
+  "totalLessons": 22,
+  "totalWords": 220,
   "lessons": [
+    {
+      "id": "lesson_022_cybersecurity_phishing",
+      "num": 22,
+      "date": "2027-01-01 14:00",
+      "badge": "Lesson 022 • B1–C1 Tech & Digital Safety",
+      "title": "Spotting Phishing Scams & Securing Online Accounts",
+      "subtitle": "Nhận diện tin nhắn lừa đảo & Bảo vệ tài khoản trực tuyến",
+      "audio": null,
+      "dialogue": [
+        {
+          "speaker": "Khanh",
+          "en": "Wait, don't click that link! That text saying your parcel is on hold looks super suspicious.",
+          "vi": "Khoan đã, đừng bấm vào link đó! Tin nhắn báo kiện hàng của cậu bị giữ lại kia trông cực kỳ đáng ngờ đấy.",
+          "tip": "suspicious: suh-SPISH-uhs"
+        },
+        {
+          "speaker": "Rachel",
+          "en": "Really? The sender address looked official—how can you tell it's a scam?",
+          "vi": "Thật á? Địa chỉ người gửi trông chính chủ lắm mà — làm sao cậu nhận ra đó là lừa đảo hay vậy?",
+          "tip": "scam: /skæm/"
+        },
+        {
+          "speaker": "Khanh",
+          "en": "Look closely at the misspelled domain name. It's a classic phishing trap trying to steal your login credentials.",
+          "vi": "Nhìn kỹ tên miền bị viết sai chính tả kìa. Đó là bẫy lừa đảo giả mạo kinh điển nhằm đánh cắp thông tin đăng nhập của cậu đấy.",
+          "tip": "phishing • credentials"
+        },
+        {
+          "speaker": "Rachel",
+          "en": "Ugh, good catch! I almost fell for it because I actually ordered something yesterday.",
+          "vi": "Trời ơi, may mà cậu tinh mắt! Mình suýt chút nữa thì mắc bẫy vì hôm qua mình có đặt mua hàng thật.",
+          "tip": "fell for it → 'fel-fer-it'"
+        },
+        {
+          "speaker": "Khanh",
+          "en": "It happens to everyone—that's why it pays to be cautious. Also, remember that big retailer data breach last month? If you reused that password, your account could be compromised.",
+          "vi": "Ai cũng dễ dính lắm — nên cẩn tắc vô áy náy vẫn hơn. Với lại cậu còn nhớ vụ rò rỉ dữ liệu lớn của chuỗi bán lẻ tháng trước không? Nếu cậu dùng lại mật khẩu đó thì tài khoản có thể đã bị xâm nhập rồi.",
+          "tip": "cautious • breach • compromised"
+        },
+        {
+          "speaker": "Rachel",
+          "en": "Fair point! Let me lock down my accounts with two-factor authentication right now and switch to a password manager that encrypts everything automatically.",
+          "vi": "Có lý lắm! Để mình siết chặt bảo mật các tài khoản bằng xác thực hai lớp ngay bây giờ và chuyển sang trình quản lý mật khẩu tự động mã hóa mọi thứ luôn.",
+          "tip": "lock down • encrypts"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "suspicious",
+          "pos": "adj",
+          "ipaUS": "/səˈspɪʃ.əs/",
+          "ipaUK": "/səˈspɪʃ.əs/",
+          "stress": "suh-SPISH-uhs",
+          "meaning": "Đáng ngờ, khả nghi",
+          "tip": "Nhấn âm 2, âm đầu schwa nhẹ /sə/, đuôi -cious đọc /ʃəs/.",
+          "exEn": "Report any suspicious login alerts to IT support right away.",
+          "exVi": "Hãy báo ngay cho bộ phận hỗ trợ CNTT nếu có bất kỳ cảnh báo đăng nhập đáng ngờ nào."
+        },
+        {
+          "word": "phishing",
+          "pos": "n",
+          "ipaUS": "/ˈfɪʃ.ɪŋ/",
+          "ipaUK": "/ˈfɪʃ.ɪŋ/",
+          "stress": "FISH-ing",
+          "meaning": "Lừa đảo giả mạo (đánh cắp thông tin)",
+          "tip": "Đọc y hệt fishing! Cụm ph đọc /f/, đuôi mũi /ŋ/.",
+          "exEn": "Most phishing emails create fake urgency to make you click quickly.",
+          "exVi": "Hầu hết email lừa đảo tạo cảm giác khẩn cấp giả để khiến bạn bấm vào thật nhanh."
+        },
+        {
+          "word": "credential",
+          "pos": "n",
+          "ipaUS": "/krɪˈden.ʃəl/",
+          "ipaUK": "/krɪˈden.ʃəl/",
+          "stress": "kri-DEN-shuhl",
+          "meaning": "Thông tin đăng nhập (thường dùng số nhiều)",
+          "tip": "Nhấn âm 2 DEN, đuôi -tial đọc cong môi /ʃəl/.",
+          "exEn": "Never share your admin credentials over chat or plain email.",
+          "exVi": "Không bao giờ chia sẻ thông tin đăng nhập quản trị qua tin nhắn hoặc email thường."
+        },
+        {
+          "word": "encrypt",
+          "pos": "v",
+          "ipaUS": "/ɪnˈkrɪpt/",
+          "ipaUK": "/ɪnˈkrɪpt/",
+          "stress": "in-KRIPT",
+          "meaning": "Mã hóa (dữ liệu, tệp tin)",
+          "tip": "Nhấn âm 2, giữ gọn cụm phụ âm /pt/ ở cuối.",
+          "exEn": "Modern messaging apps encrypt your calls end-to-end by default.",
+          "exVi": "Các ứng dụng nhắn tin hiện đại mặc định mã hóa đầu cuối các cuộc gọi của bạn."
+        },
+        {
+          "word": "breach",
+          "pos": "n/v",
+          "ipaUS": "/briːtʃ/",
+          "ipaUK": "/briːtʃ/",
+          "stress": "BREECH",
+          "meaning": "Sự rò rỉ / xâm phạm (bảo mật, hợp đồng)",
+          "tip": "Nguyên âm dài /iː/ + bật hơi /tʃ/ (phân biệt với bridge /brɪdʒ/).",
+          "exEn": "The company notified customers immediately after discovering the data breach.",
+          "exVi": "Công ty đã thông báo ngay cho khách hàng sau khi phát hiện vụ rò rỉ dữ liệu."
+        },
+        {
+          "word": "compromise",
+          "pos": "v/n",
+          "ipaUS": "/ˈkɑːm.prə.maɪz/",
+          "ipaUK": "/ˈkɒm.prə.maɪz/",
+          "stress": "KAHM-pruh-myz (US)",
+          "meaning": "Làm lộ lọt, bị xâm nhập (hoặc thỏa hiệp)",
+          "tip": "Nhấn âm 1, đuôi -mise đọc /maɪz/ (khác promise /ˈprɑː.mɪs/).",
+          "exEn": "Change your password immediately if you suspect your email was compromised.",
+          "exVi": "Hãy đổi mật khẩu ngay lập tức nếu bạn nghi ngờ email của mình đã bị xâm nhập."
+        },
+        {
+          "word": "scam",
+          "pos": "n/v",
+          "ipaUS": "/skæm/",
+          "ipaUK": "/skæm/",
+          "stress": "SKAM",
+          "meaning": "Trò lừa đảo / lừa gạt",
+          "tip": "Cụm /sk/ gọn + nguyên âm bẹt /æ/ mở rộng miệng + khép môi /m/.",
+          "exEn": "Never transfer money to strangers promising instant returns—it's almost always a scam.",
+          "exVi": "Đừng bao giờ chuyển tiền cho người lạ hứa hẹn lợi nhuận tức thì — hầu như lúc nào cũng là lừa đảo."
+        },
+        {
+          "word": "cautious",
+          "pos": "adj",
+          "ipaUS": "/ˈkɑː.ʃəs/",
+          "ipaUK": "/ˈkɔː.ʃəs/",
+          "stress": "KAA-shuhs (US)",
+          "meaning": "Thận trọng, cảnh giác",
+          "tip": "Nhấn âm 1, đuôi -tious đọc cong môi /ʃəs/.",
+          "exEn": "Be cautious when connecting to unsecured public Wi-Fi at airports.",
+          "exVi": "Hãy thận trọng khi kết nối vào Wi-Fi công cộng không bảo mật tại sân bay."
+        },
+        {
+          "word": "lock down",
+          "pos": "phr. v",
+          "ipaUS": "/ˌlɑːk ˈdaʊn/",
+          "ipaUK": "/ˌlɒk ˈdaʊn/",
+          "stress": "lahk DOWN (US)",
+          "meaning": "Siết chặt bảo mật, khóa chặt",
+          "tip": "Cụm động từ nhấn DOWN; danh từ lockdown nhấn âm 1.",
+          "exEn": "Our security team quickly locked down the server after the alert.",
+          "exVi": "Đội bảo mật của chúng tôi đã nhanh chóng khóa chặt máy chủ sau cảnh báo."
+        },
+        {
+          "word": "fall for",
+          "pos": "phr. v",
+          "ipaUS": "/ˈfɑːl fɔːr/",
+          "ipaUK": "/ˈfɔːl fɔːr/",
+          "stress": "FAAL-fer (nói nhanh)",
+          "meaning": "Mắc bẫy, bị lừa bởi (hoặc phải lòng)",
+          "tip": "Giữ âm /l/ tối ở fall, rút gọn for thành /fɚ/ khi nói nhanh.",
+          "exEn": "Even tech-savvy people can fall for a well-crafted voice clone trick.",
+          "exVi": "Ngay cả người rành công nghệ cũng có thể mắc bẫy chiêu giả giọng tinh vi."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Cặp dễ nhầm kinh điển `compromise` vs `promise`",
+          "points": [
+            "**compromise** (`/ˈkɑːm.prə.maɪz/`): đuôi `-mise` đọc thành **`/maɪz/`** (với âm hữu thanh `/z/`).",
+            "**promise** (`/ˈprɑː.mɪs/`): đuôi `-mise` lại đọc ngắn thành **`/mɪs/`** (vô thanh `/s/`). Nhớ rõ để không đọc nhầm!"
+          ]
+        },
+        {
+          "title": "Ba từ cùng chứa âm cong môi `/ʃ/` trong bài (`suspicious`, `cautious`, `credential`)",
+          "points": [
+            "**suspicious** (`/səˈspɪʃ.əs/`), **cautious** (`/ˈkɑː.ʃəs/`), **credential** (`/krɪˈden.ʃəl/`): các đuôi `-cious`, `-tious`, `-tial` đều chu môi thổi gió nhẹ thành **`/ʃ/`** (giống *ambitious, nutritious, confidential*)."
+          ]
+        },
+        {
+          "title": "Phân biệt nguyên âm dài `/iː/` + `/tʃ/` ở `breach` vs `bridge`",
+          "points": [
+            "**breach** (`/briːtʃ/`): kéo dài `/iː/` rồi bật hơi vô thanh `/tʃ/`.",
+            "**bridge** (`/brɪdʒ/`): nguyên âm ngắn `/ɪ/` + âm rung hữu thanh `/dʒ/`."
+          ]
+        },
+        {
+          "title": "Âm cuối cụm phụ âm `/pt/` & rút gọn `for`",
+          "points": [
+            "**encrypt** (`/ɪnˈkrɪpt/`): giữ nhịp gọn của `/pt/` cuối — khi thêm `-s` (`encrypts`), đọc nối gọn `/ɪnˈkrɪpts/`.",
+            "**fall for**: khi nói tự nhiên, rút `for` thành **`/fɚ/`** → *I almost fell-fer it!*"
+          ]
+        }
+      ]
+    },
     {
       "id": "lesson_021_hotel_checkin_travel",
       "num": 21,
