@@ -1,8 +1,197 @@
 {
-  "updatedAt": "2027-01-01 08:31",
-  "totalLessons": 20,
-  "totalWords": 200,
+  "updatedAt": "2027-01-01 11:07",
+  "totalLessons": 21,
+  "totalWords": 210,
   "lessons": [
+    {
+      "id": "lesson_021_hotel_checkin_travel",
+      "num": 21,
+      "date": "2027-01-01 11:00",
+      "badge": "Lesson 021 • B1–C1 Travel & Hospitality",
+      "title": "Checking Into a Hotel & Asking for Local Recommendations",
+      "subtitle": "Nhận phòng khách sạn & Hỏi gợi ý điểm tham quan địa phương",
+      "audio": null,
+      "dialogue": [
+        {
+          "speaker": "Emma",
+          "en": "Welcome to the Harbor Hotel! Do you have a reservation with us?",
+          "vi": "Chào mừng anh đến với khách sạn Harbor! Anh có đặt phòng trước với bên em không ạ?",
+          "tip": "reservation: rez-er-VAY-shuhn"
+        },
+        {
+          "speaker": "Nam",
+          "en": "Yes, it's under Nam Tran for three nights. Is it possible to drop off my luggage if the room isn't ready yet?",
+          "vi": "Có, mình đặt dưới tên Nam Tran trong ba đêm. Nếu phòng chưa sẵn sàng thì mình có thể gửi lại hành lý được không?",
+          "tip": "drop off → 'drah-PAAF' • luggage: LUG-ij"
+        },
+        {
+          "speaker": "Emma",
+          "en": "Actually, your room is ready now—and since it's a quiet holiday week, we've given you a complimentary upgrade to a city-view suite!",
+          "vi": "Thật ra phòng của anh đã sẵn sàng rồi ạ — và vì tuần nghỉ lễ này khá vắng khách, bên em tặng anh một suất nâng cấp miễn phí lên phòng suite hướng thành phố!",
+          "tip": "complimentary • upgrade (n): UP-grayd"
+        },
+        {
+          "speaker": "Nam",
+          "en": "Oh, wow—thank you so much for the warm hospitality! By the way, what time do I need to check out on Sunday?",
+          "vi": "Ồ, tuyệt quá — cảm ơn sự tiếp đón nồng hậu của các bạn rất nhiều! Nhân tiện, Chủ nhật mình cần trả phòng lúc mấy giờ vậy?",
+          "tip": "hospitality • check out → 'che-KOUT'"
+        },
+        {
+          "speaker": "Emma",
+          "en": "Standard checkout is at noon, though we can extend it to 2 p.m. on request. If you'd like restaurant tips, our concierge desk right over there can help.",
+          "vi": "Giờ trả phòng tiêu chuẩn là 12 giờ trưa, nhưng bên em có thể gia hạn đến 2 giờ chiều nếu anh yêu cầu. Nếu cần gợi ý nhà hàng, quầy hỗ trợ khách hàng ngay phía kia có thể giúp anh ạ.",
+          "tip": "checkout (n) • concierge: kahn-see-ERZH"
+        },
+        {
+          "speaker": "Nam",
+          "en": "Awesome! Are any historic landmarks within walking distance from here? I'd love to explore the old quarter this afternoon.",
+          "vi": "Tuyệt vời! Có địa danh lịch sử nào trong khoảng cách đi bộ từ đây không? Chiều nay mình rất muốn đi khám phá khu phố cổ.",
+          "tip": "landmarks • within walking distance"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reservation",
+          "pos": "n",
+          "ipaUS": "/ˌrez.ɚˈveɪ.ʃən/",
+          "ipaUK": "/ˌrez.əˈveɪ.ʃən/",
+          "stress": "rez-er-VAY-shuhn",
+          "meaning": "Sự đặt chỗ / đặt phòng trước",
+          "tip": "Nhấn âm 3, chữ s đọc hữu thanh /z/ (không đọc /s/).",
+          "exEn": "We made a dinner reservation for seven o'clock by the window.",
+          "exVi": "Chúng tôi đã đặt bàn ăn tối lúc 7 giờ ở vị trí cạnh cửa sổ."
+        },
+        {
+          "word": "concierge",
+          "pos": "n",
+          "ipaUS": "/kɑːn.siˈerʒ/",
+          "ipaUK": "/ˌkɒn.siˈeəʒ/",
+          "stress": "kahn-see-ERZH (US)",
+          "meaning": "Nhân viên lễ tân hỗ trợ & tư vấn khách",
+          "tip": "Từ gốc Pháp — nhấn âm 3, âm cuối /ʒ/ mềm rung cổ (giống genre).",
+          "exEn": "Ask the concierge to help book airport transfers or theater tickets.",
+          "exVi": "Hãy nhờ nhân viên hỗ trợ khách đặt xe đưa đón sân bay hoặc vé xem kịch."
+        },
+        {
+          "word": "complimentary",
+          "pos": "adj",
+          "ipaUS": "/ˌkɑːm.pləˈmen.tər.i/",
+          "ipaUK": "/ˌkɒm.plɪˈmen.tər.i/",
+          "stress": "kahm-pluh-MEN-tuh-ree",
+          "meaning": "Miễn phí, được tặng kèm (dịch vụ)",
+          "tip": "Nhấn âm 3 MEN; khác với complementary (bổ sung cho nhau).",
+          "exEn": "All hotel guests receive complimentary breakfast and high-speed Wi-Fi.",
+          "exVi": "Tất cả khách lưu trú đều được tặng bữa sáng và Wi-Fi tốc độ cao miễn phí."
+        },
+        {
+          "word": "upgrade",
+          "pos": "n/v",
+          "ipaUS": "(n) /ˈʌp.ɡreɪd/ • (v) /ʌpˈɡreɪd/",
+          "ipaUK": "(n) /ˈʌp.ɡreɪd/ • (v) /ʌpˈɡreɪd/",
+          "stress": "UP-grayd (n) / up-GRAYD (v)",
+          "meaning": "Sự nâng cấp / nâng cấp (phòng, vé, phần mềm)",
+          "tip": "Đổi trọng âm theo từ loại: danh từ nhấn âm 1, động từ nhấn âm 2.",
+          "exEn": "I used my frequent-flyer miles to upgrade to business class.",
+          "exVi": "Tôi đã dùng dặm bay tích lũy để nâng cấp lên hạng thương gia."
+        },
+        {
+          "word": "luggage",
+          "pos": "n",
+          "ipaUS": "/ˈlʌɡ.ɪdʒ/",
+          "ipaUK": "/ˈlʌɡ.ɪdʒ/",
+          "stress": "LUG-ij",
+          "meaning": "Hành lý (danh từ không đếm được)",
+          "tip": "Nhấn âm 1, đuôi -age đọc gọn /ɪdʒ/; không thêm -s.",
+          "exEn": "Please keep an eye on your luggage while waiting in the lobby.",
+          "exVi": "Vui lòng để mắt tới hành lý của bạn trong lúc chờ ở sảnh."
+        },
+        {
+          "word": "landmark",
+          "pos": "n",
+          "ipaUS": "/ˈlænd.mɑːrk/",
+          "ipaUK": "/ˈlænd.mɑːk/",
+          "stress": "LAND-mark",
+          "meaning": "Địa danh nổi tiếng, công trình biểu tượng",
+          "tip": "Nhấn âm 1; âm /d/ giữa đọc rất nhẹ khi nối sang /m/.",
+          "exEn": "The Sydney Opera House is Australia's most recognizable landmark.",
+          "exVi": "Nhà hát Opera Sydney là công trình biểu tượng dễ nhận biết nhất của nước Úc."
+        },
+        {
+          "word": "within walking distance",
+          "pos": "phrase",
+          "ipaUS": "/wɪðˌɪn ˈwɑː.kɪŋ ˈdɪs.təns/",
+          "ipaUK": "/wɪðˌɪn ˈwɔː.kɪŋ ˈdɪs.təns/",
+          "stress": "wi-THIN WAA-king DIS-tuhns",
+          "meaning": "Trong khoảng cách đi bộ được",
+          "tip": "Chữ l câm trong walking; within dùng âm hữu thanh /ð/.",
+          "exEn": "Our hotel is right downtown, within walking distance of three museums.",
+          "exVi": "Khách sạn của chúng tôi ở ngay trung tâm, đi bộ được tới ba bảo tàng."
+        },
+        {
+          "word": "hospitality",
+          "pos": "n",
+          "ipaUS": "/ˌhɑː.spɪˈtæl.ə.t̬i/",
+          "ipaUK": "/ˌhɒs.pɪˈtæl.ə.ti/",
+          "stress": "hah-spi-TAL-uh-dee (US)",
+          "meaning": "Lòng hiếu khách, ngành dịch vụ khách sạn",
+          "tip": "Nhấn âm 3 TAL; giọng Mỹ dùng Flap T ở âm tiết cuối.",
+          "exEn": "We'll never forget the warmth and hospitality of the local hosts.",
+          "exVi": "Chúng tôi sẽ không bao giờ quên sự ấm áp và lòng hiếu khách của chủ nhà địa phương."
+        },
+        {
+          "word": "check out",
+          "pos": "phr. v",
+          "ipaUS": "/ˌtʃek ˈaʊt/",
+          "ipaUK": "/ˌtʃek ˈaʊt/",
+          "stress": "che-KOUT",
+          "meaning": "Trả phòng khách sạn (hoặc xem thử)",
+          "tip": "Nối /k/ sang /aʊ/ thành /tʃeˈkaʊt/; danh từ checkout nhấn âm 1.",
+          "exEn": "We need to check out before 11 a.m. to catch the noon train.",
+          "exVi": "Chúng tôi cần trả phòng trước 11 giờ sáng để kịp chuyến tàu trưa."
+        },
+        {
+          "word": "drop off",
+          "pos": "phr. v",
+          "ipaUS": "/ˌdrɑːp ˈɑːf/",
+          "ipaUK": "/ˌdrɒp ˈɒf/",
+          "stress": "drah-PAAF (US)",
+          "meaning": "Gửi lại (đồ đạc) / thả ai đó xuống xe",
+          "tip": "Nối /p/ sang /ɑː/ thành /drɑːˈpɑːf/, bật rõ âm /f/ cuối.",
+          "exEn": "Can we drop off our bags early and come back to check in later?",
+          "exVi": "Chúng tôi có thể gửi lại hành lý sớm rồi quay lại nhận phòng sau không?"
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Từ gốc Pháp `concierge` (`/kɑːn.siˈerʒ/`) & âm rung mềm `/ʒ/`",
+          "points": [
+            "Âm cuối **`/ʒ/`** phát âm bằng cách cong lưỡi như `/ʃ/` nhưng **rung dây thanh quản** (giống chữ *g* trong *genre* bài 007 hay *beige*). Tuyệt đối không đọc thành `/ɡ/` hay `/k/`."
+          ]
+        },
+        {
+          "title": "Đổi trọng âm theo từ loại ở `upgrade` & `check out`",
+          "points": [
+            "**upgrade:** Danh từ nhấn âm 1 (**`/ˈʌp.ɡreɪd/`** — *a free **UP**-grade*) vs Động từ nhấn âm 2 (**`/ʌpˈɡreɪd/`** — *to up-**GRADE** your room*).",
+            "**check out:** Động từ nhấn từ thứ 2 (*check **OUT***) vs Danh từ ghép `checkout` nhấn từ đầu (***CHECK**-out time*)."
+          ]
+        },
+        {
+          "title": "Chữ `l` câm trong `walking` & đuôi `-age` gọn trong `luggage`",
+          "points": [
+            "`within walking distance`: chữ **`l` câm hoàn toàn** trong `walking` (`/ˈwɑː.kɪŋ/` — giống *talk, calm*).",
+            "`luggage` (`/ˈlʌɡ.ɪdʒ/`): đuôi `-age` không nhấn luôn đọc gọn là **`/ɪdʒ/`** (không đọc *lắc-ghết*), và nhớ `luggage` là **danh từ không đếm được** (không thêm `-s`)."
+          ]
+        },
+        {
+          "title": "Nối âm mượt ở cụm động từ du lịch (`check out`, `drop off`) & Flap T trong `hospitality`",
+          "points": [
+            "`check out` → **`/tʃeˈkaʊt/`** (*che-KOUT*).",
+            "`drop off` → **`/drɑːˈpɑːf/`** (*drah-PAAF*).",
+            "`hospitality` (US) → **`/ˌhɑː.spɪˈtæl.ə.t̬i/`** (*hah-spi-TAL-uh-dee*)."
+          ]
+        }
+      ]
+    },
     {
       "id": "lesson_020_home_cooking_meal_prep",
       "num": 20,
