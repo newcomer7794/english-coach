@@ -1,8 +1,195 @@
 {
-  "updatedAt": "2027-01-01 21:23",
-  "totalLessons": 23,
-  "totalWords": 230,
+  "updatedAt": "2027-01-01 21:25",
+  "totalLessons": 24,
+  "totalWords": 240,
   "lessons": [
+    {
+      "id": "lesson_024_sleep_night_routine",
+      "num": 24,
+      "date": "2027-01-01 20:00",
+      "badge": "Lesson 024 • B1–C1 Health & Sleep Habits",
+      "title": "Fixing a Sleep Schedule & Building a Calming Night Routine",
+      "subtitle": "Cải thiện giấc ngủ & Xây dựng thói quen thư giãn buổi tối",
+      "audio": null,
+      "dialogue": [
+        {
+          "speaker": "Maya",
+          "en": "You look a little groggy today, Tuan—did you stay up late again?",
+          "vi": "Hôm nay trông cậu hơi uể oải đấy Tuấn — tối qua lại thức khuya à?",
+          "tip": "groggy: GRAA-gee"
+        },
+        {
+          "speaker": "Tuan",
+          "en": "Yeah, I've been dealing with mild insomnia all week. I get into bed by eleven, then toss and turn for two hours and almost oversleep in the morning.",
+          "vi": "Ừ, cả tuần nay mình bị mất ngủ nhẹ. 11 giờ đã lên giường rồi mà cứ trằn trọc suốt hai tiếng, sáng ra thì suýt ngủ quên.",
+          "tip": "insomnia • toss and turn • oversleep"
+        },
+        {
+          "speaker": "Maya",
+          "en": "Been there! Are you scrolling on your phone right before bed? Bright screens suppress melatonin and throw off your circadian rhythm.",
+          "vi": "Mình hiểu cảm giác đó! Cậu có lướt điện thoại ngay trước khi ngủ không? Màn hình sáng ức chế melatonin và làm rối loạn nhịp sinh học đấy.",
+          "tip": "melatonin • circadian rhythm"
+        },
+        {
+          "speaker": "Tuan",
+          "en": "Guilty as charged—I usually check work messages under the covers. How did you fix your sleep?",
+          "vi": "Đúng tim đen luôn — mình hay đọc tin nhắn công việc trong chăn. Cậu cải thiện giấc ngủ bằng cách nào thế?",
+          "tip": "Guilty as charged"
+        },
+        {
+          "speaker": "Maya",
+          "en": "About an hour before bed, I dim the lights, switch my phone to warm mode, and read a paperback. Now I doze off within fifteen minutes and wake up feeling way more refreshed.",
+          "vi": "Khoảng một tiếng trước giờ ngủ, mình giảm ánh sáng đèn, bật chế độ ánh sáng ấm cho điện thoại rồi đọc sách giấy. Giờ mình thiếp đi trong vòng 15 phút và thức dậy tỉnh táo hơn hẳn.",
+          "tip": "dim • doze off → 'doh-ZAAF'"
+        },
+        {
+          "speaker": "Tuan",
+          "en": "That sounds so much more restorative. I'll try that tonight—and maybe stop trying to catch up by sleeping in until noon on Sundays!",
+          "vi": "Nghe có vẻ giúp phục hồi năng lượng hơn nhiều đấy. Tối nay mình sẽ thử — và chắc cũng bỏ thói quen ngủ nướng bù tới trưa ngày Chủ nhật luôn!",
+          "tip": "restorative • sleeping in"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "insomnia",
+          "pos": "n",
+          "ipaUS": "/ɪnˈsɑːm.ni.ə/",
+          "ipaUK": "/ɪnˈsɒm.ni.ə/",
+          "stress": "in-SAHM-nee-uh (US)",
+          "meaning": "Chứng mất ngủ",
+          "tip": "Nhấn âm 2, đuôi -nia lướt nhẹ thành /ni.ə/.",
+          "exEn": "Drinking espresso after 4 p.m. often triggers insomnia for me.",
+          "exVi": "Uống cà phê espresso sau 4 giờ chiều thường khiến tôi bị mất ngủ."
+        },
+        {
+          "word": "groggy",
+          "pos": "adj",
+          "ipaUS": "/ˈɡrɑː.ɡi/",
+          "ipaUK": "/ˈɡrɒɡ.i/",
+          "stress": "GRAA-gee (US)",
+          "meaning": "Uể oải, lờ đờ (do thiếu ngủ/mới dậy)",
+          "tip": "Nhấn âm 1, bật rõ cụm /ɡr/ đầu và /ɡ/ giữa.",
+          "exEn": "Taking a nap longer than an hour always leaves me feeling groggy.",
+          "exVi": "Ngủ trưa quá một tiếng lúc nào cũng khiến tôi thấy lờ đờ uể oải."
+        },
+        {
+          "word": "circadian rhythm",
+          "pos": "n",
+          "ipaUS": "/sɝːˈkeɪ.di.ən ˈrɪð.əm/",
+          "ipaUK": "/sɜːˈkeɪ.di.ən ˈrɪð.əm/",
+          "stress": "sur-KAY-dee-uhn RI-thuhm",
+          "meaning": "Nhịp sinh học",
+          "tip": "Chữ h câm trong rhythm, th đọc hữu thanh /ð/ (rung cổ họng).",
+          "exEn": "Morning sunlight helps reset your circadian rhythm naturally.",
+          "exVi": "Ánh nắng buổi sáng giúp thiết lập lại nhịp sinh học một cách tự nhiên."
+        },
+        {
+          "word": "melatonin",
+          "pos": "n",
+          "ipaUS": "/ˌmel.əˈtoʊ.nɪn/",
+          "ipaUK": "/ˌmel.əˈtəʊ.nɪn/",
+          "stress": "mel-uh-TOH-nin",
+          "meaning": "Hoóc-môn điều hòa giấc ngủ (melatonin)",
+          "tip": "Nhấn âm 3 TOH, nguyên âm đôi /oʊ/ tròn môi rõ.",
+          "exEn": "Darkness signals your brain to start producing melatonin.",
+          "exVi": "Bóng tối báo hiệu cho não bộ bắt đầu sản sinh melatonin."
+        },
+        {
+          "word": "restorative",
+          "pos": "adj",
+          "ipaUS": "/rɪˈstɔːr.ə.t̬ɪv/",
+          "ipaUK": "/rɪˈstɔː.rə.tɪv/",
+          "stress": "ri-STOR-uh-div (US)",
+          "meaning": "Giúp phục hồi sức khỏe, tái tạo năng lượng",
+          "tip": "Nhấn âm 2 STOR, giọng Mỹ dùng Flap T, bật rõ /v/ cuối.",
+          "exEn": "Seven hours of deep, restorative sleep beats nine hours of broken sleep.",
+          "exVi": "Bảy tiếng ngủ sâu phục hồi còn hơn chín tiếng ngủ chập chờn."
+        },
+        {
+          "word": "dim",
+          "pos": "v/adj",
+          "ipaUS": "/dɪm/",
+          "ipaUK": "/dɪm/",
+          "stress": "DIM",
+          "meaning": "Giảm độ sáng (đèn) / lờ mờ, dịu nhẹ",
+          "tip": "Nguyên âm ngắn /ɪ/, khép môi rõ ở âm mũi /m/.",
+          "exEn": "Remember to dim the living room lights an hour before bedtime.",
+          "exVi": "Nhớ giảm ánh sáng đèn phòng khách một tiếng trước giờ đi ngủ nhé."
+        },
+        {
+          "word": "toss and turn",
+          "pos": "phrase",
+          "ipaUS": "/ˌtɑːs ən ˈtɝːn/",
+          "ipaUK": "/ˌtɒs ən ˈtɜːn/",
+          "stress": "TAAS-uhn-TURN",
+          "meaning": "Trằn trọc xoay trở mãi không ngủ được",
+          "tip": "Rút gọn and thành /ən/ khi nói tự nhiên; âm gió /s/ ở toss.",
+          "exEn": "Whenever I'm stressed about a deadline, I toss and turn all night.",
+          "exVi": "Cứ hễ căng thẳng vì hạn chót là tôi lại trằn trọc suốt đêm."
+        },
+        {
+          "word": "oversleep",
+          "pos": "v",
+          "ipaUS": "/ˌoʊ.vɚˈsliːp/",
+          "ipaUK": "/ˌəʊ.vəˈsliːp/",
+          "stress": "oh-ver-SLEEP",
+          "meaning": "Ngủ quên, ngủ quá giờ",
+          "tip": "Nhấn âm cuối SLEEP (/iː/ dài + bật /p/); quá khứ là overslept.",
+          "exEn": "I set two alarms so I won't oversleep before my early flight.",
+          "exVi": "Tôi đặt hai báo thức để không ngủ quên trước chuyến bay sớm."
+        },
+        {
+          "word": "doze off",
+          "pos": "phr. v",
+          "ipaUS": "/ˌdoʊz ˈɑːf/",
+          "ipaUK": "/ˌdəʊz ˈɒf/",
+          "stress": "doh-ZAAF (US)",
+          "meaning": "Thiếp đi, ngủ gật",
+          "tip": "Nối âm hữu thanh /z/ sang /ɑː/ thành /doʊˈzɑːf/, bật /f/ cuối.",
+          "exEn": "I almost dozed off on the couch halfway through the documentary.",
+          "exVi": "Tôi suýt thiếp đi trên ghế sô-pha khi mới xem được nửa bộ phim tài liệu."
+        },
+        {
+          "word": "sleep in",
+          "pos": "phr. v",
+          "ipaUS": "/ˌsliːp ˈɪn/",
+          "ipaUK": "/ˌsliːp ˈɪn/",
+          "stress": "slee-PIN",
+          "meaning": "Ngủ nướng (ngủ muộn hơn thường lệ)",
+          "tip": "Nối /p/ sang /ɪ/ thành /sliːˈpɪn/, nhấn IN.",
+          "exEn": "On national holidays, it feels wonderful to sleep in without an alarm.",
+          "exVi": "Vào ngày nghỉ lễ, cảm giác ngủ nướng không cần báo thức thật tuyệt vời."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Từ hay đọc sai bậc nhất `rhythm` (`/ˈrɪð.əm/`)",
+          "points": [
+            "Chữ **`h`** đứng sau `r` **câm hoàn toàn** (giống *rhyme*), và **`th`** đọc **hữu thanh `/ð/`** (đặt đầu lưỡi giữa hai răng, rung cổ họng) → ***RI**-thuhm* (2 âm tiết, KHÔNG đọc *ri-thơm* vô thanh!)."
+          ]
+        },
+        {
+          "title": "Trọng âm & Flap T ở `melatonin` & `restorative`",
+          "points": [
+            "**melatonin** (`/ˌmel.əˈtoʊ.nɪn/`): nhấn mạnh âm 3 **TOH**, không nhấn âm 1.",
+            "**restorative** (`/rɪˈstɔːr.ə.t̬ɪv/`): nhấn mạnh âm 2 **STOR**, lướt nhẹ Flap T ở giọng Mỹ và bật rõ âm **`/v/`** ở cuối."
+          ]
+        },
+        {
+          "title": "Rút gọn `and` thành `/ən/` trong cụm đôi `toss and turn`",
+          "points": [
+            "Trong tiếng Anh tự nhiên, cụm cố định có `and` (*toss and turn, rock and roll, black and white*) luôn rút `and` thành **`/ən/`** (gần như *'n'*) → *TAAS-uhn-**TURN***."
+          ]
+        },
+        {
+          "title": "Nối âm cuối sang nguyên âm (`doze off`, `sleep in`)",
+          "points": [
+            "`doze off` → nối âm rung **`/z/`** thành **`/doʊˈzɑːf/`** (*doh-ZAAF*), tránh đọc thành `/s/` (*dose off*).",
+            "`sleep in` → nối `/p/` sang `/ɪ/` thành **`/sliːˈpɪn/`** (*slee-PIN*)."
+          ]
+        }
+      ]
+    },
     {
       "id": "lesson_023_personal_finance_investing",
       "num": 23,
