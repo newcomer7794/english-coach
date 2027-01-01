@@ -1,8 +1,195 @@
 {
-  "updatedAt": "2026-12-31 20:02",
-  "totalLessons": 19,
-  "totalWords": 190,
+  "updatedAt": "2027-01-01 08:31",
+  "totalLessons": 20,
+  "totalWords": 200,
   "lessons": [
+    {
+      "id": "lesson_020_home_cooking_meal_prep",
+      "num": 20,
+      "date": "2027-01-01 08:00",
+      "badge": "Lesson 020 • B1–C1 Home Cooking & Meal Prep",
+      "title": "Meal Prepping & Cooking a Healthy Homemade Dish",
+      "subtitle": "Chuẩn bị bữa ăn & Nấu ăn lành mạnh tại nhà",
+      "audio": null,
+      "dialogue": [
+        {
+          "speaker": "Claire",
+          "en": "Happy New Year, Huy! Something smells amazing in your kitchen—are you trying out a new recipe?",
+          "vi": "Chúc mừng năm mới Huy! Có mùi gì thơm phức trong bếp nhà cậu thế — cậu đang thử công thức nấu ăn mới à?",
+          "tip": "recipe: RES-uh-pee"
+        },
+        {
+          "speaker": "Huy",
+          "en": "Happy New Year! Yeah, I'm meal prepping a wholesome chicken stew for the week. I marinated the chicken overnight with garlic and herbs.",
+          "vi": "Chúc mừng năm mới! Ừ, mình đang chuẩn bị sẵn món gà hầm lành mạnh cho cả tuần. Mình đã ướp thịt gà qua đêm với tỏi và rau thơm rồi.",
+          "tip": "wholesome (câm w) • marinated"
+        },
+        {
+          "speaker": "Claire",
+          "en": "Nice! What kind of seasoning did you use? And how long does it need to cook?",
+          "vi": "Tuyệt thế! Cậu dùng loại gia vị nêm nếm nào vậy? Và món đó cần nấu trong bao lâu?",
+          "tip": "seasoning: SEE-zuh-ning"
+        },
+        {
+          "speaker": "Huy",
+          "en": "Just black pepper, paprika, and a pinch of rosemary. Now I just let it simmer on low heat for thirty minutes so the flavors blend together.",
+          "vi": "Chỉ tiêu đen, bột ớt ngọt và một nhúm hương thảo thôi. Giờ mình cứ để nó đun liu riu lửa nhỏ khoảng 30 phút cho các hương vị hòa quyện vào nhau.",
+          "tip": "simmer • thirty (/θ/)"
+        },
+        {
+          "speaker": "Claire",
+          "en": "That sounds super nutritious! I always mean to cook at home, but I either run out of fresh ingredients or forget about perishable veggies in the fridge.",
+          "vi": "Nghe bổ dưỡng quá trời! Mình lúc nào cũng định nấu ăn ở nhà, nhưng toàn bị hết sạch nguyên liệu tươi hoặc quên mất đống rau dễ hỏng trong tủ lạnh.",
+          "tip": "nutritious • run out of → 'ru-NOU-duhv' • perishable"
+        },
+        {
+          "speaker": "Huy",
+          "en": "Same here—that's why I shop once every three days and whip up two big batches on Sunday. It saves a ton of time and money!",
+          "vi": "Mình cũng từng thế — nên giờ mình đi chợ 3 ngày một lần rồi nấu nhanh hai mẻ lớn vào Chủ nhật. Tiết kiệm được khối thời gian và tiền bạc đấy!",
+          "tip": "whip up → 'wi-PUP'"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ingredient",
+          "pos": "n",
+          "ipaUS": "/ɪnˈɡriː.di.ənt/",
+          "ipaUK": "/ɪnˈɡriː.di.ənt/",
+          "stress": "in-GREE-dee-uhnt",
+          "meaning": "Nguyên liệu, thành phần (nấu ăn)",
+          "tip": "Nhấn âm 2, kéo dài /iː/, giữ cụm /nt/ cuối.",
+          "exEn": "Fresh, local ingredients make even the simplest dish taste incredible.",
+          "exVi": "Nguyên liệu tươi tại địa phương giúp ngay cả món đơn giản nhất cũng ngon tuyệt vời."
+        },
+        {
+          "word": "nutritious",
+          "pos": "adj",
+          "ipaUS": "/nuːˈtrɪʃ.əs/",
+          "ipaUK": "/njuːˈtrɪʃ.əs/",
+          "stress": "noo-TRISH-uhs (US)",
+          "meaning": "Bổ dưỡng, giàu dinh dưỡng",
+          "tip": "Mỹ đọc /nuː/, Anh đọc /njuː/; đuôi -tious đọc cong môi /ʃəs/.",
+          "exEn": "Oatmeal topped with berries and nuts is a quick, nutritious breakfast.",
+          "exVi": "Yến mạch ăn kèm quả mọng và các loại hạt là bữa sáng nhanh và bổ dưỡng."
+        },
+        {
+          "word": "simmer",
+          "pos": "v",
+          "ipaUS": "/ˈsɪm.ɚ/",
+          "ipaUK": "/ˈsɪm.ər/",
+          "stress": "SIM-er",
+          "meaning": "Đun liu riu, ninh nhỏ lửa",
+          "tip": "Nhấn âm 1, nguyên âm ngắn /ɪ/, giọng Mỹ cong lưỡi nhẹ /ɚ/.",
+          "exEn": "Cover the pot and let the broth simmer gently for twenty minutes.",
+          "exVi": "Đậy nắp nồi lại và đun liu riu nước dùng nhẹ nhàng trong hai mươi phút."
+        },
+        {
+          "word": "marinate",
+          "pos": "v",
+          "ipaUS": "/ˈmer.ə.neɪt/",
+          "ipaUK": "/ˈmær.ɪ.neɪt/",
+          "stress": "MER-uh-nayt (US)",
+          "meaning": "Ướp (thịt, cá với gia vị)",
+          "tip": "Nhấn âm 1 (US /mer/ vs UK /mær/), đuôi -ate động từ đọc rõ /neɪt/.",
+          "exEn": "We usually marinate the salmon in soy sauce and ginger for an hour.",
+          "exVi": "Chúng tôi thường ướp cá hồi với nước tương và gừng trong một tiếng."
+        },
+        {
+          "word": "seasoning",
+          "pos": "n",
+          "ipaUS": "/ˈsiː.zən.ɪŋ/",
+          "ipaUK": "/ˈsiː.zən.ɪŋ/",
+          "stress": "SEE-zuh-ning",
+          "meaning": "Gia vị nêm nếm",
+          "tip": "Nhấn âm 1, chữ s thứ hai đọc hữu thanh /z/, đuôi mũi /ŋ/.",
+          "exEn": "Taste the soup before serving and adjust the seasoning if needed.",
+          "exVi": "Hãy nếm thử súp trước khi dọn ra và điều chỉnh gia vị nếu cần."
+        },
+        {
+          "word": "perishable",
+          "pos": "adj",
+          "ipaUS": "/ˈper.ɪ.ʃə.bəl/",
+          "ipaUK": "/ˈper.ɪ.ʃə.bəl/",
+          "stress": "PER-i-shuh-buhl",
+          "meaning": "Dễ hỏng, nhanh ôi thiu (thực phẩm)",
+          "tip": "Nhấn âm 1, âm giữa cong môi /ʃ/, đuôi -ble đọc nhẹ /bəl/.",
+          "exEn": "Keep perishable items like dairy and fresh greens in the coldest shelf.",
+          "exVi": "Hãy bảo quản thực phẩm dễ hỏng như sữa và rau tươi ở ngăn lạnh nhất."
+        },
+        {
+          "word": "wholesome",
+          "pos": "adj",
+          "ipaUS": "/ˈhoʊl.səm/",
+          "ipaUK": "/ˈhəʊl.səm/",
+          "stress": "HOHL-suhm",
+          "meaning": "Lành mạnh, bổ ích, tốt cho sức khỏe",
+          "tip": "Chữ w câm hoàn toàn! Đọc giống whole + đuôi -some rút thành /səm/.",
+          "exEn": "Home-cooked meals are usually far more wholesome than fast food.",
+          "exVi": "Bữa ăn nấu tại nhà thường lành mạnh hơn nhiều so với đồ ăn nhanh."
+        },
+        {
+          "word": "recipe",
+          "pos": "n",
+          "ipaUS": "/ˈres.ə.pi/",
+          "ipaUK": "/ˈres.ɪ.pi/",
+          "stress": "RES-uh-pee",
+          "meaning": "Công thức nấu ăn",
+          "tip": "3 âm tiết — chữ e cuối đọc rõ /i/ (KHÔNG đọc ri-sai-pơ!).",
+          "exEn": "Could you send me your grandmother's recipe for beef pho?",
+          "exVi": "Cậu có thể gửi mình công thức nấu phở bò của bà cậu không?"
+        },
+        {
+          "word": "whip up",
+          "pos": "phr. v",
+          "ipaUS": "/ˌwɪp ˈʌp/",
+          "ipaUK": "/ˌwɪp ˈʌp/",
+          "stress": "wi-PUP",
+          "meaning": "Làm nhanh, nấu nhanh (một món ăn)",
+          "tip": "Chữ h câm, nối /p/ sang /ʌ/ thành /wɪˈpʌp/, nhấn UP.",
+          "exEn": "Give me ten minutes—I'll whip up a quick veggie omelet for lunch.",
+          "exVi": "Cho mình 10 phút nhé — mình sẽ làm nhanh món trứng tráng rau củ cho bữa trưa."
+        },
+        {
+          "word": "run out of",
+          "pos": "phr. v",
+          "ipaUS": "/ˌrʌn ˈaʊt əv/",
+          "ipaUK": "/ˌrʌn ˈaʊt əv/",
+          "stress": "ru-NOU-duhv (US)",
+          "meaning": "Hết sạch, cạn kiệt (đồ dùng/nguyên liệu)",
+          "tip": "Giọng Mỹ nối liền 3 từ với Flap T thành /rʌˈnaʊ.t̬əv/.",
+          "exEn": "We ran out of olive oil, so I had to stop by the grocery store.",
+          "exVi": "Chúng tôi hết sạch dầu ô liu nên tôi phải ghé qua cửa hàng tạp hóa."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Bẫy phát âm số 1 của người Việt ở `recipe` (`/ˈres.ə.pi/`)",
+          "points": [
+            "Khác với *receipt* (`/rɪˈsiːt/` ở bài 006 — câm `p`), từ **recipe** có **3 âm tiết** và chữ **`e` cuối được đọc thành `/i/`**: ***RES**-uh-pee* (tuyệt đối không đọc *ri-sai-pơ* hay *ri-síp*)."
+          ]
+        },
+        {
+          "title": "Chữ `w` câm hoàn toàn trong `wholesome` (`/ˈhoʊl.səm/`)",
+          "points": [
+            "Cụm `wh` trước chữ `o` luôn câm **`w`** và chỉ đọc **`/h/`** (*whole, wholesome, who, whose*). Đuôi `-some` rút gọn nhẹ thành **`/səm/`** (giống *awesome*)."
+          ]
+        },
+        {
+          "title": "Khác biệt Mỹ – Anh ở `nutritious` & `marinate`",
+          "points": [
+            "**nutritious:** Mỹ đọc **`/nuːˈtrɪʃ.əs/`** (bỏ `/j/`), Anh đọc **`/njuːˈtrɪʃ.əs/`** (có `/j/`). Đuôi `-tious` luôn cong môi **`/ʃəs/`** (giống *ambitious* ở bài 015).",
+            "**marinate:** Mỹ đọc âm đầu **`/mer/`** (`/ˈmer.ə.neɪt/`), Anh đọc **`/mær/`** (`/ˈmær.ɪ.neɪt/`)."
+          ]
+        },
+        {
+          "title": "Nối âm 2–3 từ siêu mượt (`whip up`, `run out of`)",
+          "points": [
+            "`whip up` → nối `/p/` sang `/ʌ/` thành **`/wɪˈpʌp/`** (*wi-PUP*).",
+            "`run out of` → nối liên hoàn `/n/` → `/aʊ/` + Flap T `/t̬/` → `/əv/` thành **`/rʌˈnaʊ.t̬əv/`** (*ru-NOU-duhv*)."
+          ]
+        }
+      ]
+    },
     {
       "id": "lesson_019_focus_productivity",
       "num": 19,
