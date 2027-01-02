@@ -1,8 +1,196 @@
 {
-  "updatedAt": "2027-01-01 21:25",
-  "totalLessons": 24,
-  "totalWords": 240,
+  "updatedAt": "2027-01-02 08:25",
+  "totalLessons": 25,
+  "totalWords": 250,
   "lessons": [
+    {
+      "id": "lesson_025_car_maintenance_mechanic",
+      "num": 25,
+      "date": "2027-01-02 08:00",
+      "badge": "Lesson 025 • B1–C1 Daily Errands & Car Maintenance",
+      "title": "Getting a Car Serviced & Dealing with a Flat Tire",
+      "subtitle": "Bảo dưỡng xe & Xử lý xẹp lốp tại gara",
+      "audio": null,
+      "dialogue": [
+        {
+          "speaker": "Dave",
+          "en": "Good morning! What brings your car in today?",
+          "vi": "Chào buổi sáng! Hôm nay anh mang xe tới kiểm tra vấn đề gì ạ?",
+          "tip": "car in → 'ca-rin'"
+        },
+        {
+          "speaker": "Binh",
+          "en": "Hi Dave! I got a flat tire on the highway last night, so I'm driving on the spare right now. Also, I'm due for regular maintenance.",
+          "vi": "Chào Dave! Tối qua mình bị xẹp lốp trên cao tốc nên giờ đang chạy tạm bằng lốp dự phòng. Ngoài ra xe mình cũng tới kỳ bảo dưỡng định kỳ rồi.",
+          "tip": "flat tire • spare • maintenance: MAYN-tuh-nuhns"
+        },
+        {
+          "speaker": "Dave",
+          "en": "Good thing you didn't break down completely! Let me check your mileage—looks like you're at 60,000 kilometers, so a full safety inspection makes sense.",
+          "vi": "May là xe anh không hỏng hẳn giữa đường đấy! Để em xem số km đã chạy — xe anh được 60.000 km rồi, nên kiểm tra an toàn tổng thể là rất hợp lý.",
+          "tip": "break down • mileage • inspection"
+        },
+        {
+          "speaker": "Binh",
+          "en": "Sounds smart. Could you also check the brakes? They've been squeaking slightly when I stop at red lights.",
+          "vi": "Nghe chuẩn đấy. Cậu kiểm tra luôn hệ thống phanh giúp mình nhé? Gần đây nó hơi kêu kít nhẹ mỗi lúc mình dừng đèn đỏ.",
+          "tip": "brakes (/breɪks/)"
+        },
+        {
+          "speaker": "Dave",
+          "en": "Definitely—brake pads tend to wear out around this point, especially with city driving. I'll have our senior mechanic take a look right away.",
+          "vi": "Chắc chắn rồi ạ — má phanh thường bị mòn vào tầm này, nhất là khi chạy nhiều trong phố. Em sẽ nhờ thợ sửa xe lành nghề bên em xem ngay cho anh.",
+          "tip": "wear out → 'we-ROUT' • mechanic"
+        },
+        {
+          "speaker": "Binh",
+          "en": "Appreciate it! Could you give me a quick estimate before doing any extra repairs so there are no surprises?",
+          "vi": "Cảm ơn nhé! Cậu báo giá ước tính nhanh giúp mình trước khi làm thêm hạng mục sửa chữa nào để tránh bất ngờ nhé?",
+          "tip": "estimate (n): ES-ti-muht"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "maintenance",
+          "pos": "n",
+          "ipaUS": "/ˈmeɪn.tən.əns/",
+          "ipaUK": "/ˈmeɪn.tən.əns/",
+          "stress": "MAYN-tuh-nuhns",
+          "meaning": "Bảo dưỡng, bảo trì",
+          "tip": "Nhấn âm 1 (KHÔNG nhấn âm 2 như động từ maintain!).",
+          "exEn": "Regular oil changes are the easiest way to cut long-term maintenance costs.",
+          "exVi": "Thay dầu định kỳ là cách dễ nhất để giảm chi phí bảo dưỡng lâu dài."
+        },
+        {
+          "word": "mechanic",
+          "pos": "n",
+          "ipaUS": "/məˈkæn.ɪk/",
+          "ipaUK": "/məˈkæn.ɪk/",
+          "stress": "muh-KAN-ik",
+          "meaning": "Thợ sửa xe / thợ cơ khí",
+          "tip": "Nhấn âm 2, cụm ch đọc là /k/ (giống echo, tech), âm đầu schwa nhẹ.",
+          "exEn": "It's worth finding an honest mechanic you can trust for years.",
+          "exVi": "Rất đáng để tìm một người thợ sửa xe trung thực mà bạn có thể tin tưởng lâu dài."
+        },
+        {
+          "word": "flat tire",
+          "pos": "n",
+          "ipaUS": "/ˌflæt ˈtaɪɚ/",
+          "ipaUK": "/ˌflæt ˈtaɪər/",
+          "stress": "flat TY-er",
+          "meaning": "Lốp xe bị xẹp, thủng lốp (UK: flat tyre)",
+          "tip": "Nhấn TY-er; chặn nhẹ /t/ ở flat trước /t/ của tire.",
+          "exEn": "Always keep a portable air pump in your trunk in case you get a flat tire.",
+          "exVi": "Luôn để một bơm điện mini trong cốp xe phòng khi bị xẹp lốp."
+        },
+        {
+          "word": "spare",
+          "pos": "adj/n",
+          "ipaUS": "/sper/",
+          "ipaUK": "/speər/",
+          "stress": "SPAIR",
+          "meaning": "Dự phòng, dư ra / lốp dự phòng",
+          "tip": "Cụm /sp/ gọn (không bật gió mạnh ở /p/), giọng Mỹ cong lưỡi nhẹ /r/.",
+          "exEn": "Do you have a spare USB-C cable I could borrow for an hour?",
+          "exVi": "Cậu có sợi cáp USB-C dự phòng nào cho mình mượn một tiếng được không?"
+        },
+        {
+          "word": "mileage",
+          "pos": "n",
+          "ipaUS": "/ˈmaɪ.lɪdʒ/",
+          "ipaUK": "/ˈmaɪ.lɪdʒ/",
+          "stress": "MY-lij",
+          "meaning": "Quãng đường đã đi / mức tiêu thụ nhiên liệu",
+          "tip": "Nhấn âm 1, đuôi -age rút gọn thành /ɪdʒ/ (giống luggage).",
+          "exEn": "Hybrid cars get much better mileage in stop-and-go city traffic.",
+          "exVi": "Xe hybrid tiết kiệm nhiên liệu hơn nhiều khi đi trong giao thông nội đô hay dừng đỗ."
+        },
+        {
+          "word": "brake",
+          "pos": "n/v",
+          "ipaUS": "/breɪk/",
+          "ipaUK": "/breɪk/",
+          "stress": "BRAYK",
+          "meaning": "Phanh xe / đạp phanh",
+          "tip": "Đồng âm 100% với break! Nguyên âm đôi /eɪ/ + bật /k/ cuối.",
+          "exEn": "Remember to brake gently on wet roads so your wheels don't skid.",
+          "exVi": "Nhớ đạp phanh nhẹ nhàng trên đường ướt để bánh xe không bị trượt."
+        },
+        {
+          "word": "inspection",
+          "pos": "n",
+          "ipaUS": "/ɪnˈspek.ʃən/",
+          "ipaUK": "/ɪnˈspek.ʃən/",
+          "stress": "in-SPEK-shuhn",
+          "meaning": "Sự kiểm tra kỹ thuật, đăng kiểm",
+          "tip": "Nhấn âm 2 ngay trước đuôi -tion (/ʃən/).",
+          "exEn": "Every vehicle has to pass an annual emissions and safety inspection.",
+          "exVi": "Mỗi chiếc xe đều phải vượt qua đợt kiểm tra khí thải và an toàn hằng năm."
+        },
+        {
+          "word": "estimate",
+          "pos": "n/v",
+          "ipaUS": "(n) /ˈes.tɪ.mət/ • (v) /ˈes.tɪ.meɪt/",
+          "ipaUK": "(n) /ˈes.tɪ.mət/ • (v) /ˈes.tɪ.meɪt/",
+          "stress": "ES-ti-muht (n) / ES-ti-mayt (v)",
+          "meaning": "Bản báo giá ước tính / ước lượng",
+          "tip": "Đổi đuôi -ate theo từ loại: danh từ đọc /mət/, động từ đọc /meɪt/.",
+          "exEn": "The contractor sent us a written estimate before starting the kitchen remodel.",
+          "exVi": "Nhà thầu đã gửi chúng tôi bản báo giá ước tính bằng văn bản trước khi sửa bếp."
+        },
+        {
+          "word": "break down",
+          "pos": "phr. v",
+          "ipaUS": "/ˌbreɪk ˈdaʊn/",
+          "ipaUK": "/ˌbreɪk ˈdaʊn/",
+          "stress": "brayk DOWN",
+          "meaning": "Bị hỏng giữa đường (xe cộ/máy móc)",
+          "tip": "Cụm động từ nhấn DOWN; danh từ breakdown nhấn âm 1.",
+          "exEn": "Our delivery van broke down two miles from the warehouse.",
+          "exVi": "Xe tải giao hàng của chúng tôi bị hỏng giữa đường cách kho hai dặm."
+        },
+        {
+          "word": "wear out",
+          "pos": "phr. v",
+          "ipaUS": "/ˌwer ˈaʊt/",
+          "ipaUK": "/ˌweər ˈaʊt/",
+          "stress": "we-ROUT",
+          "meaning": "Bị mòn, hư hao theo thời gian (hoặc làm kiệt sức)",
+          "tip": "Nối /r/ mượt sang /aʊ/ thành /weˈraʊt/, nhấn OUT.",
+          "exEn": "Running shoes usually wear out after about 500 to 700 kilometers.",
+          "exVi": "Giày chạy bộ thường bị mòn sau khoảng 500 đến 700 km."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Bẫy trọng âm kinh điển ở `maintenance` (`/ˈmeɪn.tən.əns/`)",
+          "points": [
+            "Tuy xuất phát từ động từ *maintain* (`/meɪnˈteɪn/` — nhấn âm 2), nhưng khi chuyển sang danh từ **`maintenance`**, trọng âm nhảy về **âm 1** và phần `-tain-` rút gọn thành schwa `/tən/`: ***MAYN**-tuh-nuhns*!"
+          ]
+        },
+        {
+          "title": "Đổi cách đọc đuôi `-ate` giữa Danh từ và Động từ ở `estimate`",
+          "points": [
+            "**Danh từ (*a quick estimate*):** đuôi `-ate` rút gọn thành **`/ət/`** → **`/ˈes.tɪ.mət/`** (*ES-ti-muht*).",
+            "**Động từ (*we estimate the cost*):** đuôi `-ate` đọc đầy đủ **`/eɪt/`** → **`/ˈes.tɪ.meɪt/`** (*ES-ti-mayt*). Quy tắc này áp dụng cho rất nhiều từ (*graduate, separate, duplicate*)."
+          ]
+        },
+        {
+          "title": "Cụm `ch` = `/k/` trong `mechanic` & Đồng âm `brake` = `break`",
+          "points": [
+            "**mechanic** (`/məˈkæn.ɪk/`): lướt nhẹ `/mə/` đầu, đọc `ch` là **`/k/`** (tuyệt đối không đọc *mê-cha-ních*).",
+            "**brake** và **break** đọc giống nhau 100% (**`/breɪk/`**) — phân biệt hoàn toàn qua ngữ cảnh."
+          ]
+        },
+        {
+          "title": "Nối âm mượt ở `wear out` & Chặn âm ở `flat tire`",
+          "points": [
+            "`wear out` → nối `/r/` mượt sang `/aʊ/` thành **`/weˈraʊt/`** (*we-ROUT*).",
+            "`flat tire` → khi hai âm `/t/` đứng liền nhau, chỉ giữ một nhịp dừng nhẹ rồi bật `/t/` của `tire` (*fla-TY-er*)."
+          ]
+        }
+      ]
+    },
     {
       "id": "lesson_024_sleep_night_routine",
       "num": 24,
