@@ -217,8 +217,7 @@
         <div id="headerStats" class="muted" style="font-size:12px;">Đang tải bài học...</div>
       </div>
       <div class="pill-row">
-        <button data-accent="en-US" class="btn btn-sm accent-btn">🇺🇸 US</button>
-        <button data-accent="en-GB" class="btn btn-sm accent-btn">🇬🇧 UK</button>
+        <span class="badge" style="font-size:12px;padding:5px 10px;">🇺🇸 US Accent</span>
       </div>
     </div>
   </header>
@@ -474,7 +473,7 @@
                   <div class="row" style="align-items:flex-start;">
                     <div style="min-width:0;flex:1;">
                       <div style="font-size:16px;font-weight:700;">${i + 1}. ${esc(v.word)} <span class="muted" style="font-weight:500;">(${esc(v.pos)})</span></div>
-                      <div class="ipa" style="margin-top:2px;">${state.accent === "en-US" ? "US " + esc(v.ipaUS) : "UK " + esc(v.ipaUK)}</div>
+                      <div class="ipa" style="margin-top:2px;">${esc(v.ipaUS)}</div>
                       <div class="muted" style="font-size:12px;">${esc(v.stress)}</div>
                     </div>
                     <button class="btn btn-primary btn-sm" onclick="playVocabWord(${i})">🔊 Từ</button>
@@ -543,7 +542,7 @@
 
           <div class="flash-stage" onclick="flipFlash()">
             <div style="font-size:28px;font-weight:800;">${esc(item.word)}</div>
-            <div class="ipa">${state.accent === "en-US" ? "US " + esc(item.ipaUS) : "UK " + esc(item.ipaUK)}</div>
+            <div class="ipa">${esc(item.ipaUS)}</div>
             <div class="muted" style="font-size:12px;">${esc(item.stress)}</div>
             ${state.flashFlipped ? `
               <div style="border-top:1px solid var(--border);padding-top:12px;width:100%;max-width:520px;margin-top:4px;">
@@ -611,7 +610,7 @@
                     <span class="muted">(${esc(v.pos)})</span>
                     <span class="badge" style="margin-left:4px;">L${String(v.lessonNum).padStart(3, "0")}</span>
                   </div>
-                  <div class="ipa" style="margin-top:2px;">${state.accent === "en-US" ? "US " + esc(v.ipaUS) : "UK " + esc(v.ipaUK)}</div>
+                  <div class="ipa" style="margin-top:2px;">${esc(v.ipaUS)}</div>
                   <div style="margin-top:4px;font-weight:600;font-size:14px;">${esc(v.meaning)}</div>
                   <div class="muted" style="margin-top:4px;font-size:13px;">“${esc(v.exEn)}”</div>
                 </div>

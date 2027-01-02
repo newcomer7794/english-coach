@@ -1,8 +1,195 @@
 {
-  "updatedAt": "2027-01-02 14:24",
-  "totalLessons": 26,
-  "totalWords": 260,
+  "updatedAt": "2027-01-02 14:49",
+  "totalLessons": 27,
+  "totalWords": 270,
   "lessons": [
+    {
+      "id": "lesson_027_podcasts_live_concerts",
+      "num": 27,
+      "date": "2027-01-02 14:00",
+      "badge": "Lesson 027 • B1–C1 Hobbies, Music & Entertainment",
+      "title": "Discovering Podcasts & Planning a Live Concert Night",
+      "subtitle": "Khám phá podcast hay & Lên kế hoạch đi xem hòa nhạc",
+      "audio": "audio/lesson_027_podcasts_live_concerts.mp3",
+      "dialogue": [
+        {
+          "speaker": "Mia",
+          "en": "What are you listening to? You've been smiling through your whole commute!",
+          "vi": "Cậu đang nghe gì thế? Suốt chặng đường đi làm cậu cứ tủm tỉm cười mãi!",
+          "tip": "listening • whole"
+        },
+        {
+          "speaker": "Khoa",
+          "en": "I just discovered a great music podcast—every episode features an indie band, and the host asks really thoughtful questions.",
+          "vi": "Mình vừa phát hiện ra một kênh podcast âm nhạc cực hay — mỗi tập đều có một ban nhạc indie góp mặt, mà người dẫn chương trình đặt câu hỏi tinh tế lắm.",
+          "tip": "episode • host"
+        },
+        {
+          "speaker": "Mia",
+          "en": "Oh, I love shows like that! Send me the link so I can tune in while walking the dog.",
+          "vi": "Ồ, mình mê mấy chương trình kiểu đó lắm! Gửi link cho mình để mình mở nghe lúc dắt cún đi dạo nhé.",
+          "tip": "tune in → 'too-NIN'"
+        },
+        {
+          "speaker": "Khoa",
+          "en": "Sure! Speaking of music, that band from today's show is playing at the Riverside Theater next month—their songs are super upbeat and catchy.",
+          "vi": "Ok luôn! Nhắc tới nhạc, ban nhạc trong số hôm nay tháng sau sẽ diễn ở Nhà hát Riverside đấy — nhạc của họ cực kỳ sôi động và bắt tai.",
+          "tip": "upbeat • catchy"
+        },
+        {
+          "speaker": "Mia",
+          "en": "Wait, the Riverside Theater has incredible acoustics! It's my favorite live venue in the city. Are tickets sold out yet?",
+          "vi": "Khoan đã, Nhà hát Riverside có chất lượng âm học đỉnh lắm! Đó là địa điểm diễn trực tiếp mình thích nhất thành phố luôn. Vé đã bán hết chưa vậy?",
+          "tip": "acoustics • venue • sold out"
+        },
+        {
+          "speaker": "Khoa",
+          "en": "Just a few balcony seats left! If we grab them now, we'll be singing along right through the final encore!",
+          "vi": "Chỉ còn vài ghế ban công thôi! Nếu đặt ngay bây giờ thì bọn mình sẽ được hát theo xuyên suốt tới tận tiết mục hát thêm cuối cùng luôn!",
+          "tip": "singing along • encore: AANG-kor"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "episode",
+          "pos": "n",
+          "ipaUS": "/ˈep.ə.soʊd/",
+          "ipaUK": "/ˈep.ɪ.səʊd/",
+          "stress": "EP-uh-sohd",
+          "meaning": "Tập (podcast, phim, chương trình)",
+          "tip": "Nhấn âm 1, giữ rõ âm gió /s/ (không đọc /z/) và bật /d/ cuối.",
+          "exEn": "I listen to one English podcast episode every morning on my drive to work.",
+          "exVi": "Tôi nghe một tập podcast tiếng Anh mỗi sáng trên đường lái xe đi làm."
+        },
+        {
+          "word": "host",
+          "pos": "n/v",
+          "ipaUS": "/hoʊst/",
+          "ipaUK": "/həʊst/",
+          "stress": "HOHST",
+          "meaning": "Người dẫn chương trình / chủ nhà / tổ chức",
+          "tip": "Nguyên âm đôi /oʊ/ tròn môi + giữ rõ cụm cuối /st/.",
+          "exEn": "The podcast host has a calm voice that's really easy to follow.",
+          "exVi": "Người dẫn podcast có chất giọng điềm tĩnh rất dễ nghe theo."
+        },
+        {
+          "word": "venue",
+          "pos": "n",
+          "ipaUS": "/ˈven.juː/",
+          "ipaUK": "/ˈven.juː/",
+          "stress": "VEN-yoo",
+          "meaning": "Địa điểm tổ chức (hòa nhạc, hội thảo, sự kiện)",
+          "tip": "Nhấn âm 1, có âm trượt /j/ sau /n/ (giống menu).",
+          "exEn": "They chose a historic riverside venue for the annual jazz festival.",
+          "exVi": "Họ chọn một địa điểm lịch sử ven sông cho lễ hội nhạc jazz thường niên."
+        },
+        {
+          "word": "acoustics",
+          "pos": "n (pl.)",
+          "ipaUS": "/əˈkuː.stɪks/",
+          "ipaUK": "/əˈkuː.stɪks/",
+          "stress": "uh-KOO-stiks",
+          "meaning": "Chất lượng âm học, độ vang âm thanh",
+          "tip": "Nhấn âm 2 KOO, lướt nhẹ /ə/ đầu, bật rõ /ks/ cuối.",
+          "exEn": "Wood paneling gives this concert hall warm, natural acoustics.",
+          "exVi": "Các tấm ốp gỗ mang lại cho khán phòng hòa nhạc này độ vang âm thanh ấm áp, tự nhiên."
+        },
+        {
+          "word": "sold out",
+          "pos": "adj/phr. v",
+          "ipaUS": "/ˌsoʊld ˈaʊt/",
+          "ipaUK": "/ˌsəʊld ˈaʊt/",
+          "stress": "sohl-DOUT",
+          "meaning": "Bán hết sạch vé, cháy hàng",
+          "tip": "Nối /d/ sang /aʊ/ thành /soʊlˈdaʊt/, nhấn OUT.",
+          "exEn": "Front-row tickets were completely sold out within ten minutes.",
+          "exVi": "Vé hàng ghế đầu đã bán hết sạch chỉ trong vòng mười phút."
+        },
+        {
+          "word": "encore",
+          "pos": "n",
+          "ipaUS": "/ˈɑːŋ.kɔːr/",
+          "ipaUK": "/ˈɒŋ.kɔːr/",
+          "stress": "AANG-kor",
+          "meaning": "Tiết mục hát thêm cuối buổi diễn",
+          "tip": "Từ gốc Pháp: âm đầu đọc /ɑːŋ/ (KHÔNG đọc en-co!).",
+          "exEn": "The crowd cheered for five minutes until the band came back for an encore.",
+          "exVi": "Khán giả reo hò suốt năm phút cho đến khi ban nhạc quay lại hát thêm bài cuối."
+        },
+        {
+          "word": "catchy",
+          "pos": "adj",
+          "ipaUS": "/ˈkætʃ.i/",
+          "ipaUK": "/ˈkætʃ.i/",
+          "stress": "KACH-ee",
+          "meaning": "Bắt tai, dễ nhớ (giai điệu, khẩu hiệu)",
+          "tip": "Nhấn âm 1, nguyên âm mở /æ/ + âm vô thanh /tʃ/.",
+          "exEn": "That chorus is so catchy that it's been stuck in my head all day.",
+          "exVi": "Đoạn điệp khúc đó bắt tai đến mức cứ văng vẳng trong đầu tôi cả ngày."
+        },
+        {
+          "word": "upbeat",
+          "pos": "adj",
+          "ipaUS": "/ˈʌp.biːt/",
+          "ipaUK": "/ˈʌp.biːt/",
+          "stress": "UP-beet",
+          "meaning": "Sôi động, vui tươi, lạc quan",
+          "tip": "Nhấn âm 1, kéo dài /iː/ ở beat, bật gọn /t/ cuối.",
+          "exEn": "I like playing upbeat playlists to keep my energy high during morning runs.",
+          "exVi": "Tôi thích mở danh sách nhạc sôi động để giữ năng lượng dồi dào lúc chạy bộ sáng."
+        },
+        {
+          "word": "tune in",
+          "pos": "phr. v",
+          "ipaUS": "/ˌtuːn ˈɪn/",
+          "ipaUK": "/ˌtjuːn ˈɪn/",
+          "stress": "too-NIN (US) / tyoo-NIN (UK)",
+          "meaning": "Mở nghe, đón xem (podcast, radio, livestream)",
+          "tip": "Mỹ đọc /tuː/, Anh đọc /tjuː/; nối /n/ mượt sang /ɪ/.",
+          "exEn": "Thousands of developers tuned in to watch the live product keynote.",
+          "exVi": "Hàng nghìn lập trình viên đã đón xem trực tiếp bài phát biểu ra mắt sản phẩm."
+        },
+        {
+          "word": "sing along",
+          "pos": "phr. v",
+          "ipaUS": "/ˌsɪŋ əˈlɑːŋ/",
+          "ipaUK": "/ˌsɪŋ əˈlɒŋ/",
+          "stress": "sing uh-LONG",
+          "meaning": "Hát theo (bài hát đang phát)",
+          "tip": "Giữ âm mũi /ŋ/ mượt ở cuối cả hai từ (không bật cứng /ɡ/).",
+          "exEn": "Half the stadium started to sing along as soon as the guitar riff began.",
+          "exVi": "Một nửa sân vận động bắt đầu hát theo ngay khi đoạn riff guitar vang lên."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Từ gốc Pháp `encore` (`/ˈɑːŋ.kɔːr/`)",
+          "points": [
+            "Chữ **`en-`** ở đầu từ gốc Pháp này KHÔNG đọc là `/en/` mà đọc thành âm mũi **`/ɑːŋ/`** (*AANG-kor*, tương tự *ensemble* `/ɑːnˈsɑːm.bəl/`)."
+          ]
+        },
+        {
+          "title": "Âm trượt `/j/` trong `venue` & Khác biệt US/UK ở `tune in`",
+          "points": [
+            "**venue** (`/ˈven.juː/`): cả Mỹ và Anh đều giữ âm trượt `/j/` (*VEN-yoo*, giống *menu*).",
+            "**tune in:** Mỹ bỏ `/j/` → **`/tuːˈnɪn/`** (*too-NIN*); Anh giữ `/j/` → **`/tjuːˈnɪn/`** (*tyoo-NIN*)."
+          ]
+        },
+        {
+          "title": "Âm đầu schwa `/ə/` ở `acoustics` (`/əˈkuː.stɪks/`)",
+          "points": [
+            "Lướt thật nhẹ âm đầu `/ə/`, kéo dài âm nhấn **`KOO`**, và bật đủ cụm phụ âm cuối **`/ks/`** (*uh-**KOO**-stiks*)."
+          ]
+        },
+        {
+          "title": "Nối âm mượt (`sold out`, `tune in`) & Âm mũi `/ŋ/` (`sing along`)",
+          "points": [
+            "`sold out` → nối `/d/` sang `/aʊ/` thành **`/soʊlˈdaʊt/`** (*sohl-DOUT*).",
+            "`sing along` → giữ âm mũi `/ŋ/` mượt khi nối sang `/ə/` (*sing-uh-LONG*, không đọc cứng *sin-gờ-long*)."
+          ]
+        }
+      ]
+    },
     {
       "id": "lesson_026_product_prototype_design",
       "num": 26,
@@ -10,7 +197,7 @@
       "badge": "Lesson 026 • B2–C1 Workplace & Product Engineering",
       "title": "Reviewing a New Product Prototype & Weighing Design Trade-Offs",
       "subtitle": "Đánh giá bản mẫu sản phẩm & Cân nhắc các đánh đổi kỹ thuật",
-      "audio": null,
+      "audio": "audio/lesson_026_product_prototype_design.mp3",
       "dialogue": [
         {
           "speaker": "Sarah",
@@ -198,7 +385,7 @@
       "badge": "Lesson 025 • B1–C1 Daily Errands & Car Maintenance",
       "title": "Getting a Car Serviced & Dealing with a Flat Tire",
       "subtitle": "Bảo dưỡng xe & Xử lý xẹp lốp tại gara",
-      "audio": null,
+      "audio": "audio/lesson_025_car_maintenance_mechanic.mp3",
       "dialogue": [
         {
           "speaker": "Dave",
@@ -386,7 +573,7 @@
       "badge": "Lesson 024 • B1–C1 Health & Sleep Habits",
       "title": "Fixing a Sleep Schedule & Building a Calming Night Routine",
       "subtitle": "Cải thiện giấc ngủ & Xây dựng thói quen thư giãn buổi tối",
-      "audio": null,
+      "audio": "audio/lesson_024_sleep_night_routine.mp3",
       "dialogue": [
         {
           "speaker": "Maya",
@@ -573,7 +760,7 @@
       "badge": "Lesson 023 • B2–C1 Personal Finance & Investing",
       "title": "Talking About Savings, Interest Rates & Smart Investing",
       "subtitle": "Tiết kiệm, lãi suất & Đầu tư dài hạn thông minh",
-      "audio": null,
+      "audio": "audio/lesson_023_personal_finance_investing.mp3",
       "dialogue": [
         {
           "speaker": "Long",
@@ -761,7 +948,7 @@
       "badge": "Lesson 022 • B1–C1 Tech & Digital Safety",
       "title": "Spotting Phishing Scams & Securing Online Accounts",
       "subtitle": "Nhận diện tin nhắn lừa đảo & Bảo vệ tài khoản trực tuyến",
-      "audio": null,
+      "audio": "audio/lesson_022_cybersecurity_phishing.mp3",
       "dialogue": [
         {
           "speaker": "Khanh",
@@ -949,7 +1136,7 @@
       "badge": "Lesson 021 • B1–C1 Travel & Hospitality",
       "title": "Checking Into a Hotel & Asking for Local Recommendations",
       "subtitle": "Nhận phòng khách sạn & Hỏi gợi ý điểm tham quan địa phương",
-      "audio": null,
+      "audio": "audio/lesson_021_hotel_checkin_travel.mp3",
       "dialogue": [
         {
           "speaker": "Emma",
@@ -1138,7 +1325,7 @@
       "badge": "Lesson 020 • B1–C1 Home Cooking & Meal Prep",
       "title": "Meal Prepping & Cooking a Healthy Homemade Dish",
       "subtitle": "Chuẩn bị bữa ăn & Nấu ăn lành mạnh tại nhà",
-      "audio": null,
+      "audio": "audio/lesson_020_home_cooking_meal_prep.mp3",
       "dialogue": [
         {
           "speaker": "Claire",
@@ -1325,7 +1512,7 @@
       "badge": "Lesson 019 • B2–C1 Productivity & Learning Skills",
       "title": "Building Deep Focus & Beating Digital Distractions",
       "subtitle": "Rèn luyện sự tập trung sâu & Tránh xao nhãng từ thiết bị số",
-      "audio": null,
+      "audio": "audio/lesson_019_focus_productivity.mp3",
       "dialogue": [
         {
           "speaker": "Duc",
@@ -1503,7 +1690,7 @@
       "badge": "Lesson 018 • B1–B2 Outdoor Activities & Nature",
       "title": "Planning a Weekend Hiking Trip & Packing Smart",
       "subtitle": "Lên kế hoạch leo núi cuối tuần & Chuẩn bị hành trang gọn nhẹ",
-      "audio": null,
+      "audio": "audio/lesson_018_weekend_hiking_nature.mp3",
       "dialogue": [
         {
           "speaker": "Jake",
@@ -1691,7 +1878,7 @@
       "badge": "Lesson 017 • B1–B2 Shopping & Gifts",
       "title": "Picking Out a Thoughtful Gift & Comparing Quality",
       "subtitle": "Chọn mua quà tặng ý nghĩa & So sánh chất lượng sản phẩm",
-      "audio": null,
+      "audio": "audio/lesson_017_shopping_gifts_quality.mp3",
       "dialogue": [
         {
           "speaker": "Lam",
@@ -1878,7 +2065,7 @@
       "badge": "Lesson 016 • B1–C1 Remote Meetings & Workplace",
       "title": "Running Online Meetings & Handling Tech Glitches",
       "subtitle": "Điều phối họp trực tuyến & Xử lý sự cố đường truyền",
-      "audio": null,
+      "audio": "audio/lesson_016_online_meetings_glitches.mp3",
       "dialogue": [
         {
           "speaker": "Hannah",
