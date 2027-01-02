@@ -1,8 +1,196 @@
 {
-  "updatedAt": "2027-01-02 08:25",
-  "totalLessons": 25,
-  "totalWords": 250,
+  "updatedAt": "2027-01-02 14:24",
+  "totalLessons": 26,
+  "totalWords": 260,
   "lessons": [
+    {
+      "id": "lesson_026_product_prototype_design",
+      "num": 26,
+      "date": "2027-01-02 11:00",
+      "badge": "Lesson 026 • B2–C1 Workplace & Product Engineering",
+      "title": "Reviewing a New Product Prototype & Weighing Design Trade-Offs",
+      "subtitle": "Đánh giá bản mẫu sản phẩm & Cân nhắc các đánh đổi kỹ thuật",
+      "audio": null,
+      "dialogue": [
+        {
+          "speaker": "Sarah",
+          "en": "Hey Minh, I just tested the latest wearable prototype—the new enclosure feels way more ergonomic on the wrist!",
+          "vi": "Chào Minh, mình vừa thử bản mẫu thiết bị đeo mới nhất — phần vỏ mới đeo lên cổ tay thấy thoải mái theo kiểu công thái học hơn hẳn!",
+          "tip": "prototype • ergonomic"
+        },
+        {
+          "speaker": "Minh",
+          "en": "Glad to hear it! We had to iterate three times on the casing shape to meet our tight size constraints.",
+          "vi": "Vui khi nghe cậu nói thế! Nhóm mình đã phải lặp lại cải tiến dáng vỏ ba lần để đáp ứng các giới hạn kích thước rất chặt.",
+          "tip": "iterate • constraints"
+        },
+        {
+          "speaker": "Sarah",
+          "en": "Any major trade-offs with making it thinner? Does the battery still hit the target specifications?",
+          "vi": "Làm mỏng đi như vậy có đánh đổi lớn nào không? Pin vẫn đạt các thông số kỹ thuật mục tiêu chứ?",
+          "tip": "trade-offs • specifications"
+        },
+        {
+          "speaker": "Minh",
+          "en": "Good question—we shaved two millimeters off the shell while keeping the wireless link super robust, though battery life dropped by about five percent.",
+          "vi": "Câu hỏi hay đấy — bọn mình đã gọt bớt 2 milimet ở phần vỏ mà vẫn giữ kết nối không dây cực kỳ ổn định, dù thời lượng pin giảm khoảng 5%.",
+          "tip": "robust: roh-BUST"
+        },
+        {
+          "speaker": "Sarah",
+          "en": "Honestly, five percent is totally worth the comfort boost, especially if the assembly stays scalable for mass production.",
+          "vi": "Thật lòng thì 5% hoàn toàn xứng đáng để đổi lấy độ thoải mái tăng vọt, nhất là nếu quy trình lắp ráp vẫn dễ mở rộng quy mô khi sản xuất hàng loạt.",
+          "tip": "scalable: SKAY-luh-buhl"
+        },
+        {
+          "speaker": "Minh",
+          "en": "Agreed! Let's narrow down the final sensor supplier by Friday so leadership can sign off on the production run next week.",
+          "vi": "Đồng ý luôn! Hãy thu hẹp danh sách nhà cung cấp cảm biến cuối cùng trước thứ Sáu để ban lãnh đạo phê duyệt đợt sản xuất vào tuần tới nhé.",
+          "tip": "narrow down • sign off on → 'sy-NAA-faan'"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "prototype",
+          "pos": "n",
+          "ipaUS": "/ˈproʊ.t̬ə.taɪp/",
+          "ipaUK": "/ˈprəʊ.tə.taɪp/",
+          "stress": "PROH-duh-typ (US)",
+          "meaning": "Bản mẫu thử nghiệm, nguyên mẫu",
+          "tip": "Nhấn âm 1, giọng Mỹ dùng Flap T ở âm 2, bật rõ /p/ cuối.",
+          "exEn": "Our hardware team printed a 3D prototype before ordering metal molds.",
+          "exVi": "Nhóm phần cứng đã in 3D một bản mẫu thử nghiệm trước khi đặt khuôn kim loại."
+        },
+        {
+          "word": "trade-off",
+          "pos": "n",
+          "ipaUS": "/ˈtreɪd.ɑːf/",
+          "ipaUK": "/ˈtreɪd.ɒf/",
+          "stress": "TRAY-daaf (US)",
+          "meaning": "Sự đánh đổi (được cái này mất cái kia)",
+          "tip": "Nhấn âm 1, nối /d/ sang /ɑː/, giữ rõ âm /f/ cuối.",
+          "exEn": "In chip design, there is always a trade-off between speed and power consumption.",
+          "exVi": "Trong thiết kế vi mạch, luôn có sự đánh đổi giữa tốc độ và mức tiêu thụ điện năng."
+        },
+        {
+          "word": "ergonomic",
+          "pos": "adj",
+          "ipaUS": "/ˌɝː.ɡəˈnɑː.mɪk/",
+          "ipaUK": "/ˌɜː.ɡəˈnɒm.ɪk/",
+          "stress": "ur-guh-NAA-mik",
+          "meaning": "Công thái học, thoải mái khi sử dụng",
+          "tip": "Luôn nhấn ngay trước đuôi -ic (âm 3 NAA).",
+          "exEn": "Switching to an ergonomic keyboard really reduced my wrist strain.",
+          "exVi": "Chuyển sang bàn phím công thái học thực sự giúp giảm mỏi cổ tay của tôi."
+        },
+        {
+          "word": "iterate",
+          "pos": "v",
+          "ipaUS": "/ˈɪt̬.ə.reɪt/",
+          "ipaUK": "/ˈɪt.ər.eɪt/",
+          "stress": "ID-uh-rayt (US)",
+          "meaning": "Lặp lại cải tiến qua từng phiên bản",
+          "tip": "Nhấn âm 1, giọng Mỹ dùng Flap T, đuôi động từ -ate đọc rõ /reɪt/.",
+          "exEn": "Great teams iterate quickly based on real user feedback.",
+          "exVi": "Những đội ngũ giỏi cải tiến lặp lại rất nhanh dựa trên phản hồi người dùng thực tế."
+        },
+        {
+          "word": "constraint",
+          "pos": "n",
+          "ipaUS": "/kənˈstreɪnt/",
+          "ipaUK": "/kənˈstreɪnt/",
+          "stress": "kuhn-STRAYNT",
+          "meaning": "Giới hạn, ràng buộc (ngân sách, kích thước...)",
+          "tip": "Nhấn âm 2, lướt nhẹ /kən/, giữ rõ cụm /nt/ cuối.",
+          "exEn": "Strict thermal constraints forced us to redesign the cooling layout.",
+          "exVi": "Những giới hạn nhiệt khắt khe buộc chúng tôi phải thiết kế lại bố cục tản nhiệt."
+        },
+        {
+          "word": "scalable",
+          "pos": "adj",
+          "ipaUS": "/ˈskeɪ.lə.bəl/",
+          "ipaUK": "/ˈskeɪ.lə.bəl/",
+          "stress": "SKAY-luh-buhl",
+          "meaning": "Có thể mở rộng quy mô dễ dàng",
+          "tip": "Nhấn âm 1 SKAY, cụm /sk/ gọn + nguyên âm đôi /eɪ/.",
+          "exEn": "We need a scalable cloud architecture that can handle ten times the traffic.",
+          "exVi": "Chúng ta cần một kiến trúc đám mây dễ mở rộng để chịu được lưu lượng gấp 10 lần."
+        },
+        {
+          "word": "specification",
+          "pos": "n",
+          "ipaUS": "/ˌspes.ə.fəˈkeɪ.ʃən/",
+          "ipaUK": "/ˌspes.ɪ.fɪˈkeɪ.ʃən/",
+          "stress": "spes-uh-fuh-KAY-shuhn",
+          "meaning": "Thông số kỹ thuật, đặc tả yêu cầu (viết tắt: spec)",
+          "tip": "Nhấn âm 4 ngay trước đuôi -tion (/ʃən/).",
+          "exEn": "Double-check the datasheet to confirm every electrical specification.",
+          "exVi": "Hãy kiểm tra kỹ tài liệu kỹ thuật để xác nhận từng thông số điện."
+        },
+        {
+          "word": "robust",
+          "pos": "adj",
+          "ipaUS": "/roʊˈbʌst/",
+          "ipaUK": "/rəʊˈbʌst/",
+          "stress": "roh-BUST",
+          "meaning": "Mạnh mẽ, bền vững, hoạt động ổn định",
+          "tip": "Nhấn âm 2 BUST, giữ rõ cụm phụ âm /st/ ở cuối.",
+          "exEn": "Automated tests keep our firmware robust across edge cases.",
+          "exVi": "Các bài kiểm thử tự động giúp firmware luôn ổn định trong những tình huống biên."
+        },
+        {
+          "word": "narrow down",
+          "pos": "phr. v",
+          "ipaUS": "/ˈner.oʊ ˌdaʊn/",
+          "ipaUK": "/ˈnær.əʊ ˌdaʊn/",
+          "stress": "NER-oh DOWN (US)",
+          "meaning": "Thu hẹp (danh sách lựa chọn / phạm vi)",
+          "tip": "Mỹ đọc /ˈner.oʊ/, Anh đọc /ˈnær.əʊ/, kết thúc vững ở DOWN.",
+          "exEn": "We narrowed down twenty candidates to a shortlist of three finalists.",
+          "exVi": "Chúng tôi đã thu hẹp từ 20 ứng viên xuống còn danh sách rút gọn 3 người."
+        },
+        {
+          "word": "sign off on",
+          "pos": "phr. v",
+          "ipaUS": "/ˌsaɪn ˈɑːf ɑːn/",
+          "ipaUK": "/ˌsaɪn ˈɒf ɒn/",
+          "stress": "sy-NAA-faan (US)",
+          "meaning": "Phê duyệt chính thức, ký duyệt",
+          "tip": "Chữ g câm trong sign! Nối mượt 3 từ thành /saɪˈnɑː.fɑːn/.",
+          "exEn": "The quality manager still needs to sign off on the final test report.",
+          "exVi": "Trưởng bộ phận chất lượng vẫn cần phê duyệt chính thức báo cáo kiểm thử cuối cùng."
+        }
+      ],
+      "coaching": [
+        {
+          "title": "Quy tắc vàng trọng âm trước `-ic` và `-tion` (`ergonomic`, `specification`)",
+          "points": [
+            "Mọi tính từ kết thúc bằng **`-ic`** đều nhấn **ngay trước `-ic`** → `ergo-**NOM**-ic` (`/ˌɝː.ɡəˈnɑː.mɪk/`).",
+            "Mọi danh từ kết thúc bằng **`-tion`** đều nhấn **ngay trước `-tion`** → `spec-i-fi-**CA**-tion` (`/ˌspes.ə.fəˈkeɪ.ʃən/`)."
+          ]
+        },
+        {
+          "title": "Chữ `g` câm & Nối âm 3 từ ở `sign off on`",
+          "points": [
+            "Trong `sign`, chữ **`g` câm hoàn toàn** (`/saɪn/` — giống *design, align*).",
+            "Khi nói tự nhiên, nối liền `/n/` → `/ɑː/` và `/f/` → `/ɑː/` thành **`/saɪˈnɑː.fɑːn/`** (*sy-NAA-faan*)."
+          ]
+        },
+        {
+          "title": "Flap T giọng Mỹ ở `prototype` & `iterate`",
+          "points": [
+            "**prototype:** `/ˈproʊ.t̬ə.taɪp/` (*PROH-duh-typ* — âm `/t/` giữa kẹp giữa hai nguyên âm trở thành Flap T nhẹ).",
+            "**iterate:** `/ˈɪt̬.ə.reɪt/` (*ID-uh-rayt* — khác hẳn giọng đọc cứng *i-tơ-rết*)."
+          ]
+        },
+        {
+          "title": "Giữ rõ cụm phụ âm cuối ở `constraint` (`/nt/`) & `robust` (`/st/`)",
+          "points": [
+            "Đừng nuốt âm `/t/` cuối trong **`constraint`** (`/kənˈstreɪnt/`) và **`robust`** (`/roʊˈbʌst/`), đồng thời lướt nhẹ âm đầu `con-` thành schwa `/kən/`."
+          ]
+        }
+      ]
+    },
     {
       "id": "lesson_025_car_maintenance_mechanic",
       "num": 25,
